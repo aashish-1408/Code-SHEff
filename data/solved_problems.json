@@ -1,5 +1,5 @@
 {
-  "total_solved": 1075,
+  "total_solved": 1076,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -1075,7 +1075,8 @@
     "TWOPLG",
     "STRSEAT",
     "ADDDICE",
-    "CLOSEVOWEL"
+    "CLOSEVOWEL",
+    "RRR"
   ],
   "failed_codes": [
     "CCLEARN",
@@ -1134,7 +1135,8 @@
     "MAXREM",
     "PERMCREATE",
     "BILLRD",
-    "PARTSCORE"
+    "PARTSCORE",
+    "DPF"
   ],
   "history": [
     {
@@ -8658,6 +8660,13 @@
       "status": "Accepted",
       "attempts": 1,
       "time": "2026-11-28 17:40:57"
+    },
+    {
+      "code": "RRR",
+      "name": "Round Robin Ranks ",
+      "status": "Accepted",
+      "attempts": 3,
+      "time": "2026-11-28 21:27:17"
     }
   ]
 }
