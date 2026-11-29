@@ -1,5 +1,5 @@
 {
-  "total_solved": 1076,
+  "total_solved": 1080,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -1076,7 +1076,11 @@
     "STRSEAT",
     "ADDDICE",
     "CLOSEVOWEL",
-    "RRR"
+    "RRR",
+    "DISCSHOP",
+    "CHEFRECP",
+    "CACHEHIT",
+    "SINS"
   ],
   "failed_codes": [
     "CCLEARN",
@@ -8667,6 +8671,34 @@
       "status": "Accepted",
       "attempts": 3,
       "time": "2026-11-28 21:27:17"
+    },
+    {
+      "code": "DISCSHOP",
+      "name": "Discount in a Shop",
+      "status": "Accepted",
+      "attempts": 2,
+      "time": "2026-11-29 06:14:15"
+    },
+    {
+      "code": "CHEFRECP",
+      "name": "Chef and Recipe",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-11-29 06:17:06"
+    },
+    {
+      "code": "CACHEHIT",
+      "name": "Cache Hits",
+      "status": "Accepted",
+      "attempts": 2,
+      "time": "2026-11-29 06:23:39"
+    },
+    {
+      "code": "SINS",
+      "name": "The Deadly Sin",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-11-29 06:25:14"
     }
   ]
 }
