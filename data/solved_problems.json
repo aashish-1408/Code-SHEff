@@ -1,5 +1,5 @@
 {
-  "total_solved": 1080,
+  "total_solved": 1084,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -1080,7 +1080,11 @@
     "DISCSHOP",
     "CHEFRECP",
     "CACHEHIT",
-    "SINS"
+    "SINS",
+    "RCT",
+    "TWOCLOSE",
+    "CRNET",
+    "KARR"
   ],
   "failed_codes": [
     "CCLEARN",
@@ -8699,6 +8703,34 @@
       "status": "Accepted",
       "attempts": 1,
       "time": "2026-11-29 06:25:14"
+    },
+    {
+      "code": "RCT",
+      "name": "Rectangular Tiling",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-11-29 13:50:14"
+    },
+    {
+      "code": "TWOCLOSE",
+      "name": "Not-too-far Replacement",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-11-29 13:51:46"
+    },
+    {
+      "code": "CRNET",
+      "name": "Cricket Nets",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-11-29 13:53:34"
+    },
+    {
+      "code": "KARR",
+      "name": "Another Game",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-11-29 13:55:19"
     }
   ]
 }
