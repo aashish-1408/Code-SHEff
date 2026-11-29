@@ -1,5 +1,5 @@
 {
-  "total_solved": 1090,
+  "total_solved": 1092,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -1090,7 +1090,9 @@
     "EXQUIZ",
     "APPROVAL",
     "DOTIFYPLAY",
-    "S02E10"
+    "S02E10",
+    "DISABLEDKING",
+    "TRACE"
   ],
   "failed_codes": [
     "CCLEARN",
@@ -8779,6 +8781,20 @@
       "status": "Accepted",
       "attempts": 1,
       "time": "2026-11-29 21:30:59"
+    },
+    {
+      "code": "DISABLEDKING",
+      "name": "Disabled King",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-11-29 23:22:51"
+    },
+    {
+      "code": "TRACE",
+      "name": "Trace of Matrix",
+      "status": "Accepted",
+      "attempts": 2,
+      "time": "2026-11-29 23:25:33"
     }
   ]
 }
