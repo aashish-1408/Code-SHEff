@@ -1,5 +1,5 @@
 {
-  "total_solved": 1088,
+  "total_solved": 1090,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -1088,7 +1088,9 @@
     "DIS2SUB",
     "GRIDXOR",
     "EXQUIZ",
-    "APPROVAL"
+    "APPROVAL",
+    "DOTIFYPLAY",
+    "S02E10"
   ],
   "failed_codes": [
     "CCLEARN",
@@ -8763,6 +8765,20 @@
       "status": "Accepted",
       "attempts": 1,
       "time": "2026-11-29 17:47:01"
+    },
+    {
+      "code": "DOTIFYPLAY",
+      "name": "Dotify Playlist",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-11-29 21:29:01"
+    },
+    {
+      "code": "S02E10",
+      "name": "The One with Russ",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-11-29 21:30:59"
     }
   ]
 }
