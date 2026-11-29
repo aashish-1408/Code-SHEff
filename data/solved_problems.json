@@ -1,5 +1,5 @@
 {
-  "total_solved": 1084,
+  "total_solved": 1088,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -1084,7 +1084,11 @@
     "RCT",
     "TWOCLOSE",
     "CRNET",
-    "KARR"
+    "KARR",
+    "DIS2SUB",
+    "GRIDXOR",
+    "EXQUIZ",
+    "APPROVAL"
   ],
   "failed_codes": [
     "CCLEARN",
@@ -8731,6 +8735,34 @@
       "status": "Accepted",
       "attempts": 1,
       "time": "2026-11-29 13:55:19"
+    },
+    {
+      "code": "DIS2SUB",
+      "name": "Distinct 2 Subarray",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-11-29 17:41:44"
+    },
+    {
+      "code": "GRIDXOR",
+      "name": "Sarthak and his Magic Grid",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-11-29 17:43:51"
+    },
+    {
+      "code": "EXQUIZ",
+      "name": "Exun Quiz",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-11-29 17:45:34"
+    },
+    {
+      "code": "APPROVAL",
+      "name": "Approval Ratings",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-11-29 17:47:01"
     }
   ]
 }
