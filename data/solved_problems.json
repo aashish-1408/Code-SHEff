@@ -1,5 +1,5 @@
 {
-  "total_solved": 1092,
+  "total_solved": 1094,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -1092,7 +1092,9 @@
     "DOTIFYPLAY",
     "S02E10",
     "DISABLEDKING",
-    "TRACE"
+    "TRACE",
+    "SPELLBOB",
+    "POINTT"
   ],
   "failed_codes": [
     "CCLEARN",
@@ -1152,7 +1154,8 @@
     "PERMCREATE",
     "BILLRD",
     "PARTSCORE",
-    "DPF"
+    "DPF",
+    "ADDTWOLL"
   ],
   "history": [
     {
@@ -8795,6 +8798,20 @@
       "status": "Accepted",
       "attempts": 2,
       "time": "2026-11-29 23:25:33"
+    },
+    {
+      "code": "SPELLBOB",
+      "name": "Spell Bob",
+      "status": "Accepted",
+      "attempts": 3,
+      "time": "2026-11-30 16:18:53"
+    },
+    {
+      "code": "POINTT",
+      "name": "Points Table",
+      "status": "Accepted",
+      "attempts": 2,
+      "time": "2026-11-30 16:24:07"
     }
   ]
 }
