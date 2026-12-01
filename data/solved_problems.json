@@ -1,5 +1,5 @@
 {
-  "total_solved": 1097,
+  "total_solved": 1101,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -1097,7 +1097,11 @@
     "POINTT",
     "MOBKUN",
     "DIVBYI",
-    "WEEDING"
+    "WEEDING",
+    "XORMAX",
+    "SWAPCW",
+    "ALARMM",
+    "FIVECOIN"
   ],
   "failed_codes": [
     "CCLEARN",
@@ -1158,7 +1162,8 @@
     "BILLRD",
     "PARTSCORE",
     "DPF",
-    "ADDTWOLL"
+    "ADDTWOLL",
+    "EQSARRAY"
   ],
   "history": [
     {
@@ -8836,6 +8841,34 @@
       "status": "Accepted",
       "attempts": 1,
       "time": "2026-11-30 22:23:54"
+    },
+    {
+      "code": "XORMAX",
+      "name": "Maximise XOR",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-01 04:17:29"
+    },
+    {
+      "code": "SWAPCW",
+      "name": "Swapping Chefs Way",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-01 04:18:50"
+    },
+    {
+      "code": "ALARMM",
+      "name": "Alarmmm",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-01 04:19:57"
+    },
+    {
+      "code": "FIVECOIN",
+      "name": "Exact Change",
+      "status": "Accepted",
+      "attempts": 2,
+      "time": "2026-12-01 04:22:07"
     }
   ]
 }
