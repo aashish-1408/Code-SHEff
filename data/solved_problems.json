@@ -1,5 +1,5 @@
 {
-  "total_solved": 1104,
+  "total_solved": 1107,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -1104,7 +1104,10 @@
     "FIVECOIN",
     "DISTCODE",
     "SPLITPAIR",
-    "TESTTGT"
+    "TESTTGT",
+    "BDISC",
+    "AXNODR",
+    "EQEXCH"
   ],
   "failed_codes": [
     "CCLEARN",
@@ -1166,7 +1169,8 @@
     "PARTSCORE",
     "DPF",
     "ADDTWOLL",
-    "EQSARRAY"
+    "EQSARRAY",
+    "UNLOCKSAFE"
   ],
   "history": [
     {
@@ -8893,6 +8897,27 @@
       "status": "Accepted",
       "attempts": 3,
       "time": "2026-12-01 08:06:30"
+    },
+    {
+      "code": "BDISC",
+      "name": "Bulk Discount",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-01 23:13:57"
+    },
+    {
+      "code": "AXNODR",
+      "name": "Dazzling AXNODR Challenge ",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-01 23:15:51"
+    },
+    {
+      "code": "EQEXCH",
+      "name": "Equivalent Exchange",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-01 23:17:47"
     }
   ]
 }
