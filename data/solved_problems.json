@@ -1,5 +1,5 @@
 {
-  "total_solved": 1101,
+  "total_solved": 1104,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -1101,7 +1101,10 @@
     "XORMAX",
     "SWAPCW",
     "ALARMM",
-    "FIVECOIN"
+    "FIVECOIN",
+    "DISTCODE",
+    "SPLITPAIR",
+    "TESTTGT"
   ],
   "failed_codes": [
     "CCLEARN",
@@ -8869,6 +8872,27 @@
       "status": "Accepted",
       "attempts": 2,
       "time": "2026-12-01 04:22:07"
+    },
+    {
+      "code": "DISTCODE",
+      "name": "Distinct Codes",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-01 07:56:43"
+    },
+    {
+      "code": "SPLITPAIR",
+      "name": "Sad Splits",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-01 08:01:44"
+    },
+    {
+      "code": "TESTTGT",
+      "name": "Test Match Target",
+      "status": "Accepted",
+      "attempts": 3,
+      "time": "2026-12-01 08:06:30"
     }
   ]
 }
