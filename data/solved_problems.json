@@ -1185,7 +1185,10 @@
     "DPF",
     "ADDTWOLL",
     "EQSARRAY",
-    "UNLOCKSAFE"
+    "UNLOCKSAFE",
+    "ZCO14001",
+    "HIDIF",
+    "LUCKYSTR"
   ],
   "history": [
     {
