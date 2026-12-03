@@ -1,5 +1,5 @@
 {
-  "total_solved": 1119,
+  "total_solved": 1122,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -1119,7 +1119,10 @@
     "FALLPR",
     "AMBIDEXTROUS",
     "MD_RIEV",
-    "TEMPBAL"
+    "TEMPBAL",
+    "FIZZBUZZ2304",
+    "MISSSUMS",
+    "THREDICE"
   ],
   "failed_codes": [
     "CCLEARN",
@@ -9014,6 +9017,27 @@
       "status": "Accepted",
       "attempts": 1,
       "time": "2026-12-03 04:27:56"
+    },
+    {
+      "code": "FIZZBUZZ2304",
+      "name": "Playing with OR",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-03 11:19:25"
+    },
+    {
+      "code": "MISSSUMS",
+      "name": "Missing Sums",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-03 11:34:26"
+    },
+    {
+      "code": "THREDICE",
+      "name": "Three Dices",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-03 11:36:20"
     }
   ]
 }
