@@ -1,5 +1,5 @@
 {
-  "total_solved": 1114,
+  "total_solved": 1119,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -1114,7 +1114,12 @@
     "WAIT1",
     "CBARG",
     "LMP2",
-    "CHEFCHR"
+    "CHEFCHR",
+    "DIVBYK",
+    "FALLPR",
+    "AMBIDEXTROUS",
+    "MD_RIEV",
+    "TEMPBAL"
   ],
   "failed_codes": [
     "CCLEARN",
@@ -8974,6 +8979,41 @@
       "status": "Accepted",
       "attempts": 1,
       "time": "2026-12-02 12:08:54"
+    },
+    {
+      "code": "DIVBYK",
+      "name": "Divisible by K",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-03 04:22:38"
+    },
+    {
+      "code": "FALLPR",
+      "name": "Fall Prevention",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-03 04:24:09"
+    },
+    {
+      "code": "AMBIDEXTROUS",
+      "name": "I Can Use Both Hands!",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-03 04:25:02"
+    },
+    {
+      "code": "MD_RIEV",
+      "name": "Palindromic Prime Numbers",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-03 04:26:42"
+    },
+    {
+      "code": "TEMPBAL",
+      "name": "Temperature Balance",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-03 04:27:56"
     }
   ]
 }
