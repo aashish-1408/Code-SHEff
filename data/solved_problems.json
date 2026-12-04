@@ -1,5 +1,5 @@
 {
-  "total_solved": 1125,
+  "total_solved": 1126,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -1125,7 +1125,8 @@
     "THREDICE",
     "CHCHCL",
     "BEGGASOL",
-    "ARREQU"
+    "ARREQU",
+    "POOK"
   ],
   "failed_codes": [
     "CCLEARN",
@@ -1193,7 +1194,8 @@
     "HIDIF",
     "LUCKYSTR",
     "NUKES",
-    "SAMESTR"
+    "SAMESTR",
+    "L56GAME"
   ],
   "history": [
     {
@@ -9067,6 +9069,13 @@
       "status": "Accepted",
       "attempts": 1,
       "time": "2026-12-04 05:41:24"
+    },
+    {
+      "code": "POOK",
+      "name": "Game of Pooks",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-04 17:57:26"
     }
   ]
 }
