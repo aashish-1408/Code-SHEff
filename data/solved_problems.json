@@ -1,5 +1,5 @@
 {
-  "total_solved": 1126,
+  "total_solved": 1129,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -1126,7 +1126,10 @@
     "CHCHCL",
     "BEGGASOL",
     "ARREQU",
-    "POOK"
+    "POOK",
+    "XORPAL",
+    "SRTO3",
+    "NAS_2523"
   ],
   "failed_codes": [
     "CCLEARN",
@@ -9076,6 +9079,27 @@
       "status": "Accepted",
       "attempts": 1,
       "time": "2026-12-04 17:57:26"
+    },
+    {
+      "code": "XORPAL",
+      "name": "Xor Palindrome",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-04 21:41:32"
+    },
+    {
+      "code": "SRTO3",
+      "name": "ORST ",
+      "status": "Accepted",
+      "attempts": 2,
+      "time": "2026-12-04 21:43:40"
+    },
+    {
+      "code": "NAS_2523",
+      "name": "Odd GCD Permutation",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-04 21:45:34"
     }
   ]
 }
