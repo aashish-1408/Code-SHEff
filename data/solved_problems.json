@@ -1,5 +1,5 @@
 {
-  "total_solved": 1122,
+  "total_solved": 1125,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -1122,7 +1122,10 @@
     "TEMPBAL",
     "FIZZBUZZ2304",
     "MISSSUMS",
-    "THREDICE"
+    "THREDICE",
+    "CHCHCL",
+    "BEGGASOL",
+    "ARREQU"
   ],
   "failed_codes": [
     "CCLEARN",
@@ -9043,6 +9046,27 @@
       "status": "Accepted",
       "attempts": 1,
       "time": "2026-12-03 11:36:20"
+    },
+    {
+      "code": "CHCHCL",
+      "name": "Chef and Chocolate",
+      "status": "Accepted",
+      "attempts": 2,
+      "time": "2026-12-04 05:37:28"
+    },
+    {
+      "code": "BEGGASOL",
+      "name": "Gasoline Introduction",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-04 05:39:31"
+    },
+    {
+      "code": "ARREQU",
+      "name": "Array Equality",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-04 05:41:24"
     }
   ]
 }
