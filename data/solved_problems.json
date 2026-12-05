@@ -1,5 +1,5 @@
 {
-  "total_solved": 1132,
+  "total_solved": 1134,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -1132,7 +1132,9 @@
     "NAS_2523",
     "DRAFTPICK",
     "CUTBOARD",
-    "SUM0"
+    "SUM0",
+    "MINFD",
+    "NODDSM"
   ],
   "failed_codes": [
     "CCLEARN",
@@ -9124,6 +9126,20 @@
       "status": "Accepted",
       "attempts": 1,
       "time": "2026-12-05 00:19:09"
+    },
+    {
+      "code": "MINFD",
+      "name": "Chef and Fixed Deposits",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-05 13:49:29"
+    },
+    {
+      "code": "NODDSM",
+      "name": "No Odd Sum",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-05 13:51:26"
     }
   ]
 }
