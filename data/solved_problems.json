@@ -1,5 +1,5 @@
 {
-  "total_solved": 1139,
+  "total_solved": 1142,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -1139,7 +1139,10 @@
     "CAESAR",
     "CLLCM",
     "APLUSB",
-    "JUMPCOST"
+    "JUMPCOST",
+    "COOK82A",
+    "CHEF1010",
+    "S01E01"
   ],
   "failed_codes": [
     "CCLEARN",
@@ -9181,6 +9184,27 @@
       "status": "Accepted",
       "attempts": 2,
       "time": "2026-12-05 21:38:44"
+    },
+    {
+      "code": "COOK82A",
+      "name": "La Liga",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-05 23:30:18"
+    },
+    {
+      "code": "CHEF1010",
+      "name": "Chef Loves 1010",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-05 23:31:20"
+    },
+    {
+      "code": "S01E01",
+      "name": "The One Where It All Began",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-05 23:32:49"
     }
   ]
 }
