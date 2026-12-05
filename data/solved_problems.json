@@ -1,5 +1,5 @@
 {
-  "total_solved": 1134,
+  "total_solved": 1136,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -1134,7 +1134,9 @@
     "CUTBOARD",
     "SUM0",
     "MINFD",
-    "NODDSM"
+    "NODDSM",
+    "CYCYC",
+    "CAESAR"
   ],
   "failed_codes": [
     "CCLEARN",
@@ -9140,6 +9142,20 @@
       "status": "Accepted",
       "attempts": 1,
       "time": "2026-12-05 13:51:26"
+    },
+    {
+      "code": "CYCYC",
+      "name": "Comfortable Seating",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-05 17:53:55"
+    },
+    {
+      "code": "CAESAR",
+      "name": "Caesar Cipher",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-05 17:55:46"
     }
   ]
 }
