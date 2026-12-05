@@ -1,5 +1,5 @@
 {
-  "total_solved": 1136,
+  "total_solved": 1139,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -1136,7 +1136,10 @@
     "MINFD",
     "NODDSM",
     "CYCYC",
-    "CAESAR"
+    "CAESAR",
+    "CLLCM",
+    "APLUSB",
+    "JUMPCOST"
   ],
   "failed_codes": [
     "CCLEARN",
@@ -1205,7 +1208,8 @@
     "LUCKYSTR",
     "NUKES",
     "SAMESTR",
-    "L56GAME"
+    "L56GAME",
+    "POSAND"
   ],
   "history": [
     {
@@ -9156,6 +9160,27 @@
       "status": "Accepted",
       "attempts": 1,
       "time": "2026-12-05 17:55:46"
+    },
+    {
+      "code": "CLLCM",
+      "name": "Chef vs Doof",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-05 21:33:41"
+    },
+    {
+      "code": "APLUSB",
+      "name": "A PLUS B Remastered",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-05 21:35:11"
+    },
+    {
+      "code": "JUMPCOST",
+      "name": "Jumping Cost",
+      "status": "Accepted",
+      "attempts": 2,
+      "time": "2026-12-05 21:38:44"
     }
   ]
 }
