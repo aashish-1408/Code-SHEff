@@ -1,5 +1,5 @@
 {
-  "total_solved": 1151,
+  "total_solved": 1154,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -1151,7 +1151,10 @@
     "BOWLERS",
     "BESTBATS",
     "MXMODSUM",
-    "GLADFIGHT"
+    "GLADFIGHT",
+    "NITIKA",
+    "GRIDMEX",
+    "EVENDIFF"
   ],
   "failed_codes": [
     "CCLEARN",
@@ -9277,6 +9280,27 @@
       "status": "Accepted",
       "attempts": 1,
       "time": "2026-12-06 21:33:40"
+    },
+    {
+      "code": "NITIKA",
+      "name": "Whats in the Name",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-06 23:40:07"
+    },
+    {
+      "code": "GRIDMEX",
+      "name": "Grid MEX",
+      "status": "Accepted",
+      "attempts": 2,
+      "time": "2026-12-06 23:42:28"
+    },
+    {
+      "code": "EVENDIFF",
+      "name": "Even Differences",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-06 23:43:24"
     }
   ]
 }
