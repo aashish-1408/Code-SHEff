@@ -1,5 +1,5 @@
 {
-  "total_solved": 1142,
+  "total_solved": 1146,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -1142,7 +1142,11 @@
     "JUMPCOST",
     "COOK82A",
     "CHEF1010",
-    "S01E01"
+    "S01E01",
+    "SUMREDUCTION",
+    "EVEQODD",
+    "GRDJUMP",
+    "GIFTSRC"
   ],
   "failed_codes": [
     "CCLEARN",
@@ -9205,6 +9209,34 @@
       "status": "Accepted",
       "attempts": 1,
       "time": "2026-12-05 23:32:49"
+    },
+    {
+      "code": "SUMREDUCTION",
+      "name": "Sum Reduction",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-06 13:58:50"
+    },
+    {
+      "code": "EVEQODD",
+      "name": "Even Equal Odd",
+      "status": "Accepted",
+      "attempts": 3,
+      "time": "2026-12-06 14:02:49"
+    },
+    {
+      "code": "GRDJUMP",
+      "name": "Grid Jump",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-06 14:03:58"
+    },
+    {
+      "code": "GIFTSRC",
+      "name": "Find Your Gift",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-06 14:04:51"
     }
   ]
 }
