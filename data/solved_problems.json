@@ -1,5 +1,5 @@
 {
-  "total_solved": 1146,
+  "total_solved": 1148,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -1146,7 +1146,9 @@
     "SUMREDUCTION",
     "EVEQODD",
     "GRDJUMP",
-    "GIFTSRC"
+    "GIFTSRC",
+    "THREEAPFREE",
+    "BOWLERS"
   ],
   "failed_codes": [
     "CCLEARN",
@@ -9237,6 +9239,20 @@
       "status": "Accepted",
       "attempts": 1,
       "time": "2026-12-06 14:04:51"
+    },
+    {
+      "code": "THREEAPFREE",
+      "name": "AP Free Sequences",
+      "status": "Accepted",
+      "attempts": 3,
+      "time": "2026-12-06 17:48:20"
+    },
+    {
+      "code": "BOWLERS",
+      "name": "Bowling Strategy",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-06 17:50:01"
     }
   ]
 }
