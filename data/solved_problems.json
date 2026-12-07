@@ -1224,7 +1224,10 @@
     "NUKES",
     "SAMESTR",
     "L56GAME",
-    "POSAND"
+    "POSAND",
+    "HEIGHTS",
+    "MAXEQEASY",
+    "CHEFROUT"
   ],
   "history": [
     {
