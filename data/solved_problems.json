@@ -1230,7 +1230,10 @@
     "POSAND",
     "HEIGHTS",
     "MAXEQEASY",
-    "CHEFROUT"
+    "CHEFROUT",
+    "WEPCH",
+    "WATERMOVE",
+    "CHFMOT18"
   ],
   "history": [
     {
