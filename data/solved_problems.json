@@ -1,5 +1,5 @@
 {
-  "total_solved": 1158,
+  "total_solved": 1160,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -1158,7 +1158,9 @@
     "SEGM01",
     "LEBOMBS",
     "KDELI",
-    "PASS"
+    "PASS",
+    "TYPING",
+    "P4169"
   ],
   "failed_codes": [
     "CCLEARN",
@@ -9340,6 +9342,20 @@
       "status": "Accepted",
       "attempts": 1,
       "time": "2026-12-08 16:00:00"
+    },
+    {
+      "code": "TYPING",
+      "name": "Chef and Typing",
+      "status": "Accepted",
+      "attempts": 2,
+      "time": "2026-12-08 21:19:18"
+    },
+    {
+      "code": "P4169",
+      "name": "Hamming equivalent",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-08 21:20:22"
     }
   ]
 }
