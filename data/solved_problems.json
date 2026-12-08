@@ -1,5 +1,5 @@
 {
-  "total_solved": 1157,
+  "total_solved": 1158,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -1157,7 +1157,8 @@
     "EVENDIFF",
     "SEGM01",
     "LEBOMBS",
-    "KDELI"
+    "KDELI",
+    "PASS"
   ],
   "failed_codes": [
     "CCLEARN",
@@ -1233,7 +1234,8 @@
     "CHEFROUT",
     "WEPCH",
     "WATERMOVE",
-    "CHFMOT18"
+    "CHFMOT18",
+    "SPCANDY"
   ],
   "history": [
     {
@@ -9331,6 +9333,13 @@
       "status": "Accepted",
       "attempts": 1,
       "time": "2026-12-07 22:46:44"
+    },
+    {
+      "code": "PASS",
+      "name": "Pass ",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-08 16:00:00"
     }
   ]
 }
