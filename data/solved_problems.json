@@ -1,5 +1,5 @@
 {
-  "total_solved": 1163,
+  "total_solved": 1167,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -1163,7 +1163,11 @@
     "P4169",
     "CYBV",
     "NO3EQUAL",
-    "PER_MED"
+    "PER_MED",
+    "TRAFFICLIGHT",
+    "MUSEUMTICKET",
+    "PAIRPAIN",
+    "EATTWICE"
   ],
   "failed_codes": [
     "CCLEARN",
@@ -9382,6 +9386,34 @@
       "status": "Accepted",
       "attempts": 1,
       "time": "2026-12-09 02:59:56"
+    },
+    {
+      "code": "TRAFFICLIGHT",
+      "name": "Traffic Light",
+      "status": "Accepted",
+      "attempts": 2,
+      "time": "2026-12-09 18:29:57"
+    },
+    {
+      "code": "MUSEUMTICKET",
+      "name": "Museum Tickets",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-09 18:32:26"
+    },
+    {
+      "code": "PAIRPAIN",
+      "name": "Pair Pain",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-09 18:33:47"
+    },
+    {
+      "code": "EATTWICE",
+      "name": "Eat Twice",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-09 18:36:15"
     }
   ]
 }
