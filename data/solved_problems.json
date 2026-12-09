@@ -1,5 +1,5 @@
 {
-  "total_solved": 1161,
+  "total_solved": 1163,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -1161,7 +1161,9 @@
     "PASS",
     "TYPING",
     "P4169",
-    "CYBV"
+    "CYBV",
+    "NO3EQUAL",
+    "PER_MED"
   ],
   "failed_codes": [
     "CCLEARN",
@@ -1239,7 +1241,8 @@
     "WATERMOVE",
     "CHFMOT18",
     "SPCANDY",
-    "PREP68"
+    "PREP68",
+    "GAMEOFPILES1"
   ],
   "history": [
     {
@@ -9365,6 +9368,20 @@
       "status": "Accepted",
       "attempts": 1,
       "time": "2026-12-09 00:22:00"
+    },
+    {
+      "code": "NO3EQUAL",
+      "name": "No 3 Equal",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-09 02:57:41"
+    },
+    {
+      "code": "PER_MED",
+      "name": "Permutation And Median",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-09 02:59:56"
     }
   ]
 }
