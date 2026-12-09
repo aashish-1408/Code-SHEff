@@ -1,5 +1,5 @@
 {
-  "total_solved": 1160,
+  "total_solved": 1161,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -1160,7 +1160,8 @@
     "KDELI",
     "PASS",
     "TYPING",
-    "P4169"
+    "P4169",
+    "CYBV"
   ],
   "failed_codes": [
     "CCLEARN",
@@ -1237,7 +1238,8 @@
     "WEPCH",
     "WATERMOVE",
     "CHFMOT18",
-    "SPCANDY"
+    "SPCANDY",
+    "PREP68"
   ],
   "history": [
     {
@@ -9356,6 +9358,13 @@
       "status": "Accepted",
       "attempts": 1,
       "time": "2026-12-08 21:20:22"
+    },
+    {
+      "code": "CYBV",
+      "name": "The Begining Era Of Cyberverse",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-09 00:22:00"
     }
   ]
 }
