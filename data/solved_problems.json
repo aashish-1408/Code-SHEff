@@ -1,5 +1,5 @@
 {
-  "total_solved": 1167,
+  "total_solved": 1168,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -1167,7 +1167,8 @@
     "TRAFFICLIGHT",
     "MUSEUMTICKET",
     "PAIRPAIN",
-    "EATTWICE"
+    "EATTWICE",
+    "EGRANDR"
   ],
   "failed_codes": [
     "CCLEARN",
@@ -1246,7 +1247,8 @@
     "CHFMOT18",
     "SPCANDY",
     "PREP68",
-    "GAMEOFPILES1"
+    "GAMEOFPILES1",
+    "ABC7"
   ],
   "history": [
     {
@@ -9414,6 +9416,13 @@
       "status": "Accepted",
       "attempts": 1,
       "time": "2026-12-09 18:36:15"
+    },
+    {
+      "code": "EGRANDR",
+      "name": "Andrash and Stipendium",
+      "status": "Accepted",
+      "attempts": 2,
+      "time": "2026-12-10 00:02:42"
     }
   ]
 }
