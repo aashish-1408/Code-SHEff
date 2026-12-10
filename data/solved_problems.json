@@ -1,5 +1,5 @@
 {
-  "total_solved": 1168,
+  "total_solved": 1170,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -1168,7 +1168,9 @@
     "MUSEUMTICKET",
     "PAIRPAIN",
     "EATTWICE",
-    "EGRANDR"
+    "EGRANDR",
+    "BITOBYT",
+    "DEVARRAY"
   ],
   "failed_codes": [
     "CCLEARN",
@@ -1248,7 +1250,9 @@
     "SPCANDY",
     "PREP68",
     "GAMEOFPILES1",
-    "ABC7"
+    "ABC7",
+    "CHOCGM",
+    "BOP3E"
   ],
   "history": [
     {
@@ -9423,6 +9427,20 @@
       "status": "Accepted",
       "attempts": 2,
       "time": "2026-12-10 00:02:42"
+    },
+    {
+      "code": "BITOBYT",
+      "name": "Byte to Bit",
+      "status": "Accepted",
+      "attempts": 2,
+      "time": "2026-12-10 04:42:33"
+    },
+    {
+      "code": "DEVARRAY",
+      "name": "Devu and an Array",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-10 04:45:11"
     }
   ]
 }
