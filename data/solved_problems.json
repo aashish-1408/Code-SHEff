@@ -1,5 +1,5 @@
 {
-  "total_solved": 1171,
+  "total_solved": 1174,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -1171,7 +1171,10 @@
     "EGRANDR",
     "BITOBYT",
     "DEVARRAY",
-    "DCE05"
+    "DCE05",
+    "CHASE7",
+    "GENIUS",
+    "DAILY"
   ],
   "failed_codes": [
     "CCLEARN",
@@ -1254,7 +1257,8 @@
     "ABC7",
     "CHOCGM",
     "BOP3E",
-    "SINGLEOP2"
+    "SINGLEOP2",
+    "CUREX"
   ],
   "history": [
     {
@@ -9450,6 +9454,27 @@
       "status": "Accepted",
       "attempts": 1,
       "time": "2026-12-10 07:10:26"
+    },
+    {
+      "code": "CHASE7",
+      "name": "Chase Possible",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-10 20:19:14"
+    },
+    {
+      "code": "GENIUS",
+      "name": "Exact Marks",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-10 20:20:29"
+    },
+    {
+      "code": "DAILY",
+      "name": "Daily Train",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-10 20:21:39"
     }
   ]
 }
