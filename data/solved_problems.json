@@ -1,5 +1,5 @@
 {
-  "total_solved": 1170,
+  "total_solved": 1171,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -1170,7 +1170,8 @@
     "EATTWICE",
     "EGRANDR",
     "BITOBYT",
-    "DEVARRAY"
+    "DEVARRAY",
+    "DCE05"
   ],
   "failed_codes": [
     "CCLEARN",
@@ -1252,7 +1253,8 @@
     "GAMEOFPILES1",
     "ABC7",
     "CHOCGM",
-    "BOP3E"
+    "BOP3E",
+    "SINGLEOP2"
   ],
   "history": [
     {
@@ -9441,6 +9443,13 @@
       "status": "Accepted",
       "attempts": 1,
       "time": "2026-12-10 04:45:11"
+    },
+    {
+      "code": "DCE05",
+      "name": "Odd",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-10 07:10:26"
     }
   ]
 }
