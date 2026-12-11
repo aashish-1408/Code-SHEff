@@ -1,5 +1,5 @@
 {
-  "total_solved": 1174,
+  "total_solved": 1176,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -1174,7 +1174,9 @@
     "DCE05",
     "CHASE7",
     "GENIUS",
-    "DAILY"
+    "DAILY",
+    "CV",
+    "SEPX"
   ],
   "failed_codes": [
     "CCLEARN",
@@ -9477,6 +9479,20 @@
       "status": "Accepted",
       "attempts": 1,
       "time": "2026-12-10 20:21:39"
+    },
+    {
+      "code": "CV",
+      "name": "CV",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-11 06:52:09"
+    },
+    {
+      "code": "SEPX",
+      "name": "Separation",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-11 06:54:01"
     }
   ]
 }
