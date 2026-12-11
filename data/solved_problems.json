@@ -1,5 +1,5 @@
 {
-  "total_solved": 1176,
+  "total_solved": 1178,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -1176,7 +1176,9 @@
     "GENIUS",
     "DAILY",
     "CV",
-    "SEPX"
+    "SEPX",
+    "MAKEZERO",
+    "LEXOPAL"
   ],
   "failed_codes": [
     "CCLEARN",
@@ -9493,6 +9495,20 @@
       "status": "Accepted",
       "attempts": 1,
       "time": "2026-12-11 06:54:01"
+    },
+    {
+      "code": "MAKEZERO",
+      "name": "Make them Zero",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-11 08:42:02"
+    },
+    {
+      "code": "LEXOPAL",
+      "name": "Faded Palindromes",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-11 08:45:01"
     }
   ]
 }
