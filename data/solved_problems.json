@@ -1258,7 +1258,9 @@
     "CHOCGM",
     "BOP3E",
     "SINGLEOP2",
-    "CUREX"
+    "CUREX",
+    "NOREAD",
+    "UPDWPAL"
   ],
   "history": [
     {
