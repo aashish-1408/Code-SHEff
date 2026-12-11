@@ -1,5 +1,5 @@
 {
-  "total_solved": 1178,
+  "total_solved": 1179,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -1178,7 +1178,8 @@
     "CV",
     "SEPX",
     "MAKEZERO",
-    "LEXOPAL"
+    "LEXOPAL",
+    "XENTASK"
   ],
   "failed_codes": [
     "CCLEARN",
@@ -1264,7 +1265,8 @@
     "SINGLEOP2",
     "CUREX",
     "NOREAD",
-    "UPDWPAL"
+    "UPDWPAL",
+    "SWPG"
   ],
   "history": [
     {
@@ -9509,6 +9511,13 @@
       "status": "Accepted",
       "attempts": 1,
       "time": "2026-12-11 08:45:01"
+    },
+    {
+      "code": "XENTASK",
+      "name": "Xenny and Alternating Tasks",
+      "status": "Accepted",
+      "attempts": 2,
+      "time": "2026-12-11 21:29:53"
     }
   ]
 }
