@@ -1,5 +1,5 @@
 {
-  "total_solved": 1190,
+  "total_solved": 1192,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -1190,7 +1190,9 @@
     "DIVKIDS",
     "CHFNSWPS",
     "EVENODDS",
-    "SUBSTADD"
+    "SUBSTADD",
+    "CHEFSTON",
+    "PPATTERN"
   ],
   "failed_codes": [
     "CCLEARN",
@@ -9608,6 +9610,20 @@
       "status": "Accepted",
       "attempts": 1,
       "time": "2026-12-12 08:59:08"
+    },
+    {
+      "code": "CHEFSTON",
+      "name": "Chef and Stones",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-12 20:10:57"
+    },
+    {
+      "code": "PPATTERN",
+      "name": "Print Pattern",
+      "status": "Accepted",
+      "attempts": 2,
+      "time": "2026-12-12 20:13:29"
     }
   ]
 }
