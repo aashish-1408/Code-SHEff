@@ -1,5 +1,5 @@
 {
-  "total_solved": 1188,
+  "total_solved": 1190,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -1188,7 +1188,9 @@
     "CHEALG",
     "RIGHTRI",
     "DIVKIDS",
-    "CHFNSWPS"
+    "CHFNSWPS",
+    "EVENODDS",
+    "SUBSTADD"
   ],
   "failed_codes": [
     "CCLEARN",
@@ -1276,7 +1278,8 @@
     "NOREAD",
     "UPDWPAL",
     "SWPG",
-    "STRINGSHIFT"
+    "STRINGSHIFT",
+    "CHFIDEAL"
   ],
   "history": [
     {
@@ -9591,6 +9594,20 @@
       "status": "Accepted",
       "attempts": 3,
       "time": "2026-12-12 06:56:55"
+    },
+    {
+      "code": "EVENODDS",
+      "name": "Even the Odds",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-12 08:57:55"
+    },
+    {
+      "code": "SUBSTADD",
+      "name": "Chef and Subset Additions",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-12 08:59:08"
     }
   ]
 }
