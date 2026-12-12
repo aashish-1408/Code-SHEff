@@ -1,5 +1,5 @@
 {
-  "total_solved": 1183,
+  "total_solved": 1188,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -1183,7 +1183,12 @@
     "REDBLUE7",
     "BSEX02",
     "PROXYC",
-    "MAKETRIANGLE"
+    "MAKETRIANGLE",
+    "UNITGCD",
+    "CHEALG",
+    "RIGHTRI",
+    "DIVKIDS",
+    "CHFNSWPS"
   ],
   "failed_codes": [
     "CCLEARN",
@@ -9551,6 +9556,41 @@
       "status": "Accepted",
       "attempts": 1,
       "time": "2026-12-12 02:27:27"
+    },
+    {
+      "code": "UNITGCD",
+      "name": "Unit GCD",
+      "status": "Accepted",
+      "attempts": 2,
+      "time": "2026-12-12 06:49:06"
+    },
+    {
+      "code": "CHEALG",
+      "name": "Check Algorithm",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-12 06:50:51"
+    },
+    {
+      "code": "RIGHTRI",
+      "name": "Chef and The Right Triangles",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-12 06:52:35"
+    },
+    {
+      "code": "DIVKIDS",
+      "name": "DIividing Candies",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-12 06:54:01"
+    },
+    {
+      "code": "CHFNSWPS",
+      "name": "Chefina and Swaps",
+      "status": "Accepted",
+      "attempts": 3,
+      "time": "2026-12-12 06:56:55"
     }
   ]
 }
