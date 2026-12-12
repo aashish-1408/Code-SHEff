@@ -1,5 +1,5 @@
 {
-  "total_solved": 1179,
+  "total_solved": 1183,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -1179,7 +1179,11 @@
     "SEPX",
     "MAKEZERO",
     "LEXOPAL",
-    "XENTASK"
+    "XENTASK",
+    "REDBLUE7",
+    "BSEX02",
+    "PROXYC",
+    "MAKETRIANGLE"
   ],
   "failed_codes": [
     "CCLEARN",
@@ -1266,7 +1270,8 @@
     "CUREX",
     "NOREAD",
     "UPDWPAL",
-    "SWPG"
+    "SWPG",
+    "STRINGSHIFT"
   ],
   "history": [
     {
@@ -9518,6 +9523,34 @@
       "status": "Accepted",
       "attempts": 2,
       "time": "2026-12-11 21:29:53"
+    },
+    {
+      "code": "REDBLUE7",
+      "name": "Red and Blue Elements",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-12 02:22:41"
+    },
+    {
+      "code": "BSEX02",
+      "name": "Pyramid of Bricks",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-12 02:24:24"
+    },
+    {
+      "code": "PROXYC",
+      "name": "Chef and Proxy",
+      "status": "Accepted",
+      "attempts": 2,
+      "time": "2026-12-12 02:25:40"
+    },
+    {
+      "code": "MAKETRIANGLE",
+      "name": "Make Triangle",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-12 02:27:27"
     }
   ]
 }
