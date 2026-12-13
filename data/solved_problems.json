@@ -1,5 +1,5 @@
 {
-  "total_solved": 1192,
+  "total_solved": 1196,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -1192,7 +1192,11 @@
     "EVENODDS",
     "SUBSTADD",
     "CHEFSTON",
-    "PPATTERN"
+    "PPATTERN",
+    "LCPESY",
+    "DIFFGCD",
+    "ZCO12001",
+    "COOLING"
   ],
   "failed_codes": [
     "CCLEARN",
@@ -9624,6 +9628,34 @@
       "status": "Accepted",
       "attempts": 2,
       "time": "2026-12-12 20:13:29"
+    },
+    {
+      "code": "LCPESY",
+      "name": "Longest Common Pattern",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-13 01:05:35"
+    },
+    {
+      "code": "DIFFGCD",
+      "name": "Difference is GCD",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-13 01:07:32"
+    },
+    {
+      "code": "ZCO12001",
+      "name": "Matched Brackets",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-13 01:09:12"
+    },
+    {
+      "code": "COOLING",
+      "name": "Cooling Pies",
+      "status": "Accepted",
+      "attempts": 2,
+      "time": "2026-12-13 01:11:18"
     }
   ]
 }
