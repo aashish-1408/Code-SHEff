@@ -1,5 +1,5 @@
 {
-  "total_solved": 1201,
+  "total_solved": 1203,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -1201,7 +1201,9 @@
     "SUMPERM",
     "ALTTAB",
     "HRDSEQ",
-    "MAKE_AB_SAME"
+    "MAKE_AB_SAME",
+    "ICPC16A",
+    "CENS20D"
   ],
   "failed_codes": [
     "CCLEARN",
@@ -9697,6 +9699,20 @@
       "status": "Accepted",
       "attempts": 1,
       "time": "2026-12-13 07:10:32"
+    },
+    {
+      "code": "ICPC16A",
+      "name": "Help Lost Robot!",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-13 19:33:26"
+    },
+    {
+      "code": "CENS20D",
+      "name": "Priya and AND",
+      "status": "Accepted",
+      "attempts": 2,
+      "time": "2026-12-13 19:36:13"
     }
   ]
 }
