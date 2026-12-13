@@ -1,5 +1,5 @@
 {
-  "total_solved": 1197,
+  "total_solved": 1201,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -1197,7 +1197,11 @@
     "DIFFGCD",
     "ZCO12001",
     "COOLING",
-    "SPALNUM"
+    "SPALNUM",
+    "SUMPERM",
+    "ALTTAB",
+    "HRDSEQ",
+    "MAKE_AB_SAME"
   ],
   "failed_codes": [
     "CCLEARN",
@@ -9665,6 +9669,34 @@
       "status": "Accepted",
       "attempts": 1,
       "time": "2026-12-13 05:25:16"
+    },
+    {
+      "code": "SUMPERM",
+      "name": "Prefix Permutation",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-13 07:06:22"
+    },
+    {
+      "code": "ALTTAB",
+      "name": "Alt-Tab",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-13 07:07:51"
+    },
+    {
+      "code": "HRDSEQ",
+      "name": "Hard Sequence",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-13 07:09:05"
+    },
+    {
+      "code": "MAKE_AB_SAME",
+      "name": "Make A-B Same",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-13 07:10:32"
     }
   ]
 }
