@@ -1,5 +1,5 @@
 {
-  "total_solved": 1196,
+  "total_solved": 1197,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -1196,7 +1196,8 @@
     "LCPESY",
     "DIFFGCD",
     "ZCO12001",
-    "COOLING"
+    "COOLING",
+    "SPALNUM"
   ],
   "failed_codes": [
     "CCLEARN",
@@ -1285,7 +1286,8 @@
     "UPDWPAL",
     "SWPG",
     "STRINGSHIFT",
-    "CHFIDEAL"
+    "CHFIDEAL",
+    "MINORMAX"
   ],
   "history": [
     {
@@ -9656,6 +9658,13 @@
       "status": "Accepted",
       "attempts": 2,
       "time": "2026-12-13 01:11:18"
+    },
+    {
+      "code": "SPALNUM",
+      "name": "Sum of palindromic numbers",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-13 05:25:16"
     }
   ]
 }
