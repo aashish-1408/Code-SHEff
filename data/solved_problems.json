@@ -1,5 +1,5 @@
 {
-  "total_solved": 1215,
+  "total_solved": 1218,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -1215,7 +1215,10 @@
     "SHOPS2",
     "EQBEND",
     "BAKECAKE3",
-    "EXACTKMOVES"
+    "EXACTKMOVES",
+    "UWUWU",
+    "MARBLECOLL",
+    "SNCO"
   ],
   "failed_codes": [
     "CCLEARN",
@@ -9809,6 +9812,27 @@
       "status": "Accepted",
       "attempts": 1,
       "time": "2026-12-14 07:22:52"
+    },
+    {
+      "code": "UWUWU",
+      "name": "Cute Substrings",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-14 21:42:07"
+    },
+    {
+      "code": "MARBLECOLL",
+      "name": "Marble Collection",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-14 21:43:25"
+    },
+    {
+      "code": "SNCO",
+      "name": "Equal Chocolates",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-14 21:44:46"
     }
   ]
 }
