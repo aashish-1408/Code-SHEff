@@ -1,5 +1,5 @@
 {
-  "total_solved": 1203,
+  "total_solved": 1207,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -1203,7 +1203,11 @@
     "HRDSEQ",
     "MAKE_AB_SAME",
     "ICPC16A",
-    "CENS20D"
+    "CENS20D",
+    "WECREC",
+    "TIES",
+    "CHEFAPAR",
+    "WWALK"
   ],
   "failed_codes": [
     "CCLEARN",
@@ -9713,6 +9717,34 @@
       "status": "Accepted",
       "attempts": 2,
       "time": "2026-12-13 19:36:13"
+    },
+    {
+      "code": "WECREC",
+      "name": "WEC-REC",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-14 00:45:29"
+    },
+    {
+      "code": "TIES",
+      "name": "Take it Easy",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-14 00:47:20"
+    },
+    {
+      "code": "CHEFAPAR",
+      "name": "Chef and His Apartment Dues",
+      "status": "Accepted",
+      "attempts": 2,
+      "time": "2026-12-14 00:49:59"
+    },
+    {
+      "code": "WWALK",
+      "name": "Weird Walk",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-14 00:51:43"
     }
   ]
 }
