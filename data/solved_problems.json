@@ -1,5 +1,5 @@
 {
-  "total_solved": 1210,
+  "total_solved": 1215,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -1210,7 +1210,12 @@
     "WWALK",
     "FSTS",
     "LOSTMAX",
-    "RRJOKE"
+    "RRJOKE",
+    "LARGESUB",
+    "SHOPS2",
+    "EQBEND",
+    "BAKECAKE3",
+    "EXACTKMOVES"
   ],
   "failed_codes": [
     "CCLEARN",
@@ -9769,6 +9774,41 @@
       "status": "Accepted",
       "attempts": 1,
       "time": "2026-12-14 04:41:44"
+    },
+    {
+      "code": "LARGESUB",
+      "name": "Largest Subsequence",
+      "status": "Accepted",
+      "attempts": 2,
+      "time": "2026-12-14 07:14:48"
+    },
+    {
+      "code": "SHOPS2",
+      "name": "Shopping 2",
+      "status": "Accepted",
+      "attempts": 2,
+      "time": "2026-12-14 07:17:03"
+    },
+    {
+      "code": "EQBEND",
+      "name": "Beginnings and Endings",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-14 07:19:04"
+    },
+    {
+      "code": "BAKECAKE3",
+      "name": "Chef Bakes Cake 3",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-14 07:21:05"
+    },
+    {
+      "code": "EXACTKMOVES",
+      "name": "Exactly K Moves",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-14 07:22:52"
     }
   ]
 }
