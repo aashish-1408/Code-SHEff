@@ -1,5 +1,5 @@
 {
-  "total_solved": 1207,
+  "total_solved": 1210,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -1207,7 +1207,10 @@
     "WECREC",
     "TIES",
     "CHEFAPAR",
-    "WWALK"
+    "WWALK",
+    "FSTS",
+    "LOSTMAX",
+    "RRJOKE"
   ],
   "failed_codes": [
     "CCLEARN",
@@ -9745,6 +9748,27 @@
       "status": "Accepted",
       "attempts": 1,
       "time": "2026-12-14 00:51:43"
+    },
+    {
+      "code": "FSTS",
+      "name": "One Down",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-14 04:39:01"
+    },
+    {
+      "code": "LOSTMAX",
+      "name": "Find the Maximum Value",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-14 04:40:36"
+    },
+    {
+      "code": "RRJOKE",
+      "name": "Good Joke!",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-14 04:41:44"
     }
   ]
 }
