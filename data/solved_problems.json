@@ -1,5 +1,5 @@
 {
-  "total_solved": 1218,
+  "total_solved": 1220,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -1218,7 +1218,9 @@
     "EXACTKMOVES",
     "UWUWU",
     "MARBLECOLL",
-    "SNCO"
+    "SNCO",
+    "DIV2",
+    "SANTACHOC"
   ],
   "failed_codes": [
     "CCLEARN",
@@ -9833,6 +9835,20 @@
       "status": "Accepted",
       "attempts": 1,
       "time": "2026-12-14 21:44:46"
+    },
+    {
+      "code": "DIV2",
+      "name": "Dividing by 2",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-15 06:30:37"
+    },
+    {
+      "code": "SANTACHOC",
+      "name": "Santa and Chocolates",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-15 06:32:24"
     }
   ]
 }
