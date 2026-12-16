@@ -1,5 +1,5 @@
 {
-  "total_solved": 1220,
+  "total_solved": 1222,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -1220,7 +1220,9 @@
     "MARBLECOLL",
     "SNCO",
     "DIV2",
-    "SANTACHOC"
+    "SANTACHOC",
+    "FIVESETS",
+    "COMEBACKS"
   ],
   "failed_codes": [
     "CCLEARN",
@@ -9849,6 +9851,20 @@
       "status": "Accepted",
       "attempts": 1,
       "time": "2026-12-15 06:32:24"
+    },
+    {
+      "code": "FIVESETS",
+      "name": "Five Setters",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-16 19:25:16"
+    },
+    {
+      "code": "COMEBACKS",
+      "name": "Artist Comebacks",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-16 19:27:51"
     }
   ]
 }
