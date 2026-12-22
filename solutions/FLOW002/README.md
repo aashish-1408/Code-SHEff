@@ -1,57 +1,53 @@
 # [Find Remainder (FLOW002)](https://www.codechef.com/problems/FLOW002)
-- **Difficulty Rating**: 421
-- **Solved in**: 1 attempt(s)
+
+- **Difficulty Rating**: 420
+- **Solved in**: 2 attempt(s)
 
 ## Problem Summary
-
-The problem "Find Remainder" asks us to perform a basic arithmetic operation for a given number of test cases. For each test case, we are provided with two positive integers, `A` and `B`. Our task is to calculate and print the remainder when `A` is divided by `B`.
+The task is to calculate the remainder when an integer $A$ is divided by an integer $B$. Given $T$ test cases, for each pair $(A, B)$, we need to output the result of $A \pmod B$.
 
 ## Intuition & Mathematical Observation
+The problem asks for the remainder of a division operation. In C++, the modulo operator `%` is specifically designed to return the remainder of the division of two integers. 
 
-The problem statement directly asks for the remainder of a division. In C++ (and most other programming languages), there is a dedicated operator for this purpose: the modulo operator (`%`).
+Given the constraints:
+- $T \le 1000$
+- $A, B \le 10000$
 
-Given two integers `A` and `B`, the expression `A % B` directly computes the remainder when `A` is divided by `B`. For example:
-*   `10 % 3` evaluates to `1` (since $10 = 3 \times 3 + 1$)
-*   `15 % 5` evaluates to `0` (since $15 = 5 \times 3 + 0$)
-*   `7 % 2` evaluates to `1` (since $7 = 2 \times 3 + 1$)
-
-Therefore, the most straightforward and efficient approach is to simply read `A` and `B` for each test case and then print the result of `A % B`. No complex mathematical observations or algorithms are required beyond understanding the basic definition and operation of the modulo operator.
+The values fit comfortably within a standard 32-bit `int` type. Since the constraints are small, a simple loop processing each test case using the `%` operator is highly efficient and well within the time limits.
 
 ## Complexity Analysis
-
--   **Time Complexity**: $O(T)$
-    *   For each test case, we perform a constant number of operations: reading two integers (`A` and `B`), performing a modulo operation (`A % B`), and printing the result. Each of these operations takes $O(1)$ time.
-    *   Since there are `T` test cases, the total time complexity is $T \times O(1) = O(T)$.
-
--   **Space Complexity**: $O(1)$
-    *   We only use a few integer variables (`T`, `A`, `B`) to store the number of test cases, the input values for each test case, and loop counters. The amount of memory used does not depend on the magnitude of the input numbers or the number of test cases (beyond the initial `T` itself), making it constant space.
+- **Time Complexity**: $O(T)$, where $T$ is the number of test cases. For each test case, we perform a constant time $O(1)$ modulo operation.
+- **Space Complexity**: $O(1)$, as we only use a few integer variables to store the input and output, regardless of the input size.
 
 ## Solution Code
 
 ```cpp
-#include <bits/stdc++.h> // Includes most standard libraries, useful in competitive programming.
+#include <iostream>
+
 using namespace std;
 
+/**
+ * Problem: FLOW002 - Find Remainder
+ * The logic is straightforward: calculate A % B.
+ * The constraints are small (T <= 1000, A, B <= 10000), so standard 
+ * integer types are perfectly fine.
+ */
+
 int main() {
-    // Optimize C++ standard streams for competitive programming.
-    // This unties cin/cout from the C standard streams and
-    // prevents synchronization overhead, making I/O faster.
+    // Optimize standard I/O operations for speed
     ios_base::sync_with_stdio(false);
     cin.tie(NULL);
 
-    int T; // Declare an integer T to store the number of test cases.
-    cin >> T; // Read the total number of test cases.
+    int t;
+    if (!(cin >> t)) return 0;
 
-    // Loop T times, once for each test case.
-    while (T--) {
-        int A, B; // Declare two integers A and B for the current test case.
-        cin >> A >> B; // Read the two integers A and B.
-
-        // Calculate the remainder when A is divided by B using the modulo operator (%).
-        // Print the result followed by a newline character.
-        cout << (A % B) << "\n";
+    while (t--) {
+        int a, b;
+        cin >> a >> b;
+        // The remainder operator % is efficient and correct for these constraints.
+        cout << (a % b) << "\n";
     }
 
-    return 0; // Indicate successful execution of the program.
+    return 0;
 }
 ```

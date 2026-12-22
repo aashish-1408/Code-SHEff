@@ -1,5 +1,5 @@
 {
-  "total_solved": 8,
+  "total_solved": 13,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -8,7 +8,12 @@
     "INSTNOODLE",
     "INTEST",
     "GDTURN",
-    "CBSPEED"
+    "CBSPEED",
+    "FLOW002",
+    "FLOW006",
+    "WATERCONS",
+    "MARKSTW",
+    "FLOW007"
   ],
   "failed_codes": [],
   "history": [
@@ -67,6 +72,41 @@
       "status": "Accepted",
       "attempts": 1,
       "time": "2026-12-22 12:14:30"
+    },
+    {
+      "code": "FLOW002",
+      "name": "Find Remainder",
+      "status": "Accepted",
+      "attempts": 2,
+      "time": "2026-12-22 16:39:36"
+    },
+    {
+      "code": "FLOW006",
+      "name": "Sum of Digits",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-22 16:40:58"
+    },
+    {
+      "code": "WATERCONS",
+      "name": "Water Consumption",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-22 16:42:31"
+    },
+    {
+      "code": "MARKSTW",
+      "name": "Alice and Marks",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-22 16:44:17"
+    },
+    {
+      "code": "FLOW007",
+      "name": "Reverse The Number",
+      "status": "Accepted",
+      "attempts": 2,
+      "time": "2026-12-22 16:47:27"
     }
   ]
 }

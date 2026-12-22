@@ -1,25 +1,28 @@
-#include <bits/stdc++.h>
+#include <iostream>
+
 using namespace std;
 
+/**
+ * Problem: FLOW002 - Find Remainder
+ * The logic is straightforward: calculate A % B.
+ * The constraints are small (T <= 1000, A, B <= 10000), so standard 
+ * integer types are perfectly fine.
+ */
+
 int main() {
-    // Optimize C++ standard streams for competitive programming.
-    // This unties cin/cout from the C standard streams and
-    // prevents synchronization overhead, making I/O faster.
+    // Optimize standard I/O operations for speed
     ios_base::sync_with_stdio(false);
     cin.tie(NULL);
 
-    int T; // Declare an integer T to store the number of test cases.
-    cin >> T; // Read the total number of test cases.
+    int t;
+    if (!(cin >> t)) return 0;
 
-    // Loop T times, once for each test case.
-    while (T--) {
-        int A, B; // Declare two integers A and B for the current test case.
-        cin >> A >> B; // Read the two integers A and B.
-
-        // Calculate the remainder when A is divided by B using the modulo operator (%).
-        // Print the result followed by a newline character.
-        cout << (A % B) << "\n";
+    while (t--) {
+        int a, b;
+        cin >> a >> b;
+        // The remainder operator % is efficient and correct for these constraints.
+        cout << (a % b) << "\n";
     }
 
-    return 0; // Indicate successful execution of the program.
+    return 0;
 }
