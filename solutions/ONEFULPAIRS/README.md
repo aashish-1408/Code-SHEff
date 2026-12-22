@@ -1,60 +1,62 @@
 # [Oneful Pairs (ONEFULPAIRS)](https://www.codechef.com/problems/ONEFULPAIRS)
+
 - **Difficulty Rating**: 374
 - **Solved in**: 1 attempt(s)
 
 ## Problem Summary
-
-The problem asks us to determine if a given pair of positive integers `(a, b)` is "oneful". A pair `(a, b)` is defined as oneful if the expression `a + b + (a * b)` evaluates to `111`. We need to output "Yes" if the pair is oneful, and "No" otherwise. The input integers `a` and `b` are constrained to be between 1 and 100, inclusive.
+Given two positive integers $a$ and $b$, we need to determine if they satisfy the "Oneful" condition. A pair is considered "Oneful" if the result of the expression $a + b + (a \times b)$ is exactly equal to $111$. We must output "Yes" if the condition is met, and "No" otherwise.
 
 ## Intuition & Mathematical Observation
+The problem asks us to evaluate a simple arithmetic expression based on two inputs. 
+- The expression is: $f(a, b) = a + b + ab$.
+- We are given constraints $1 \le a, b \le 1000$.
+- The maximum possible value for this expression is $1000 + 1000 + (1000 \times 1000) = 1,002,000$.
+- Since $1,002,000$ is well within the range of a standard 32-bit integer (which goes up to $\approx 2 \times 10^9$), we can perform the calculation directly using `int` or `long long`.
 
-The problem statement directly provides the condition for a pair `(a, b)` to be oneful: `a + b + (a * b) == 111`.
-This means we don't need to derive any complex mathematical properties or algorithms. The solution is a straightforward implementation of this given condition.
-
-Our approach will be:
-1. Read the two integers, `a` and `b`.
-2. Calculate the value of the expression `a + b + (a * b)`.
-3. Compare this calculated value with `111`.
-4. If they are equal, print "Yes". Otherwise, print "No".
-
-Given the constraints `1 <= a, b <= 100`, the maximum possible value for `a + b + (a * b)` would occur when `a = 100` and `b = 100`:
-`100 + 100 + (100 * 100) = 200 + 10000 = 10200`.
-This value fits comfortably within standard integer types (like `int` or `long long` in C++), so there's no concern about overflow. The use of `long long` in the provided solution is perfectly safe, though `int` would also suffice for these constraints.
+The logic is a straightforward conditional check:
+1. Read $a$ and $b$.
+2. Compute $result = a + b + (a \times b)$.
+3. Compare $result$ with $111$.
 
 ## Complexity Analysis
-
--   **Time Complexity**: $O(1)$
-    The solution involves a fixed number of operations: reading two integers, performing two additions and one multiplication, and then a comparison and a print operation. These operations take constant time regardless of the magnitude of `a` and `b` (within their given constraints). Therefore, the time complexity is constant.
-
--   **Space Complexity**: $O(1)$
-    The solution uses a constant amount of memory to store the two input integers `a` and `b`, and potentially a temporary variable for the calculation. No additional data structures are used that would scale with input size. Thus, the space complexity is constant.
+- **Time Complexity**: $O(1)$ — The solution performs a constant number of arithmetic operations regardless of the input values.
+- **Space Complexity**: $O(1)$ — We only use a fixed amount of memory to store the two input variables and the result.
 
 ## Solution Code
 
 ```cpp
-#include <iostream> // Required for input/output operations
+#include <bits/stdc++.h>
+using namespace std;
+
+/**
+ * Problem Analysis:
+ * We are given two positive integers a and b.
+ * We need to check if a + b + (a * b) == 111.
+ * 
+ * Constraints: 1 <= a, b <= 1000.
+ * The maximum value of a + b + (a * b) would be 1000 + 1000 + (1000 * 1000) = 1,002,000.
+ * This fits comfortably within a standard 32-bit signed integer (int), 
+ * but using long long is safer practice in competitive programming to avoid overflow.
+ */
 
 int main() {
-    // Optimize C++ standard streams for faster input/output.
-    // This is good practice for competitive programming, though not strictly
-    // necessary for problems with very small input/output like this one.
-    std::ios_base::sync_with_stdio(false);
-    std::cin.tie(NULL);
+    // Fast I/O setup
+    ios_base::sync_with_stdio(false);
+    cin.tie(NULL);
 
-    long long a, b; // Declare two variables to store the input integers.
-                    // Using long long is safe, though int would also work
-                    // given the constraints (1 <= a, b <= 100).
+    long long a, b;
+    if (!(cin >> a >> b)) return 0;
 
-    std::cin >> a >> b; // Read the two integers from standard input.
+    // Calculate the expression
+    long long result = a + b + (a * b);
 
-    // Check the oneful condition: a + b + (a * b) == 111
-    if (a + b + (a * b) == 111) {
-        std::cout << "Yes\n"; // If the condition is true, print "Yes".
+    // Check if the result equals 111
+    if (result == 111) {
+        cout << "Yes" << "\n";
     } else {
-        std::cout << "No\n";  // Otherwise, print "No".
+        cout << "No" << "\n";
     }
 
-    return 0; // Indicate successful execution of the program.
+    return 0;
 }
-
 ```

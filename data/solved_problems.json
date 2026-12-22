@@ -1,5 +1,5 @@
 {
-  "total_solved": 13,
+  "total_solved": 17,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -13,7 +13,11 @@
     "FLOW006",
     "WATERCONS",
     "MARKSTW",
-    "FLOW007"
+    "FLOW007",
+    "ONEFULPAIRS",
+    "FIT",
+    "BESTOFTWO",
+    "FLOW004"
   ],
   "failed_codes": [],
   "history": [
@@ -107,6 +111,34 @@
       "status": "Accepted",
       "attempts": 2,
       "time": "2026-12-22 16:47:27"
+    },
+    {
+      "code": "ONEFULPAIRS",
+      "name": "Oneful Pairs",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-22 20:03:07"
+    },
+    {
+      "code": "FIT",
+      "name": "Fitness",
+      "status": "Accepted",
+      "attempts": 2,
+      "time": "2026-12-22 20:05:17"
+    },
+    {
+      "code": "BESTOFTWO",
+      "name": "Best of Two",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-22 20:06:18"
+    },
+    {
+      "code": "FLOW004",
+      "name": "First and Last Digit",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-22 20:07:34"
     }
   ]
 }

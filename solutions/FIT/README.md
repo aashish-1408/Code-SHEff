@@ -1,56 +1,61 @@
 # [Fitness (FIT)](https://www.codechef.com/problems/FIT)
+
 - **Difficulty Rating**: 258
-- **Solved in**: 1 attempt(s)
+- **Solved in**: 2 attempt(s)
 
 ## Problem Summary
-The problem asks us to calculate the total distance a chef travels in a week for work. The chef walks $X$ km to the office and $X$ km back home each day. The office is open 5 days a week.
+Chef goes to his office and comes back home every day. The distance between his home and office is $X$ km. Given that the office is open 5 days a week, calculate the total distance Chef travels in a week.
 
 ## Intuition & Mathematical Observation
-The core of the problem is to break down the total weekly distance into smaller, manageable parts.
+To solve this problem, we need to break down the daily and weekly travel:
+1. **Daily Distance**: Chef travels $X$ km to the office and $X$ km back home. Therefore, the total distance per day is $X + X = 2X$.
+2. **Weekly Distance**: Since the office is open 5 days a week, we multiply the daily distance by 5:
+   $$\text{Total Distance} = (2X) \times 5 = 10X$$
 
-1.  **Daily Travel Distance**: The chef travels $X$ km to the office and $X$ km back home. Therefore, the total distance traveled in a single day is $X + X = 2 \times X$ km.
-
-2.  **Weekly Travel Distance**: The office is open for 5 days a week. So, to find the total distance traveled in a week, we multiply the daily travel distance by the number of working days:
-    Total Weekly Distance = (Daily Travel Distance) $\times$ (Number of Working Days)
-    Total Weekly Distance = $(2 \times X) \times 5$
-
-    This simplifies to $10 \times X$ km.
-
-The problem statement also mentions that the input $X$ can be up to $10^5$. When we calculate $2 \times X \times 5$, the maximum value can be $10 \times 10^5 = 10^6$. This value fits within a standard 32-bit integer type. However, to be safe and to handle potential intermediate calculations or slightly larger constraints in similar problems, using a `long long` for the total distance is a good practice.
+By simply multiplying the input $X$ by 10, we obtain the total distance traveled in a week.
 
 ## Complexity Analysis
-- **Time Complexity**: $O(1)$
-    The solution involves a fixed number of arithmetic operations (multiplication and addition) for each test case, regardless of the input value of $X$. The loop runs $T$ times, where $T$ is the number of test cases. Thus, for each test case, the time complexity is constant.
-
-- **Space Complexity**: $O(1)$
-    The solution uses a constant amount of extra space to store variables like `t`, `x`, and `total_distance`. This amount of space does not depend on the input size.
+- **Time Complexity**: $O(T)$, where $T$ is the number of test cases, as we perform a constant time calculation for each test case.
+- **Space Complexity**: $O(1)$, as we only use a few integer variables regardless of the input size.
 
 ## Solution Code
+
 ```cpp
-#include <bits/stdc++.h>
+#include <iostream>
+
 using namespace std;
 
+/**
+ * Problem Analysis:
+ * Chef travels X km to the office and X km back home.
+ * Total distance per day = X + X = 2 * X.
+ * The office is open 5 days a week.
+ * Total distance per week = (2 * X) * 5 = 10 * X.
+ * 
+ * Complexity:
+ * Time Complexity: O(T), where T is the number of test cases.
+ * Space Complexity: O(1).
+ */
+
 int main() {
-    // Optimize C++ standard streams for competitive programming
+    // Optimize standard I/O operations for faster execution
     ios_base::sync_with_stdio(false);
     cin.tie(NULL);
 
-    int t; // Number of test cases
-    cin >> t;
+    int t;
+    if (!(cin >> t)) return 0;
+    
     while (t--) {
-        int x; // Distance to the office in km
-        cin >> x;
-
-        // Chef walks X km to the office and X km back home.
-        // So, daily travel is 2 * X km.
-        // The office is open 5 days a week.
-        // Total weekly travel = (2 * X) * 5
-        // Using long long for total_distance to ensure no overflow,
-        // although for the given constraints, int would suffice.
-        long long total_distance = (long long)2 * x * 5;
-
+        int x;
+        if (!(cin >> x)) break;
+        
+        // Calculation: 2 trips per day * 5 days = 10 * X
+        // Given X <= 10, the result is at most 100, which fits in int.
+        int total_distance = x * 10;
+        
         cout << total_distance << "\n";
     }
+
     return 0;
 }
 ```
