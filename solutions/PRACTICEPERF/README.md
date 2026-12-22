@@ -1,71 +1,58 @@
-# Practice makes us perfect (PRACTICEPERF)
+# [Practice makes us perfect (PRACTICEPERF)](https://www.codechef.com/problems/PRACTICEPERF)
+
 - **Difficulty Rating**: 467
-- **Solved in**: 1 attempt(s)
+- **Solved in**: 2 attempt(s)
 
 ## Problem Summary
-The problem asks us to determine how many weeks Chef met his practice target. Chef has a target of solving at least 10 problems each week. We are given the number of problems solved by Chef in four consecutive weeks. We need to count how many of these four weeks Chef achieved his goal of solving 10 or more problems.
+The Chef has been practicing for 4 weeks. We are given 4 integers representing the number of problems solved by the Chef in each of those 4 weeks. The goal is to determine how many of these weeks the Chef solved at least 10 problems.
 
 ## Intuition & Mathematical Observation
-The problem is straightforward. For each of the four weeks, we need to check if the number of problems solved is greater than or equal to 10. If it is, we increment a counter. After checking all four weeks, the value of the counter will be our answer.
-
-Let $P_1, P_2, P_3, P_4$ be the number of problems solved in week 1, week 2, week 3, and week 4, respectively.
-We need to calculate the sum of indicators:
-$I(P_1 \ge 10) + I(P_2 \ge 10) + I(P_3 \ge 10) + I(P_4 \ge 10)$
-where $I(\cdot)$ is the indicator function, which is 1 if the condition inside is true, and 0 otherwise.
+The problem asks us to evaluate a condition for each of the 4 given inputs. 
+1. We are provided with an array or a sequence of 4 integers.
+2. For each integer $P_i$ (where $i$ ranges from 1 to 4), we check if $P_i \ge 10$.
+3. We maintain a counter that increments every time the condition $P_i \ge 10$ evaluates to true.
+4. Since the number of weeks is fixed at 4, we can process this using a simple loop or four individual conditional checks.
 
 ## Complexity Analysis
-- **Time Complexity**: $O(1)$
-    The program reads four integer inputs and performs a constant number of comparisons (four `if` statements). The operations are independent of the input values' magnitude, making the time complexity constant.
-
-- **Space Complexity**: $O(1)$
-    The program uses a fixed number of integer variables (`p1`, `p2`, `p3`, `p4`, `weeks_met_target`) regardless of the input size. Therefore, the space complexity is constant.
+- **Time Complexity**: $O(1)$ — The input size is fixed at 4, so the operations are constant regardless of the input values.
+- **Space Complexity**: $O(1)$ — We only use a few integer variables to store the input and the counter, requiring constant extra space.
 
 ## Solution Code
-```cpp
-#include <bits/stdc++.h> // Includes all standard libraries, as requested
 
-using namespace std; // Uses the standard namespace, as requested
+```cpp
+#include <iostream>
+#include <vector>
+
+using namespace std;
+
+/**
+ * Problem: PRACTICEPERF
+ * The task is to count how many weeks out of 4 the Chef solved at least 10 problems.
+ * Time Complexity: O(1)
+ * Space Complexity: O(1)
+ */
 
 int main() {
-    // Optimize C++ standard streams for faster input/output.
-    // This is a common practice in competitive programming.
+    // Optimize I/O operations
     ios_base::sync_with_stdio(false);
     cin.tie(NULL);
 
-    // Declare four integer variables to store the number of problems
-    // solved in each of the four weeks.
-    int p1, p2, p3, p4;
+    int p[4];
+    int count = 0;
 
-    // Read the four integers from a single line of input.
-    cin >> p1 >> p2 >> p3 >> p4;
-
-    // Initialize a counter to keep track of how many weeks Chef met his target.
-    int weeks_met_target = 0;
-
-    // Check if Chef solved at least 10 problems in the first week.
-    if (p1 >= 10) {
-        weeks_met_target++; // If yes, increment the counter.
+    // Read the 4 integers
+    for (int i = 0; i < 4; ++i) {
+        if (cin >> p[i]) {
+            // Check if the target of 10 is met
+            if (p[i] >= 10) {
+                count++;
+            }
+        }
     }
 
-    // Check for the second week.
-    if (p2 >= 10) {
-        weeks_met_target++;
-    }
+    // Output the final count
+    cout << count << endl;
 
-    // Check for the third week.
-    if (p3 >= 10) {
-        weeks_met_target++;
-    }
-
-    // Check for the fourth week.
-    if (p4 >= 10) {
-        weeks_met_target++;
-    }
-
-    // Output the final count of weeks where the target was met,
-    // followed by a newline character.
-    cout << weeks_met_target << "\n";
-
-    return 0; // Indicate successful program execution.
+    return 0;
 }
 ```

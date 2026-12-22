@@ -1,5 +1,5 @@
 {
-  "total_solved": 17,
+  "total_solved": 20,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -17,7 +17,10 @@
     "ONEFULPAIRS",
     "FIT",
     "BESTOFTWO",
-    "FLOW004"
+    "FLOW004",
+    "BIRYANI",
+    "TAXSAVING",
+    "PRACTICEPERF"
   ],
   "failed_codes": [],
   "history": [
@@ -139,6 +142,27 @@
       "status": "Accepted",
       "attempts": 1,
       "time": "2026-12-22 20:07:34"
+    },
+    {
+      "code": "BIRYANI",
+      "name": "Biryani classes",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-22 22:31:25"
+    },
+    {
+      "code": "TAXSAVING",
+      "name": "Saving Taxes",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-22 22:33:13"
+    },
+    {
+      "code": "PRACTICEPERF",
+      "name": "Practice makes us perfect",
+      "status": "Accepted",
+      "attempts": 2,
+      "time": "2026-12-22 22:35:12"
     }
   ]
 }

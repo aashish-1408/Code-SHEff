@@ -1,49 +1,60 @@
 # [Biryani classes (BIRYANI)](https://www.codechef.com/problems/BIRYANI)
+
 - **Difficulty Rating**: 257
 - **Solved in**: 1 attempt(s)
 
 ## Problem Summary
-The problem asks us to calculate the total cost of biryani for a given number of customers and the price per biryani. We are given two integers: `x`, the number of customers, and `y`, the price of one biryani. We need to output the total cost.
+Chef wants to attend Biryani classes for $X$ weeks, and the cost of the classes per week is $Y$ coins. We need to calculate the total amount of money Chef has to pay to attend all the classes.
 
 ## Intuition & Mathematical Observation
-The problem is a straightforward multiplication problem. If there are `x` customers and each customer buys one biryani at a price of `y`, the total cost will be the product of the number of customers and the price per biryani.
+The problem is a straightforward application of multiplication. Since Chef attends $X$ weeks and pays $Y$ coins each week, the total cost is simply the product of the number of weeks and the cost per week:
+$$\text{Total Cost} = X \times Y$$
 
-Mathematically, this can be represented as:
-Total Cost = Number of Customers × Price per Biryani
-Total Cost = `x` × `y`
-
-The problem statement implies that each customer will buy exactly one biryani. Therefore, we just need to multiply the two given values.
+Given the constraints ($1 \le X, Y \le 100$), the maximum possible result is $100 \times 100 = 10,000$, which easily fits within a standard integer data type.
 
 ## Complexity Analysis
-- **Time Complexity**: $O(1)$
-  The solution involves a single multiplication operation for each test case. The number of operations does not depend on the input size (beyond the fixed time to read the input).
-
-- **Space Complexity**: $O(1)$
-  The solution uses a constant amount of extra space to store variables like `t`, `x`, and `y`. This space requirement does not grow with the input size.
+- **Time Complexity**: $O(T)$, where $T$ is the number of test cases. For each test case, we perform a constant time multiplication operation.
+- **Space Complexity**: $O(1)$, as we only use a fixed amount of memory to store the input variables and the result.
 
 ## Solution Code
+
 ```cpp
 #include <bits/stdc++.h>
 using namespace std;
 
+/**
+ * Problem Analysis:
+ * The problem asks for the total cost of Biryani classes.
+ * Chef attends X weeks, and the cost per week is Y coins.
+ * The total cost is simply the product of X and Y.
+ * 
+ * Constraints:
+ * 1 <= T <= 10^4
+ * 1 <= X, Y <= 100
+ * 
+ * Complexity:
+ * Time Complexity: O(T), where T is the number of test cases.
+ * Space Complexity: O(1), as we only use a few variables.
+ */
+
 int main() {
-    // Optimize C++ standard streams for competitive programming
+    // Fast I/O setup for performance
     ios_base::sync_with_stdio(false);
     cin.tie(NULL);
 
-    int t; // Variable to store the number of test cases
-    cin >> t; // Read the number of test cases
-
-    // Loop through each test case
+    int t;
+    if (!(cin >> t)) return 0;
+    
     while (t--) {
-        long long x, y; // x: number of customers, y: price per biryani
-        cin >> x >> y; // Read the input values for the current test case
-
-        // Calculate the total cost by multiplying the number of customers by the price per biryani
-        // Use long long for the result to avoid potential integer overflow, as x and y can be large.
-        cout << x * y << "\n"; // Print the total cost followed by a newline character
+        long long x, y;
+        if (cin >> x >> y) {
+            // Calculate total cost
+            long long total_cost = x * y;
+            // Output the result
+            cout << total_cost << "\n";
+        }
     }
 
-    return 0; // Indicate successful execution
+    return 0;
 }
 ```
