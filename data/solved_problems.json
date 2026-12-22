@@ -1,9 +1,14 @@
 {
-  "total_solved": 3,
+  "total_solved": 8,
   "solved_codes": [
     "START01",
     "FLOW001",
-    "HS08TEST"
+    "HS08TEST",
+    "CCLEARN",
+    "INSTNOODLE",
+    "INTEST",
+    "GDTURN",
+    "CBSPEED"
   ],
   "failed_codes": [],
   "history": [
@@ -27,6 +32,41 @@
       "status": "Accepted",
       "attempts": 1,
       "time": "2026-12-22 07:58:22"
+    },
+    {
+      "code": "CCLEARN",
+      "name": "CodeChef Learn Problem Solving",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-22 12:08:44"
+    },
+    {
+      "code": "INSTNOODLE",
+      "name": "Chef and Instant Noodles",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-22 12:10:31"
+    },
+    {
+      "code": "INTEST",
+      "name": "Enormous Input Test",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-22 12:11:27"
+    },
+    {
+      "code": "GDTURN",
+      "name": "Good Turn",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-22 12:12:35"
+    },
+    {
+      "code": "CBSPEED",
+      "name": "Chef and Brain Speed",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-22 12:14:30"
     }
   ]
 }

@@ -4,18 +4,18 @@
 - **Solved in**: 1 attempt(s)
 
 ## Problem Summary
-The problem asks us to determine if Chef is prone to errors based on his brain speed. We are given two integers: $X$ (the threshold speed) and $Y$ (the current speed). Chef is considered prone to errors if his current speed $Y$ is strictly greater than the threshold $X$. Otherwise, he is not.
+Chef has a threshold speed $X$ and a current speed $Y$. If Chef's current speed $Y$ is strictly greater than the threshold speed $X$, he is prone to making errors. We need to determine if Chef is prone to errors based on these two values.
 
 ## Intuition & Mathematical Observation
-The logic is a straightforward comparison:
+The problem is a straightforward conditional check. We are given two integers, $X$ and $Y$:
 - If $Y > X$, the condition for being prone to errors is met, so we output `YES`.
-- If $Y \le X$, the condition is not met, so we output `NO`.
+- Otherwise (if $Y \le X$), the condition is not met, so we output `NO`.
 
-Since the constraints are small ($1 \le X, Y \le 100$), a simple `if-else` statement is sufficient to handle the logic efficiently.
+Since the constraints are very small ($1 \le X, Y \le 100$), a simple `if-else` statement is sufficient to solve the problem efficiently.
 
 ## Complexity Analysis
-- **Time Complexity**: $O(1)$ per test case, as we only perform a single comparison operation.
-- **Space Complexity**: $O(1)$, as we only use a constant amount of extra space to store the two input integers.
+- **Time Complexity**: $O(1)$ per test case, as we only perform a single comparison.
+- **Space Complexity**: $O(1)$, as we only use a constant amount of extra space for variables.
 
 ## Solution Code
 
@@ -26,23 +26,23 @@ using namespace std;
 /**
  * Problem Analysis:
  * The problem asks us to compare two integers X (threshold) and Y (current speed).
- * If Y > X, Chef is prone to errors (YES).
- * Otherwise, Chef is not prone to errors (NO).
+ * Chef is prone to errors if Y > X.
  * 
- * Constraints: 1 <= X, Y <= 100.
- * Time Complexity: O(1) per test case.
- * Space Complexity: O(1).
+ * Constraints:
+ * 1 <= X, Y <= 100
+ * Time complexity: O(1) per test case.
+ * Space complexity: O(1).
  */
 
 int main() {
-    // Optimize standard I/O operations for speed
+    // Fast I/O setup
     ios_base::sync_with_stdio(false);
     cin.tie(NULL);
 
     int X, Y;
-    // Read the threshold limit X and current speed Y
+    // Read the threshold speed X and current speed Y
     if (cin >> X >> Y) {
-        // Check if current speed is strictly greater than the threshold
+        // Check if current speed is greater than threshold
         if (Y > X) {
             cout << "YES" << "\n";
         } else {
