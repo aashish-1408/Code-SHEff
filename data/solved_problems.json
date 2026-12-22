@@ -1,6 +1,32 @@
 {
-  "total_solved": 0,
-  "solved_codes": [],
+  "total_solved": 3,
+  "solved_codes": [
+    "START01",
+    "FLOW001",
+    "HS08TEST"
+  ],
   "failed_codes": [],
-  "history": []
+  "history": [
+    {
+      "code": "START01",
+      "name": "Number Mirror",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-22 07:55:38"
+    },
+    {
+      "code": "FLOW001",
+      "name": "Add Two Numbers",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-22 07:57:30"
+    },
+    {
+      "code": "HS08TEST",
+      "name": "ATM",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-22 07:58:22"
+    }
+  ]
 }
