@@ -1,72 +1,56 @@
 # [Masterchef finals (TOP10)](https://www.codechef.com/problems/TOP10)
+
 - **Difficulty Rating**: 255
 - **Solved in**: 1 attempt(s)
 
 ## Problem Summary
-
-The problem asks us to determine if Chef has made it to the "top 10" in the Masterchef finals. We are given Chef's rank, `X`, for a specific test case. We need to output "YES" if Chef's rank is among the top 10 (i.e., 1st, 2nd, ..., up to 10th), and "NO" otherwise. This process needs to be repeated for `T` independent test cases.
+Chef has participated in a competition and achieved a rank of $X$. We need to determine if Chef has qualified for the "Top 10" list. If the rank $X$ is less than or equal to 10, output "YES"; otherwise, output "NO".
 
 ## Intuition & Mathematical Observation
+The problem asks for a simple conditional check. Since the "Top 10" includes ranks 1 through 10, any integer $X$ that satisfies the inequality $X \le 10$ qualifies. 
 
-The core of this problem lies in understanding what "top 10" means in terms of rank. In competitive scenarios, a lower rank number indicates a better position. For Chef to be in the "top 10", their rank `X` must be one of the following: 1, 2, 3, 4, 5, 6, 7, 8, 9, or 10.
+- If $1 \le X \le 10$, the condition is true.
+- If $X > 10$, the condition is false.
 
-Mathematically, this condition can be expressed as:
-`X <= 10`
-
-If Chef's rank `X` satisfies this inequality, then Chef is in the top 10, and we should output "YES". Otherwise, if `X` is greater than 10 (e.g., 11, 12, etc.), Chef is not in the top 10, and we should output "NO".
-
-The problem is a straightforward conditional check based on this simple observation.
+This can be implemented using a standard `if-else` statement.
 
 ## Complexity Analysis
-
--   **Time Complexity**: $O(T)$
-    -   The program reads the number of test cases, `T`.
-    -   Inside the `while (T--)` loop, for each test case:
-        -   It reads an integer `X` ($O(1)$ operation).
-        -   It performs a single comparison `X <= 10` ($O(1)$ operation).
-        -   It prints a short string ("YES" or "NO") ($O(1)$ operation).
-    -   Since these constant-time operations are performed `T` times, the total time complexity is directly proportional to the number of test cases, $O(T)$. The `ios_base::sync_with_stdio(false); cin.tie(NULL);` lines contribute $O(1)$ to the overall time.
-
--   **Space Complexity**: $O(1)$
-    -   The program uses a few integer variables (`T`, `X`) to store input and loop counters. The memory required for these variables is constant and does not depend on the input values or the number of test cases.
-    -   Therefore, the space complexity is constant, $O(1)$.
+- **Time Complexity**: $O(T)$, where $T$ is the number of test cases. For each test case, we perform a constant time comparison operation.
+- **Space Complexity**: $O(1)$, as we only use a single variable to store the rank $X$ for each test case.
 
 ## Solution Code
 
 ```cpp
-#include <bits/stdc++.h> // Includes all standard libraries
-
-// Using the standard namespace to avoid typing std:: repeatedly
+#include <bits/stdc++.h>
 using namespace std;
 
+/**
+ * Problem: Masterchef finals
+ * Logic: Chef makes it to the top 10 if his rank X is less than or equal to 10.
+ * Time Complexity: O(T) where T is the number of test cases.
+ * Space Complexity: O(1) as we only use a single integer variable per test case.
+ */
+
 int main() {
-    // Optimize C++ standard streams for faster input/output.
-    // ios_base::sync_with_stdio(false) unties C++ streams from C standard streams,
-    // which can speed up I/O operations significantly.
-    // cin.tie(NULL) prevents cout from flushing before cin reads input,
-    // further optimizing I/O, especially in competitive programming.
+    // Optimize standard I/O operations for competitive programming
     ios_base::sync_with_stdio(false);
     cin.tie(NULL);
 
-    int T; // Declare an integer variable 'T' to store the number of test cases.
-    cin >> T; // Read the value of 'T' from standard input.
-
-    // Loop 'T' times, once for each test case.
-    // The 'T--' decrements T after each iteration, and the loop continues as long as T is greater than 0.
-    while (T--) {
-        int X; // Declare an integer variable 'X' to store Chef's rank for the current test case.
-        cin >> X; // Read the value of 'X' from standard input.
-
-        // Check if Chef's rank 'X' is less than or equal to 10.
-        // If the rank is 10 or less, Chef made it to the top 10.
-        if (X <= 10) {
-            cout << "YES\n"; // Output "YES" followed by a newline character.
+    int t;
+    if (!(cin >> t)) return 0;
+    
+    while (t--) {
+        long long x;
+        cin >> x;
+        
+        // Check if rank is within the top 10
+        if (x <= 10) {
+            cout << "YES" << "\n";
         } else {
-            // If Chef's rank is greater than 10, Chef did not make it to the top 10.
-            cout << "NO\n"; // Output "NO" followed by a newline character.
+            cout << "NO" << "\n";
         }
     }
-
-    return 0; // Indicate that the program executed successfully.
+    
+    return 0;
 }
 ```

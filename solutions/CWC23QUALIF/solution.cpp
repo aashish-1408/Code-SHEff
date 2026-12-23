@@ -1,30 +1,31 @@
 #include <bits/stdc++.h>
-
 using namespace std;
 
+/**
+ * Problem: Cricket World Cup Qualifier
+ * Logic: A team qualifies if their score X is >= 12.
+ * Time Complexity: O(1) per test case
+ * Space Complexity: O(1)
+ */
+
 int main() {
-    // Optimize C++ standard streams for faster input/output.
-    // This is a common practice in competitive programming.
+    // Fast I/O
     ios_base::sync_with_stdio(false);
     cin.tie(NULL);
 
-    // Declare an integer variable X to store the total points scored by the team.
-    int X;
-
-    // Read the total points X from standard input.
-    cin >> X;
-
-    // Check if the team has scored 12 or more points.
-    // According to the problem statement, a team qualifies if they score 12 or more points.
-    if (X >= 12) {
-        // If the team has scored 12 or more points, print "Yes".
-        // The output format requires "Yes" or "No", case-insensitive, so "Yes" is fine.
-        cout << "Yes\n";
-    } else {
-        // Otherwise (if X is less than 12), the team does not qualify. Print "No".
-        cout << "No\n";
+    // The problem description implies a single input X, 
+    // but standard competitive programming practice often involves 
+    // reading until EOF or a specific number of test cases.
+    // Given the constraints and format, we read the single integer X.
+    
+    long long X;
+    if (cin >> X) {
+        if (X >= 12) {
+            cout << "Yes" << "\n";
+        } else {
+            cout << "No" << "\n";
+        }
     }
 
-    // Return 0 to indicate successful execution of the program.
     return 0;
 }
