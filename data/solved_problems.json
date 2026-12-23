@@ -1,5 +1,5 @@
 {
-  "total_solved": 29,
+  "total_solved": 33,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -29,9 +29,15 @@
     "DETSCORE",
     "SNDMAX",
     "TOP10",
-    "CWC23QUALIF"
+    "CWC23QUALIF",
+    "LUCKYSEVEN",
+    "LUDO",
+    "TSORT",
+    "CABS"
   ],
-  "failed_codes": [],
+  "failed_codes": [
+    "SEARCHINARR"
+  ],
   "history": [
     {
       "code": "START01",
@@ -235,6 +241,34 @@
       "status": "Accepted",
       "attempts": 1,
       "time": "2026-12-23 19:45:15"
+    },
+    {
+      "code": "LUCKYSEVEN",
+      "name": "Lucky Seven",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-23 22:16:58"
+    },
+    {
+      "code": "LUDO",
+      "name": "Chef Plays Ludo",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-23 22:18:53"
+    },
+    {
+      "code": "TSORT",
+      "name": "Simple Sorting",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-23 22:21:43"
+    },
+    {
+      "code": "CABS",
+      "name": "The Cheaper Cab",
+      "status": "Accepted",
+      "attempts": 2,
+      "time": "2026-12-23 22:23:57"
     }
   ]
 }
