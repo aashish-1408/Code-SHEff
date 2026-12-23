@@ -1,5 +1,5 @@
 {
-  "total_solved": 20,
+  "total_solved": 23,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -20,7 +20,10 @@
     "FLOW004",
     "BIRYANI",
     "TAXSAVING",
-    "PRACTICEPERF"
+    "PRACTICEPERF",
+    "TEST",
+    "AVGPROBLEM",
+    "FCTRL2"
   ],
   "failed_codes": [],
   "history": [
@@ -163,6 +166,27 @@
       "status": "Accepted",
       "attempts": 2,
       "time": "2026-12-22 22:35:12"
+    },
+    {
+      "code": "TEST",
+      "name": "Life, the Universe, and Everything",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-23 11:51:52"
+    },
+    {
+      "code": "AVGPROBLEM",
+      "name": "Greater Average",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-23 11:53:01"
+    },
+    {
+      "code": "FCTRL2",
+      "name": "Small factorials",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-23 11:54:46"
     }
   ]
 }
