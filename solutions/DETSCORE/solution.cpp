@@ -1,31 +1,44 @@
-#include <bits/stdc++.h> // Include all standard libraries
-
-// Use the standard namespace
+#include <bits/stdc++.h>
 using namespace std;
 
+/**
+ * Problem Analysis:
+ * Total points for the problem = X
+ * Number of test cases = 10
+ * Points per test case = X / 10
+ * Chef passes N test cases.
+ * Chef's score = (X / 10) * N
+ * 
+ * Constraints:
+ * 1 <= T <= 100
+ * 10 <= X <= 200
+ * 0 <= N <= 10
+ * X is a multiple of 10.
+ * 
+ * Since X is a multiple of 10, X/10 will always be an integer.
+ * The maximum possible score is 200, which fits comfortably in a standard integer.
+ */
+
 int main() {
-    // Optimize C++ standard streams for faster input/output.
-    // This unties cin from cout and prevents synchronization with C's stdio.
+    // Fast I/O setup
     ios_base::sync_with_stdio(false);
     cin.tie(NULL);
 
-    int T; // Declare variable for number of test cases
-    cin >> T; // Read the number of test cases
-
-    // Loop through each test case
-    while (T--) {
-        int X, N; // Declare variables for total points and passed test cases
-        cin >> X >> N; // Read X (total points) and N (passed test cases) for the current test case
-
-        // The problem states there are exactly 10 test cases, and each is worth the same number of points.
-        // Also, X is guaranteed to be a multiple of 10.
-        // So, points per test case = X / 10.
-        // Chef's total score is (points per test case) * (number of passed test cases).
-        int score = (X / 10) * N;
-
-        // Output the calculated score followed by a newline
+    int t;
+    if (!(cin >> t)) return 0;
+    
+    while (t--) {
+        long long x, n;
+        cin >> x >> n;
+        
+        // Calculate points per test case
+        long long points_per_case = x / 10;
+        
+        // Calculate total score
+        long long score = points_per_case * n;
+        
         cout << score << "\n";
     }
-
-    return 0; // Indicate successful execution
+    
+    return 0;
 }

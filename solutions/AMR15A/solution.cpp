@@ -6,15 +6,15 @@ using namespace std;
  * Approach:
  * 1. Read the number of soldiers N.
  * 2. Iterate through the N weapon counts.
- * 3. Maintain two counters: 'lucky' (even) and 'unlucky' (odd).
- * 4. Compare the counters: if lucky > unlucky, print "READY FOR BATTLE", else "NOT READY".
+ * 3. Count how many soldiers have an even number of weapons (lucky) and how many have an odd number (unlucky).
+ * 4. Compare the counts: if lucky > unlucky, print "READY FOR BATTLE", else "NOT READY".
  * 
  * Time Complexity: O(N) where N is the number of soldiers.
  * Space Complexity: O(1) as we only store counters.
  */
 
 int main() {
-    // Optimize I/O operations
+    // Fast I/O for performance
     ios_base::sync_with_stdio(false);
     cin.tie(NULL);
 
@@ -28,7 +28,7 @@ int main() {
         int weapons;
         cin >> weapons;
         
-        // Check if the number of weapons is even or odd
+        // A number is even if it is divisible by 2
         if (weapons % 2 == 0) {
             lucky++;
         } else {
@@ -36,8 +36,7 @@ int main() {
         }
     }
 
-    // Determine if the army is ready based on the condition:
-    // lucky count must be strictly greater than unlucky count.
+    // Check the condition: strictly greater than
     if (lucky > unlucky) {
         cout << "READY FOR BATTLE" << "\n";
     } else {

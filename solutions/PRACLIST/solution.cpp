@@ -1,27 +1,31 @@
-#include <bits/stdc++.h> // Includes all standard libraries
+#include <bits/stdc++.h>
+using namespace std;
+
+/**
+ * Problem: How many unattempted problems
+ * Logic: The number of unattempted problems is simply the total number of problems (X)
+ * minus the number of attempted problems (Y).
+ * Time Complexity: O(1)
+ * Space Complexity: O(1)
+ */
 
 int main() {
-    // Optimize C++ standard streams for faster input/output.
-    // This unties cin/cout from the C standard I/O library and
-    // disables synchronization with C's stdio.
-    std::ios_base::sync_with_stdio(false);
-    std::cin.tie(NULL);
+    // Optimize standard I/O operations for competitive programming
+    ios_base::sync_with_stdio(false);
+    cin.tie(NULL);
 
-    // Declare two integer variables to store the input values.
-    // X: total count of 'All Problems' in the Beginner section.
-    // Y: count of 'Attempted' problems among them.
-    int X, Y;
+    // X: Total problems, Y: Attempted problems
+    // Constraints: 1 <= Y <= X <= 1000
+    // Using long long to prevent overflow, though int is sufficient for 1000.
+    long long X, Y;
+    
+    if (cin >> X >> Y) {
+        // The number of unattempted problems is the difference
+        long long unattempted = X - Y;
+        
+        // Output the result
+        cout << unattempted << "\n";
+    }
 
-    // Read the two space-separated integers from standard input.
-    std::cin >> X >> Y;
-
-    // Calculate the number of 'Un-attempted' problems.
-    // This is simply the total problems minus the attempted problems.
-    int unattempted_problems = X - Y;
-
-    // Print the result to standard output, followed by a newline character.
-    std::cout << unattempted_problems << "\n";
-
-    // Indicate successful execution of the program.
     return 0;
 }

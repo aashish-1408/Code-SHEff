@@ -1,5 +1,5 @@
 {
-  "total_solved": 23,
+  "total_solved": 27,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -23,7 +23,11 @@
     "PRACTICEPERF",
     "TEST",
     "AVGPROBLEM",
-    "FCTRL2"
+    "FCTRL2",
+    "AMR15A",
+    "PRACLIST",
+    "DETSCORE",
+    "SNDMAX"
   ],
   "failed_codes": [],
   "history": [
@@ -187,6 +191,34 @@
       "status": "Accepted",
       "attempts": 1,
       "time": "2026-12-23 11:54:46"
+    },
+    {
+      "code": "AMR15A",
+      "name": "Mahasena",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-23 16:28:28"
+    },
+    {
+      "code": "PRACLIST",
+      "name": "How many unattempted problems",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-23 16:37:41"
+    },
+    {
+      "code": "DETSCORE",
+      "name": "Determine the Score",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-23 16:38:34"
+    },
+    {
+      "code": "SNDMAX",
+      "name": "Second Max of Three Numbers",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-23 16:39:35"
     }
   ]
 }
