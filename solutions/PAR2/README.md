@@ -4,50 +4,58 @@
 - **Solved in**: 1 attempt(s)
 
 ## Problem Summary
-The problem asks whether it is possible to divide $N$ chocolates equally between two friends. Since there are exactly two friends, the chocolates can be divided equally if and only if the total number of chocolates $N$ is an even number.
+The problem asks whether a given number of chocolates $N$ can be divided equally between two people. In mathematical terms, we need to determine if $N$ is an even number. If $N$ is divisible by 2, we output "Yes"; otherwise, we output "No".
 
 ## Intuition & Mathematical Observation
-The core of the problem is determining the parity of an integer $N$. 
-- If $N$ is **even**, it can be expressed as $2k$ for some integer $k$. Dividing $2k$ by 2 results in $k$ chocolates for each friend, which is a valid equal distribution.
-- If $N$ is **odd**, it can be expressed as $2k + 1$. Dividing this by 2 results in $k.5$ chocolates per person, which is not possible without breaking the chocolates.
+To divide a quantity into two equal integer parts, the total quantity must be an even number. 
+- An integer $N$ is even if $N \pmod 2 = 0$.
+- An integer $N$ is odd if $N \pmod 2 \neq 0$.
 
-Therefore, we simply need to check if $N \pmod 2 == 0$. If the condition holds, output "Yes"; otherwise, output "No".
+Since the constraints are very small ($1 \le N \le 10$), a simple modulo operation is sufficient to determine the parity of $N$ and provide the correct answer.
 
 ## Complexity Analysis
 - **Time Complexity**: $O(T)$, where $T$ is the number of test cases. For each test case, we perform a constant time $O(1)$ modulo operation.
-- **Space Complexity**: $O(1)$, as we only use a few integer variables regardless of the input size.
+- **Space Complexity**: $O(1)$, as we only use a few variables to store the input and do not require any auxiliary data structures.
 
 ## Solution Code
 
 ```cpp
-#include <bits/stdc++.h> 
-
-// Use the standard namespace to avoid writing std:: repeatedly
+#include <bits/stdc++.h>
 using namespace std;
 
+/**
+ * Problem Analysis:
+ * The problem asks if N chocolates can be divided equally between two people.
+ * This is possible if and only if N is divisible by 2, i.e., N % 2 == 0.
+ * 
+ * Constraints:
+ * 1 <= T <= 10
+ * 1 <= N <= 10
+ * 
+ * Time Complexity: O(T)
+ * Space Complexity: O(1)
+ */
+
 int main() {
-    // Optimize C++ standard streams for faster input/output.
+    // Fast I/O setup
     ios_base::sync_with_stdio(false);
     cin.tie(NULL);
 
-    int T; // Declare an integer variable T for the number of test cases
-    cin >> T; // Read the value of T from standard input
-
-    // Loop T times, once for each test case
-    while (T--) {
-        int N; // Declare an integer variable N for the number of chocolates
-        cin >> N; // Read the value of N for the current test case
-
-        // Check if N is an even number.
-        // An even number is perfectly divisible by 2, leaving a remainder of 0.
-        if (N % 2 == 0) {
-            cout << "Yes\n"; // Output "Yes" followed by a newline
+    int t;
+    if (!(cin >> t)) return 0;
+    
+    while (t--) {
+        long long n;
+        cin >> n;
+        
+        // Check if N is even
+        if (n % 2 == 0) {
+            cout << "Yes" << "\n";
         } else {
-            // If N is odd, it's not perfectly divisible by 2.
-            cout << "No\n"; // Output "No" followed by a newline
+            cout << "No" << "\n";
         }
     }
-
-    return 0; // Indicate successful program execution
+    
+    return 0;
 }
 ```

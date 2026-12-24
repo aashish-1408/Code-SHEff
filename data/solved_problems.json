@@ -1,5 +1,5 @@
 {
-  "total_solved": 41,
+  "total_solved": 44,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -41,7 +41,10 @@
     "TIMELY",
     "PRIZEPOOL",
     "REACHTARGET",
-    "MINHEIGHT"
+    "MINHEIGHT",
+    "TODOLIST",
+    "PAR2",
+    "FSQRT"
   ],
   "failed_codes": [
     "SEARCHINARR"
@@ -333,6 +336,27 @@
       "status": "Accepted",
       "attempts": 1,
       "time": "2026-12-24 16:25:21"
+    },
+    {
+      "code": "TODOLIST",
+      "name": "Problems in your to-do list",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-24 19:41:41"
+    },
+    {
+      "code": "PAR2",
+      "name": "Parity",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-24 19:43:19"
+    },
+    {
+      "code": "FSQRT",
+      "name": "Finding Square Roots",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-24 19:44:13"
     }
   ]
 }
