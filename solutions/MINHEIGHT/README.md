@@ -1,30 +1,21 @@
 # [Roller Coaster (MINHEIGHT)](https://www.codechef.com/problems/MINHEIGHT)
+
 - **Difficulty Rating**: 285
 - **Solved in**: 1 attempt(s)
 
 ## Problem Summary
-The problem asks us to determine if a person of height $x$ can ride a roller coaster. The roller coaster has a minimum height requirement of $h$. If the person's height $x$ is greater than or equal to the minimum height requirement $h$, they can ride. Otherwise, they cannot. We are given $t$ test cases, each with a person's height $x$ and the roller coaster's minimum height requirement $h$.
+The problem asks us to determine if a child is tall enough to ride a roller coaster. We are given the child's height $X$ and the minimum height requirement $H$. If the child's height $X$ is greater than or equal to $H$, they are allowed to ride; otherwise, they are not.
 
 ## Intuition & Mathematical Observation
-The core of the problem lies in a simple comparison. The roller coaster has a rule: you must be at least a certain height to ride. This translates directly to a mathematical inequality.
+The condition for the child to ride the roller coaster is straightforward:
+*   If $X \ge H$, the output should be `YES`.
+*   If $X < H$, the output should be `NO`.
 
-Let $x$ be the height of the person.
-Let $h$ be the minimum height requirement for the roller coaster.
-
-The condition for being able to ride the roller coaster is:
-$x \ge h$
-
-If this condition is true, the answer is "YES".
-If this condition is false (i.e., $x < h$), the answer is "NO".
-
-The problem is straightforward and doesn't involve any complex algorithms or data structures. It's a direct application of conditional logic.
+This is a simple comparison problem that can be solved using a standard `if-else` conditional statement. Since the problem involves multiple test cases, we process each pair of $(X, H)$ independently within a loop.
 
 ## Complexity Analysis
-- **Time Complexity**: $O(1)$
-  For each test case, we perform a single comparison ($x \ge h$) and then print a string. This operation takes constant time. Since there are $t$ test cases, the total time complexity is $O(t \times 1) = O(t)$. However, if we consider the complexity per test case, it is $O(1)$.
-
-- **Space Complexity**: $O(1)$
-  We only use a few variables to store the input values ($t$, $x$, and $h$) and loop counters. The amount of memory used does not grow with the input size, making the space complexity constant.
+- **Time Complexity**: $O(T)$, where $T$ is the number of test cases. We perform a constant number of operations for each test case.
+- **Space Complexity**: $O(1)$, as we only use a fixed amount of extra space to store the variables $X$ and $H$.
 
 ## Solution Code
 
@@ -32,27 +23,33 @@ The problem is straightforward and doesn't involve any complex algorithms or dat
 #include <bits/stdc++.h>
 using namespace std;
 
+/**
+ * Problem: Roller Coaster (MINHEIGHT)
+ * Logic: The son can go on the ride if his height X is greater than or equal to H.
+ * Time Complexity: O(T) where T is the number of test cases.
+ * Space Complexity: O(1) as we only use a few variables.
+ */
+
 int main() {
-    // Optimize C++ standard streams for competitive programming
+    // Fast I/O for competitive programming
     ios_base::sync_with_stdio(false);
     cin.tie(NULL);
 
-    int t; // Number of test cases
-    cin >> t;
-
-    // Loop through each test case
+    int t;
+    if (!(cin >> t)) return 0;
+    
     while (t--) {
-        int x, h; // x: person's height, h: minimum height requirement
+        int x, h;
         cin >> x >> h;
-
-        // Check if the person's height meets the minimum requirement
+        
+        // Check if the height is sufficient
         if (x >= h) {
-            cout << "YES\n"; // Person can ride
+            cout << "YES" << "\n";
         } else {
-            cout << "NO\n";  // Person cannot ride
+            cout << "NO" << "\n";
         }
     }
-
+    
     return 0;
 }
 ```

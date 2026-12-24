@@ -1,5 +1,5 @@
 {
-  "total_solved": 36,
+  "total_solved": 41,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -36,7 +36,12 @@
     "CABS",
     "TALLER",
     "CLEARDAY",
-    "KITCHENTIME"
+    "KITCHENTIME",
+    "AUDIBLE",
+    "TIMELY",
+    "PRIZEPOOL",
+    "REACHTARGET",
+    "MINHEIGHT"
   ],
   "failed_codes": [
     "SEARCHINARR"
@@ -293,6 +298,41 @@
       "status": "Accepted",
       "attempts": 1,
       "time": "2026-12-24 12:00:41"
+    },
+    {
+      "code": "AUDIBLE",
+      "name": "Audible Range",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-24 16:20:30"
+    },
+    {
+      "code": "TIMELY",
+      "name": "Reach on Time",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-24 16:21:50"
+    },
+    {
+      "code": "PRIZEPOOL",
+      "name": "Total Prize Money",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-24 16:22:57"
+    },
+    {
+      "code": "REACHTARGET",
+      "name": "Reach the Target",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-24 16:24:29"
+    },
+    {
+      "code": "MINHEIGHT",
+      "name": "Roller Coaster",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-24 16:25:21"
     }
   ]
 }

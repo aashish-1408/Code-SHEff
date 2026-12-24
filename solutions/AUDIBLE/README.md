@@ -1,60 +1,60 @@
 # [Audible Range (AUDIBLE)](https://www.codechef.com/problems/AUDIBLE)
+
 - **Difficulty Rating**: 279
 - **Solved in**: 1 attempt(s)
 
 ## Problem Summary
-Chef's dog, Binary, can hear sounds within a specific frequency range. Given a frequency $X$, determine if Binary can hear it. Binary can hear sounds with frequencies between 67 Hz and 45000 Hz, inclusive.
+The problem asks us to determine if a given frequency $X$ falls within the audible range of a dog. According to the problem statement, a dog can hear frequencies between $67$ and $45,000$ Hertz (inclusive). For each test case, we must output "YES" if the frequency is within this range, and "NO" otherwise.
 
 ## Intuition & Mathematical Observation
-The problem statement directly provides the condition for Binary to hear a sound: the frequency $X$ must be greater than or equal to 67 and less than or equal to 45000. This translates to a simple mathematical inequality:
+The problem is a straightforward range-checking task. We are given a frequency $X$ and need to verify if it satisfies the following inequality:
+$$67 \le X \le 45000$$
 
-$67 \le X \le 45000$
-
-Therefore, the core of the solution involves reading the input frequency $X$ and checking if it satisfies this inequality. If it does, we output "YES"; otherwise, we output "NO".
-
-The problem also specifies that there will be multiple test cases. This means we need to read the number of test cases $T$ first and then iterate $T$ times, performing the check for each test case.
+Since the constraints on $X$ are up to $10^6$ and the number of test cases $T$ is up to $10^4$, a simple conditional `if` statement inside the loop is sufficient to solve the problem efficiently.
 
 ## Complexity Analysis
-- **Time Complexity**: $O(1)$ per test case.
-    The solution involves a constant number of operations per test case: reading an integer, performing two comparisons, and printing an output. If there are $T$ test cases, the total time complexity is $O(T)$. However, since the operations per test case are constant, we often refer to the complexity per test case as $O(1)$.
-
-- **Space Complexity**: $O(1)$.
-    The solution uses a fixed amount of memory to store variables like $T$, $X$, and loop counters, regardless of the input size. This makes the space complexity constant.
+- **Time Complexity**: $O(T)$, where $T$ is the number of test cases. Each test case is processed in $O(1)$ time using basic comparison operations.
+- **Space Complexity**: $O(1)$, as we only use a constant amount of extra space to store the input variable $X$.
 
 ## Solution Code
 
 ```cpp
-#include <bits/stdc++.h> // Required header for competitive programming
-
-// Required namespace
+#include <bits/stdc++.h>
 using namespace std;
 
+/**
+ * Problem Analysis:
+ * The dog hears frequencies in the range [67, 45000] inclusive.
+ * We need to check if a given frequency X satisfies 67 <= X <= 45000.
+ * 
+ * Constraints:
+ * T <= 10^4
+ * X <= 10^6
+ * Time complexity per test case: O(1)
+ * Total time complexity: O(T)
+ * Space complexity: O(1)
+ */
+
 int main() {
-    // Optimize C++ standard streams for faster input/output.
-    // ios_base::sync_with_stdio(false) unties C++ streams from C standard streams.
-    // cin.tie(NULL) prevents cin from flushing cout before each input operation.
+    // Fast I/O setup
     ios_base::sync_with_stdio(false);
     cin.tie(NULL);
 
-    int T; // Declare an integer variable T to store the number of test cases.
-    cin >> T; // Read the number of test cases from standard input.
-
-    // Loop T times, once for each test case.
-    while (T--) {
-        int X; // Declare an integer variable X to store the frequency of Chef's commands.
-        cin >> X; // Read the frequency X for the current test case.
-
-        // Check if the frequency X falls within the audible range for binary.
-        // The range is from 67 Hertz to 45000 Hertz, inclusive.
-        if (X >= 67 && X <= 45000) {
-            // If X is within the range, binary can hear it.
-            cout << "YES\n"; // Print "YES" followed by a newline.
+    int t;
+    if (!(cin >> t)) return 0;
+    
+    while (t--) {
+        long long x;
+        cin >> x;
+        
+        // Check if frequency is within the audible range [67, 45000]
+        if (x >= 67 && x <= 45000) {
+            cout << "YES" << "\n";
         } else {
-            // Otherwise, X is outside the audible range.
-            cout << "NO\n"; // Print "NO" followed by a newline.
+            cout << "NO" << "\n";
         }
     }
-
-    return 0; // Indicate successful program execution.
+    
+    return 0;
 }
 ```

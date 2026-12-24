@@ -8,9 +8,11 @@ using namespace std;
  * If X >= 30, Chef reaches on time or early (YES).
  * If X < 30, Chef reaches late (NO).
  * 
- * Constraints: 1 <= T <= 60, 1 <= X <= 60.
- * Time Complexity: O(T)
- * Space Complexity: O(1)
+ * Constraints:
+ * 1 <= T <= 60
+ * 1 <= X <= 60
+ * Time complexity: O(T)
+ * Space complexity: O(1)
  */
 
 int main() {
@@ -26,7 +28,7 @@ int main() {
         cin >> x;
         
         // Check if the time taken (30 minutes) is less than or equal to 
-        // the time available (X minutes).
+        // the time available before the deadline (X minutes).
         if (x >= 30) {
             cout << "YES" << "\n";
         } else {
