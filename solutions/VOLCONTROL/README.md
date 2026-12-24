@@ -1,62 +1,60 @@
 # [Volume Control (VOLCONTROL)](https://www.codechef.com/problems/VOLCONTROL)
+
 - **Difficulty Rating**: 409
-- **Solved in**: 2 attempt(s)
+- **Solved in**: 1 attempt(s)
 
 ## Problem Summary
-The problem asks us to find the minimum number of button presses required to change the volume of a device from an initial volume $X$ to a final volume $Y$. The device has two buttons: one to increase the volume by 1, and another to decrease the volume by 1.
+You are given the current volume level $X$ and the target volume level $Y$. Each button press allows you to either increase or decrease the volume by exactly 1 unit. The goal is to find the minimum number of button presses required to change the volume from $X$ to $Y$.
 
 ## Intuition & Mathematical Observation
-The core of this problem lies in understanding how to reach the target volume $Y$ from the starting volume $X$ using the minimum number of operations. Each operation (increasing or decreasing volume by 1) changes the volume by exactly 1 unit.
+Since each button press changes the volume by exactly 1 unit, the number of presses required to move from $X$ to $Y$ is equivalent to the distance between the two points on a number line. 
 
-If the initial volume $X$ is less than the target volume $Y$, we need to increase the volume. The most efficient way to do this is to press the "increase volume" button repeatedly until we reach $Y$. The number of presses required will be the difference between $Y$ and $X$, i.e., $Y - X$.
+Mathematically, this is represented by the absolute difference:
+$$\text{Presses} = |X - Y|$$
 
-If the initial volume $X$ is greater than the target volume $Y$, we need to decrease the volume. The most efficient way to do this is to press the "decrease volume" button repeatedly until we reach $Y$. The number of presses required will be the difference between $X$ and $Y$, i.e., $X - Y$.
-
-Notice that in both cases, the number of presses is the absolute difference between $X$ and $Y$. The absolute difference, denoted as $|X - Y|$, elegantly captures both scenarios:
-- If $X < Y$, $|X - Y| = Y - X$.
-- If $X > Y$, $|X - Y| = X - Y$.
-
-Therefore, the minimum number of button presses is simply the absolute difference between the initial volume $X$ and the final volume $Y$.
+If $X < Y$, we need to press the "increase" button $(Y - X)$ times. If $X > Y$, we need to press the "decrease" button $(X - Y)$ times. In both cases, the absolute difference provides the correct minimum count.
 
 ## Complexity Analysis
-- **Time Complexity**: $O(1)$
-    The solution involves reading two integers and performing a single subtraction and an absolute value calculation. These operations take constant time, regardless of the magnitude of the input numbers (within the limits of integer types). The loop runs $T$ times, where $T$ is the number of test cases. For each test case, the time complexity is $O(1)$. Thus, the total time complexity for $T$ test cases is $O(T \times 1) = O(T)$. However, if we consider the complexity per test case, it's $O(1)$.
-
-- **Space Complexity**: $O(1)$
-    The solution uses a fixed number of integer variables ($T$, $X$, $Y$, `presses`) to store input and intermediate results. The amount of memory used does not grow with the input size. Therefore, the space complexity is constant, $O(1)$.
+- **Time Complexity**: $O(T)$, where $T$ is the number of test cases. For each test case, we perform a constant time $O(1)$ arithmetic operation.
+- **Space Complexity**: $O(1)$, as we only use a few integer variables to store the input and the result.
 
 ## Solution Code
-```cpp
-#include <iostream> // Required for standard input/output operations (cin, cout)
-#include <cmath>    // Required for the std::abs function to calculate absolute difference
 
-// Using the standard namespace to avoid repeatedly writing std::
+```cpp
+#include <bits/stdc++.h>
 using namespace std;
 
+/**
+ * Problem Analysis:
+ * The problem asks for the minimum number of button presses to change volume from X to Y.
+ * Each press changes the volume by exactly 1.
+ * Therefore, the minimum number of presses is simply the absolute difference between X and Y.
+ * |X - Y| gives the distance between the two values, which corresponds to the number of steps.
+ * 
+ * Constraints:
+ * 1 <= T <= 100
+ * 1 <= X, Y <= 100
+ * The values fit within standard integer types.
+ */
+
 int main() {
-    // Optimize C++ standard streams for faster input/output.
-    // This unties cin from cout and disables synchronization with C's stdio.
+    // Optimize I/O operations for faster execution
     ios_base::sync_with_stdio(false);
     cin.tie(NULL);
 
-    int T; // Declare an integer variable T to store the number of test cases.
-    cin >> T; // Read the number of test cases from standard input.
-
-    // Loop T times, once for each test case.
-    while (T--) {
-        int X, Y; // Declare integer variables X and Y for initial and final volume.
-        cin >> X >> Y; // Read X and Y for the current test case.
-
-        // Calculate the minimum number of button presses.
-        // This is simply the absolute difference between the initial and final volume.
-        // std::abs() function returns the absolute value of its argument.
-        int presses = abs(X - Y);
-
-        // Output the calculated number of presses, followed by a newline character.
-        // The newline ensures that each test case's output is on a separate line.
-        cout << presses << "\n";
+    int t;
+    if (!(cin >> t)) return 0;
+    
+    while (t--) {
+        int x, y;
+        cin >> x >> y;
+        
+        // The minimum number of presses is the absolute difference
+        int result = abs(x - y);
+        
+        cout << result << "\n";
     }
-
-    return 0; // Indicate successful program execution.
+    
+    return 0;
 }
 ```

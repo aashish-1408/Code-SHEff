@@ -1,5 +1,5 @@
 {
-  "total_solved": 44,
+  "total_solved": 47,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -44,7 +44,10 @@
     "MINHEIGHT",
     "TODOLIST",
     "PAR2",
-    "FSQRT"
+    "FSQRT",
+    "SUBSCRIBE_",
+    "VOLCONTROL",
+    "UWCOI20A"
   ],
   "failed_codes": [
     "SEARCHINARR"
@@ -357,6 +360,27 @@
       "status": "Accepted",
       "attempts": 1,
       "time": "2026-12-24 19:44:13"
+    },
+    {
+      "code": "SUBSCRIBE_",
+      "name": "Subscriptions",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-24 22:14:00"
+    },
+    {
+      "code": "VOLCONTROL",
+      "name": "Volume Control",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-24 22:15:23"
+    },
+    {
+      "code": "UWCOI20A",
+      "name": "Find maximum in an Array",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-24 22:17:08"
     }
   ]
 }
