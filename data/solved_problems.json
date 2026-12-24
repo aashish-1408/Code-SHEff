@@ -1,5 +1,5 @@
 {
-  "total_solved": 33,
+  "total_solved": 36,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -33,7 +33,10 @@
     "LUCKYSEVEN",
     "LUDO",
     "TSORT",
-    "CABS"
+    "CABS",
+    "TALLER",
+    "CLEARDAY",
+    "KITCHENTIME"
   ],
   "failed_codes": [
     "SEARCHINARR"
@@ -269,6 +272,27 @@
       "status": "Accepted",
       "attempts": 2,
       "time": "2026-12-23 22:23:57"
+    },
+    {
+      "code": "TALLER",
+      "name": "Who is taller!",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-24 11:58:29"
+    },
+    {
+      "code": "CLEARDAY",
+      "name": "Clear Day",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-24 11:59:35"
+    },
+    {
+      "code": "KITCHENTIME",
+      "name": "Kitchen Timings",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-24 12:00:41"
     }
   ]
 }
