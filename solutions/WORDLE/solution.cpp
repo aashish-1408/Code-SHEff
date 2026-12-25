@@ -2,26 +2,45 @@
 #include <string>
 #include <vector>
 
-int main() {
-    // Fast I/O
-    std::ios_base::sync_with_stdio(false);
-    std::cin.tie(NULL);
+using namespace std;
 
-    int t;
-    std::cin >> t; // Read the number of test cases
-    while (t--) {
-        std::string s, guess;
-        std::cin >> s >> guess; // Read the hidden word and the guess word
+/**
+ * Problem: WORDLE
+ * The task is to compare two strings S and T of length 5.
+ * For each index i from 0 to 4:
+ * If S[i] == T[i], the result character is 'G'.
+ * Otherwise, the result character is 'B'.
+ * 
+ * Time Complexity: O(T) where T is the number of test cases.
+ * Space Complexity: O(1) as the string length is fixed at 5.
+ */
 
-        std::string m = ""; // Initialize the result string M
-        for (int i = 0; i < 5; ++i) {
-            if (s[i] == guess[i]) {
-                m += 'G'; // If characters match, append 'G'
-            } else {
-                m += 'B'; // If characters don't match, append 'B'
-            }
+void solve() {
+    string s, t;
+    if (!(cin >> s >> t)) return;
+    
+    string m = "";
+    for (int i = 0; i < 5; ++i) {
+        if (s[i] == t[i]) {
+            m += 'G';
+        } else {
+            m += 'B';
         }
-        std::cout << m << "\n"; // Print the resulting string M
     }
+    cout << m << "\n";
+}
+
+int main() {
+    // Optimize I/O operations
+    ios_base::sync_with_stdio(false);
+    cin.tie(NULL);
+    
+    int t;
+    if (cin >> t) {
+        while (t--) {
+            solve();
+        }
+    }
+    
     return 0;
 }

@@ -1,52 +1,74 @@
-# Wordle (WORDLE)
+# [Wordle (WORDLE)](https://www.codechef.com/problems/WORDLE)
+
 - **Difficulty Rating**: 804
-- **Solved in**: 1 attempt(s)
+- **Solved in**: 2 attempt(s)
 
 ## Problem Summary
-The problem asks us to simulate a simplified version of the game Wordle. We are given a 5-letter secret word `s` and a 5-letter guess word `guess`. Our task is to compare these two words character by character and produce a 5-character result string `m`. If the character at a specific position in `guess` matches the character at the same position in `s`, we append 'G' to `m`. Otherwise, if the characters do not match, we append 'B' to `m`.
+The problem asks us to simulate a simplified version of the popular game "Wordle." Given two strings, $S$ (the hidden word) and $T$ (the guess), both of length 5, we need to generate a result string $M$ of length 5. For each index $i$ from 0 to 4:
+- If $S[i] == T[i]$, the $i$-th character of $M$ is 'G' (Green).
+- Otherwise, the $i$-th character of $M$ is 'B' (Black).
 
 ## Intuition & Mathematical Observation
-The core of this problem lies in a direct character-by-character comparison. There are no complex mathematical properties or algorithms involved. The intuition is straightforward: for each position in the 5-letter words, we need to check for equality.
+Since the strings are always of a fixed, small length (5), we can iterate through each index of the strings using a simple `for` loop. By comparing the characters at the same index $i$ for both strings, we can determine the corresponding character for the result string $M$ using a basic conditional (`if-else`) statement. 
 
-Let the secret word be $S = s_0s_1s_2s_3s_4$ and the guess word be $G = g_0g_1g_2g_3g_4$.
-We need to construct a result string $M = m_0m_1m_2m_3m_4$ where:
-- $m_i = 'G'$ if $s_i = g_i$
-- $m_i = 'B'$ if $s_i \neq g_i$
-
-This is a simple conditional check for each of the 5 positions. The problem statement guarantees that both words will always be 5 letters long, so we don't need to handle variable lengths or edge cases related to word length.
+The logic is straightforward:
+1. Initialize an empty result string.
+2. Loop from $i = 0$ to $4$.
+3. If $S[i]$ matches $T[i]$, append 'G' to the result.
+4. If they do not match, append 'B' to the result.
+5. Print the final result string for each test case.
 
 ## Complexity Analysis
-- **Time Complexity**: $O(L)$ where $L$ is the length of the words. In this specific problem, the length of the words is fixed at 5. Therefore, the time complexity is effectively $O(5)$, which is a constant time complexity, $O(1)$. The loop iterates exactly 5 times for each test case, performing constant time operations within the loop.
-
-- **Space Complexity**: $O(L)$ where $L$ is the length of the words. We are creating a result string `m` of length 5. Since the length is fixed, the space complexity is effectively $O(5)$, which is a constant space complexity, $O(1)$.
+- **Time Complexity**: $O(T)$, where $T$ is the number of test cases. Since the string length is fixed at 5, the operations inside the loop are constant time $O(1)$ per test case.
+- **Space Complexity**: $O(1)$, as we only store a few variables and a string of fixed length 5, regardless of the input size.
 
 ## Solution Code
+
 ```cpp
 #include <iostream>
 #include <string>
 #include <vector>
 
-int main() {
-    // Fast I/O
-    std::ios_base::sync_with_stdio(false);
-    std::cin.tie(NULL);
+using namespace std;
 
-    int t;
-    std::cin >> t; // Read the number of test cases
-    while (t--) {
-        std::string s, guess;
-        std::cin >> s >> guess; // Read the hidden word and the guess word
+/**
+ * Problem: WORDLE
+ * The task is to compare two strings S and T of length 5.
+ * For each index i from 0 to 4:
+ * If S[i] == T[i], the result character is 'G'.
+ * Otherwise, the result character is 'B'.
+ * 
+ * Time Complexity: O(T) where T is the number of test cases.
+ * Space Complexity: O(1) as the string length is fixed at 5.
+ */
 
-        std::string m = ""; // Initialize the result string M
-        for (int i = 0; i < 5; ++i) {
-            if (s[i] == guess[i]) {
-                m += 'G'; // If characters match, append 'G'
-            } else {
-                m += 'B'; // If characters don't match, append 'B'
-            }
+void solve() {
+    string s, t;
+    if (!(cin >> s >> t)) return;
+    
+    string m = "";
+    for (int i = 0; i < 5; ++i) {
+        if (s[i] == t[i]) {
+            m += 'G';
+        } else {
+            m += 'B';
         }
-        std::cout << m << "\n"; // Print the resulting string M
     }
+    cout << m << "\n";
+}
+
+int main() {
+    // Optimize I/O operations
+    ios_base::sync_with_stdio(false);
+    cin.tie(NULL);
+    
+    int t;
+    if (cin >> t) {
+        while (t--) {
+            solve();
+        }
+    }
+    
     return 0;
 }
 ```

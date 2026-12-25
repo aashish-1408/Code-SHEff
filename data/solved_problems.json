@@ -1,5 +1,5 @@
 {
-  "total_solved": 57,
+  "total_solved": 59,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -57,7 +57,9 @@
     "CNTWRD",
     "TLG",
     "CHAIRS_",
-    "CHOPRT"
+    "CHOPRT",
+    "WORDLE",
+    "FLOW017"
   ],
   "failed_codes": [
     "SEARCHINARR"
@@ -461,6 +463,20 @@
       "status": "Accepted",
       "attempts": 1,
       "time": "2026-12-25 19:29:33"
+    },
+    {
+      "code": "WORDLE",
+      "name": "Wordle",
+      "status": "Accepted",
+      "attempts": 2,
+      "time": "2026-12-25 22:14:37"
+    },
+    {
+      "code": "FLOW017",
+      "name": "Second Largest",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-25 22:15:52"
     }
   ]
 }
