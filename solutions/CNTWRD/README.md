@@ -1,67 +1,56 @@
 # [Counting Words (CNTWRD)](https://www.codechef.com/problems/CNTWRD)
+
 - **Difficulty Rating**: 296
 - **Solved in**: 1 attempt(s)
 
 ## Problem Summary
-The problem asks us to calculate the total number of words in a book. We are given two integers for each test case: `N`, representing the total number of pages in the book, and `M`, representing the number of words on each page. We need to output the total number of words for each test case.
+Given a book with $N$ pages, where each page contains exactly $M$ words, calculate the total number of words in the book.
 
 ## Intuition & Mathematical Observation
-This is a very basic arithmetic problem. If a book has `N` pages and each page contains exactly `M` words, then to find the total number of words in the entire book, we simply multiply the number of pages by the number of words per page.
+The problem asks for the total count of items distributed uniformly across groups. Since there are $N$ pages and each page has $M$ words, the total number of words is simply the product of the number of pages and the words per page:
+$$\text{Total Words} = N \times M$$
 
-**Mathematical Observation:**
-Total Words = `Number of Pages` $\times$ `Words per Page`
-Total Words = `N` $\times$ `M`
-
-No complex algorithms, data structures, or advanced mathematical concepts are required. We just need to perform a simple multiplication for each test case.
+Given the constraints $1 \le N, M \le 100$, the maximum possible result is $10,000$. This fits comfortably within a standard 32-bit integer, though `long long` is used here as a best practice to ensure robustness against potential overflow in similar, larger-scale problems.
 
 ## Complexity Analysis
-- **Time Complexity**: $O(T)$
-    - The program iterates `T` times, once for each test case.
-    - Inside the loop, it performs a constant number of operations: reading two integers (`N`, `M`), one multiplication (`N * M`), and one print operation. Each of these operations takes constant time, $O(1)$.
-    - Therefore, the total time complexity is proportional to the number of test cases, $T$, resulting in $O(T)$.
-
-- **Space Complexity**: $O(1)$
-    - The program uses a fixed number of integer variables (`T`, `N`, `M`, `total_words`) to store input and intermediate results.
-    - The memory usage does not depend on the input values `N` or `M` (beyond the fixed size of an integer).
-    - No dynamic data structures (like arrays or vectors) whose size depends on the input are used.
-    - Hence, the space complexity is constant, $O(1)$.
+- **Time Complexity**: $O(T)$, where $T$ is the number of test cases. For each test case, we perform a constant time multiplication operation $O(1)$.
+- **Space Complexity**: $O(1)$, as we only use a few variables to store the input and the result, regardless of the input size.
 
 ## Solution Code
-```cpp
-#include <bits/stdc++.h> // Includes all standard libraries
 
-using namespace std; // Allows using standard library elements without std:: prefix
+```cpp
+#include <bits/stdc++.h>
+using namespace std;
+
+/**
+ * Problem: Counting Words (CNTWRD)
+ * The total number of words in a book with N pages, where each page has M words,
+ * is simply the product of N and M.
+ * 
+ * Constraints:
+ * 1 <= T <= 100
+ * 1 <= N <= 100
+ * 1 <= M <= 100
+ */
 
 int main() {
-    // Optimize C++ standard streams for competitive programming.
-    // ios_base::sync_with_stdio(false) unties C++ streams from C standard streams,
-    // which can speed up I/O operations.
-    // cin.tie(NULL) prevents cin from flushing cout before each input operation,
-    // further speeding up I/O.
+    // Optimize standard I/O operations for speed
     ios_base::sync_with_stdio(false);
     cin.tie(NULL);
 
-    int T; // Declare an integer variable 'T' to store the number of test cases.
-    cin >> T; // Read the value of T from standard input.
+    int t;
+    if (!(cin >> t)) return 0;
 
-    // Loop 'T' times, once for each test case.
-    // The 'T--' decrements T after each iteration, and the loop continues as long as T > 0.
-    while (T--) {
-        int N, M; // Declare two integer variables 'N' and 'M' for each test case.
-                  // N: number of pages in the book.
-                  // M: number of words on each page.
-        cin >> N >> M; // Read the values of N and M for the current test case from standard input.
-
-        // Calculate the total number of words.
-        // If there are N pages and each page has M words, the total words is N * M.
-        int total_words = N * M;
-
-        // Output the calculated total number of words.
-        // A newline character "\n" is appended to ensure each output is on a new line,
-        // as required by the problem statement.
-        cout << total_words << "\n";
+    while (t--) {
+        long long n, m;
+        if (cin >> n >> m) {
+            // Calculate total words
+            long long total_words = n * m;
+            // Output the result followed by a newline
+            cout << total_words << "\n";
+        }
     }
 
-    return 0; // Indicate that the program executed successfully.
+    return 0;
 }
 ```

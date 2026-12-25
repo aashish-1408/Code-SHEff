@@ -1,29 +1,32 @@
-#include <bits/stdc++.h> // Includes all standard libraries
+#include <bits/stdc++.h>
+using namespace std;
 
-using namespace std; // Uses the standard namespace
+/**
+ * Problem: Battery Health
+ * Logic: An iPhone is in optimal condition if battery health X >= 80.
+ * Time Complexity: O(T) where T is the number of test cases.
+ * Space Complexity: O(1) as we only use a single integer variable per test case.
+ */
 
 int main() {
-    // Optimize C++ standard streams for competitive programming.
-    // This unties cin/cout from the C standard streams and prevents flushing
-    // of cout before cin operations, leading to faster I/O.
+    // Fast I/O for competitive programming
     ios_base::sync_with_stdio(false);
     cin.tie(NULL);
 
-    int T; // Declare an integer variable T for the number of test cases
-    cin >> T; // Read the number of test cases from standard input
-
-    // Loop T times, once for each test case
-    while (T--) {
-        int X; // Declare an integer variable X for the battery health percentage
-        cin >> X; // Read the battery health percentage for the current test case
-
-        // Check if the battery health X is 80% or above
-        if (X >= 80) {
-            cout << "YES\n"; // If X is 80 or greater, print "YES" followed by a newline
+    int t;
+    if (!(cin >> t)) return 0;
+    
+    while (t--) {
+        int x;
+        cin >> x;
+        
+        // Check if battery health is 80% or above
+        if (x >= 80) {
+            cout << "YES" << "\n";
         } else {
-            cout << "NO\n"; // Otherwise (if X is less than 80), print "NO" followed by a newline
+            cout << "NO" << "\n";
         }
     }
-
-    return 0; // Indicate successful program execution
+    
+    return 0;
 }

@@ -1,5 +1,5 @@
 {
-  "total_solved": 51,
+  "total_solved": 55,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -51,7 +51,11 @@
     "DOUBLERENT",
     "CHEFONDATE",
     "BURGERS",
-    "JASSIGNMENTS"
+    "JASSIGNMENTS",
+    "BTRYHLTH",
+    "IPLTRSH",
+    "CNTWRD",
+    "TLG"
   ],
   "failed_codes": [
     "SEARCHINARR"
@@ -413,6 +417,34 @@
       "status": "Accepted",
       "attempts": 3,
       "time": "2026-12-25 12:12:33"
+    },
+    {
+      "code": "BTRYHLTH",
+      "name": "Battery Health",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-25 16:27:01"
+    },
+    {
+      "code": "IPLTRSH",
+      "name": "IPL Ticket Rush",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-25 16:35:45"
+    },
+    {
+      "code": "CNTWRD",
+      "name": "Counting Words",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-25 16:37:37"
+    },
+    {
+      "code": "TLG",
+      "name": "The Lead Game",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-25 16:39:20"
     }
   ]
 }
