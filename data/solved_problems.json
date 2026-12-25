@@ -1,5 +1,5 @@
 {
-  "total_solved": 55,
+  "total_solved": 57,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -55,7 +55,9 @@
     "BTRYHLTH",
     "IPLTRSH",
     "CNTWRD",
-    "TLG"
+    "TLG",
+    "CHAIRS_",
+    "CHOPRT"
   ],
   "failed_codes": [
     "SEARCHINARR"
@@ -445,6 +447,20 @@
       "status": "Accepted",
       "attempts": 1,
       "time": "2026-12-25 16:39:20"
+    },
+    {
+      "code": "CHAIRS_",
+      "name": "Chairs Requirement",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-25 19:28:46"
+    },
+    {
+      "code": "CHOPRT",
+      "name": "Chef And Operators",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-25 19:29:33"
     }
   ]
 }
