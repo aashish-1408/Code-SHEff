@@ -1,35 +1,39 @@
-#include <bits/stdc++.h> // Includes all standard libraries
+#include <iostream>
 
-using namespace std; // Allows using standard library elements without the std:: prefix
+using namespace std;
+
+/**
+ * Problem Analysis:
+ * Janmansh starts at X pm and needs 3 hours to complete 3 assignments.
+ * He must finish by 10 pm.
+ * If he starts at X, he finishes at X + 3.
+ * Condition: X + 3 <= 10  =>  X <= 7.
+ * 
+ * Complexity:
+ * Time: O(T) where T is the number of test cases.
+ * Space: O(1) as we only use a few integer variables.
+ */
 
 int main() {
-    // Optimize C++ standard streams for faster input/output.
-    // ios_base::sync_with_stdio(false) unties C++ streams from C standard streams.
-    // cin.tie(NULL) prevents cin from flushing cout before each input operation.
+    // Optimize I/O operations for faster execution
     ios_base::sync_with_stdio(false);
     cin.tie(NULL);
 
-    int T; // Declare an integer variable T to store the number of test cases.
-    cin >> T; // Read the number of test cases from standard input.
-
-    // Loop T times, once for each test case.
-    while (T--) {
-        int X; // Declare an integer variable X to store the starting time.
-        cin >> X; // Read the starting time X for the current test case.
-
-        // Calculate the time Janmansh will finish all 3 assignments.
-        // Each assignment takes 1 hour, so 3 assignments take 3 hours.
-        int finish_time = X + 3;
-
-        // Check if the finish time is on or before 10 PM.
-        if (finish_time <= 10) {
-            // If he finishes by 10 PM, he can complete them on time.
-            cout << "Yes\n"; // Output "Yes" followed by a newline.
+    int t;
+    if (!(cin >> t)) return 0;
+    
+    while (t--) {
+        int x;
+        if (!(cin >> x)) break;
+        
+        // Janmansh needs 3 hours. If he starts at X, he finishes at X + 3.
+        // He must finish by 10 pm, so X + 3 <= 10.
+        if (x + 3 <= 10) {
+            cout << "Yes" << "\n";
         } else {
-            // If he finishes after 10 PM, he cannot complete them on time.
-            cout << "No\n"; // Output "No" followed by a newline.
+            cout << "No" << "\n";
         }
     }
 
-    return 0; // Indicate successful program execution.
+    return 0;
 }

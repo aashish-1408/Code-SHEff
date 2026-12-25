@@ -1,46 +1,56 @@
-# Chef On Date (CHEFONDATE)
+# [Chef On Date (CHEFONDATE)](https://www.codechef.com/problems/CHEFONDATE)
+
 - **Difficulty Rating**: 294
 - **Solved in**: 1 attempt(s)
 
 ## Problem Summary
-Chef wants to go on a date. He has `x` rupees and the date costs `y` rupees. Chef can only go on the date if he has enough money, i.e., if his money is greater than or equal to the cost of the date. The problem asks us to determine if Chef can go on the date given his money `x` and the date cost `y`.
+Chef goes on a date and receives a bill of $Y$ dollars. Chef currently has $X$ dollars in his pocket. You need to determine if Chef has enough money to pay the bill. Specifically, output "YES" if Chef can pay the bill (i.e., $X \ge Y$) and "NO" otherwise.
 
 ## Intuition & Mathematical Observation
-The problem is a straightforward comparison. Chef can afford the date if and only if the amount of money he has (`x`) is greater than or equal to the cost of the date (`y`). This can be expressed as a simple mathematical inequality: $x \ge y$.
+The problem is a straightforward comparison task. 
+- If the amount Chef has ($X$) is greater than or equal to the bill amount ($Y$), the condition $X \ge Y$ is satisfied, meaning Chef can afford the date.
+- If $X < Y$, Chef does not have enough money, and the condition fails.
 
-If this condition holds true, Chef can go on the date, and the answer is "YES". Otherwise, if $x < y$, Chef does not have enough money, and the answer is "NO".
-
-The core of the solution lies in implementing this direct comparison.
+Since the constraints are small and the logic is a simple conditional check, we can solve this using a basic `if-else` statement inside a loop that processes $T$ test cases.
 
 ## Complexity Analysis
-- **Time Complexity**: $O(1)$
-  The solution involves a single comparison and printing an output for each test case. The number of operations is constant regardless of the input values of `x` and `y`. Since there are `t` test cases, the total time complexity is $O(t)$, but for each test case, it's $O(1)$.
-
-- **Space Complexity**: $O(1)$
-  The solution uses a few integer variables (`t`, `x`, `y`) to store input and perform calculations. The memory usage is constant and does not depend on the input size.
+- **Time Complexity**: $O(T)$, where $T$ is the number of test cases. For each test case, we perform a constant time comparison and output operation.
+- **Space Complexity**: $O(1)$, as we only use a fixed amount of memory to store the variables $X$ and $Y$ regardless of the input size.
 
 ## Solution Code
+
 ```cpp
-#include <iostream>
+#include <bits/stdc++.h>
+using namespace std;
+
+/**
+ * Problem: CHEFONDATE
+ * Chef has X dollars and the bill is Y dollars.
+ * Chef can pay if X >= Y.
+ * Time Complexity: O(T) where T is the number of test cases.
+ * Space Complexity: O(1) as we only use a few variables.
+ */
 
 int main() {
-    // Optimize C++ standard streams for competitive programming
-    std::ios_base::sync_with_stdio(false);
-    std::cin.tie(NULL);
+    // Fast I/O for competitive programming
+    ios_base::sync_with_stdio(false);
+    cin.tie(NULL);
 
-    int t; // Number of test cases
-    std::cin >> t;
+    int t;
+    if (!(cin >> t)) return 0;
+    
     while (t--) {
-        int x, y; // x: Chef's money, y: Date cost
-        std::cin >> x >> y;
-
-        // Check if Chef has enough money for the date
+        long long x, y;
+        cin >> x >> y;
+        
+        // If Chef's money X is greater than or equal to the bill Y, he can pay.
         if (x >= y) {
-            std::cout << "YES\n";
+            cout << "YES" << "\n";
         } else {
-            std::cout << "NO\n";
+            cout << "NO" << "\n";
         }
     }
+    
     return 0;
 }
 ```

@@ -1,18 +1,33 @@
-#include <iostream>
+#include <bits/stdc++.h>
+using namespace std;
+
+/**
+ * Problem: CHEFONDATE
+ * Chef has X dollars and the bill is Y dollars.
+ * Chef can pay if X >= Y.
+ * Time Complexity: O(T) where T is the number of test cases.
+ * Space Complexity: O(1) as we only use a few variables.
+ */
 
 int main() {
-    std::ios_base::sync_with_stdio(false);
-    std::cin.tie(NULL);
+    // Fast I/O for competitive programming
+    ios_base::sync_with_stdio(false);
+    cin.tie(NULL);
+
     int t;
-    std::cin >> t;
+    if (!(cin >> t)) return 0;
+    
     while (t--) {
-        int x, y;
-        std::cin >> x >> y;
+        long long x, y;
+        cin >> x >> y;
+        
+        // If Chef's money X is greater than or equal to the bill Y, he can pay.
         if (x >= y) {
-            std::cout << "YES\n";
+            cout << "YES" << "\n";
         } else {
-            std::cout << "NO\n";
+            cout << "NO" << "\n";
         }
     }
+    
     return 0;
 }

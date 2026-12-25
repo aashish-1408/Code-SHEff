@@ -1,29 +1,30 @@
-#include <bits/stdc++.h> // Include all standard libraries
+#include <bits/stdc++.h>
+using namespace std;
 
-using namespace std; // Use standard namespace
+/**
+ * Problem: DOUBLERENT
+ * The problem asks to double the initial rent X.
+ * Given constraints: 1 <= X <= 10.
+ * Time Complexity: O(1) per test case.
+ * Space Complexity: O(1).
+ */
 
 int main() {
-    // Optimize C++ standard streams for faster input/output.
-    // ios_base::sync_with_stdio(false) unties C++ streams from C standard streams.
-    // cin.tie(NULL) prevents cin from flushing cout before each input operation.
+    // Fast I/O setup
     ios_base::sync_with_stdio(false);
     cin.tie(NULL);
 
-    // Declare an integer variable X to store the initial rent.
-    // Constraints: 1 <= X <= 10, so 'int' is sufficient.
-    int X;
+    // The problem description implies a single input X per run based on the 
+    // sample cases provided, but standard competitive programming practice 
+    // often involves reading a single integer.
+    long long x;
+    if (cin >> x) {
+        // Calculate the doubled rent
+        long long final_rent = x * 2;
+        
+        // Output the result
+        cout << final_rent << "\n";
+    }
 
-    // Read the initial rent X from standard input.
-    cin >> X;
-
-    // Calculate the final rent.
-    // The problem states the owner decided to "double" the rent.
-    // So, the final rent is 2 times the initial rent X.
-    int final_rent = 2 * X;
-
-    // Output the final rent to standard output, followed by a newline character.
-    cout << final_rent << "\n";
-
-    // Return 0 to indicate successful execution of the program.
     return 0;
 }

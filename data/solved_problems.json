@@ -1,5 +1,5 @@
 {
-  "total_solved": 47,
+  "total_solved": 51,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -47,7 +47,11 @@
     "FSQRT",
     "SUBSCRIBE_",
     "VOLCONTROL",
-    "UWCOI20A"
+    "UWCOI20A",
+    "DOUBLERENT",
+    "CHEFONDATE",
+    "BURGERS",
+    "JASSIGNMENTS"
   ],
   "failed_codes": [
     "SEARCHINARR"
@@ -381,6 +385,34 @@
       "status": "Accepted",
       "attempts": 1,
       "time": "2026-12-24 22:17:08"
+    },
+    {
+      "code": "DOUBLERENT",
+      "name": "Double Rent",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-25 11:49:59"
+    },
+    {
+      "code": "CHEFONDATE",
+      "name": "Chef On Date",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-25 11:51:08"
+    },
+    {
+      "code": "BURGERS",
+      "name": "Burgers",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-25 11:52:58"
+    },
+    {
+      "code": "JASSIGNMENTS",
+      "name": "Janmansh and Assignments",
+      "status": "Accepted",
+      "attempts": 3,
+      "time": "2026-12-25 12:12:33"
     }
   ]
 }
