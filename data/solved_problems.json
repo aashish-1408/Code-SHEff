@@ -1,5 +1,5 @@
 {
-  "total_solved": 64,
+  "total_solved": 68,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -64,7 +64,11 @@
     "OFFICE",
     "JERRYCHASE",
     "WAITTIME",
-    "PUZHUNT"
+    "PUZHUNT",
+    "DONDRIVE",
+    "SUBSCRIBE",
+    "MANIPULATE",
+    "OFFBY1"
   ],
   "failed_codes": [
     "SEARCHINARR"
@@ -517,6 +521,34 @@
       "status": "Accepted",
       "attempts": 1,
       "time": "2026-12-26 15:41:24"
+    },
+    {
+      "code": "DONDRIVE",
+      "name": "Donation Drive",
+      "status": "Accepted",
+      "attempts": 2,
+      "time": "2026-12-26 18:28:11"
+    },
+    {
+      "code": "SUBSCRIBE",
+      "name": "Get Subscription",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-26 18:29:55"
+    },
+    {
+      "code": "MANIPULATE",
+      "name": "Ezio and Guards",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-26 18:39:32"
+    },
+    {
+      "code": "OFFBY1",
+      "name": "Off By One",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-26 18:40:20"
     }
   ]
 }
