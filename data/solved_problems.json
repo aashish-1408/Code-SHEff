@@ -1,5 +1,5 @@
 {
-  "total_solved": 59,
+  "total_solved": 62,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -59,7 +59,10 @@
     "CHAIRS_",
     "CHOPRT",
     "WORDLE",
-    "FLOW017"
+    "FLOW017",
+    "CANDIVIDE",
+    "OFFICE",
+    "JERRYCHASE"
   ],
   "failed_codes": [
     "SEARCHINARR"
@@ -477,6 +480,27 @@
       "status": "Accepted",
       "attempts": 1,
       "time": "2026-12-25 22:15:52"
+    },
+    {
+      "code": "CANDIVIDE",
+      "name": "Candy Division",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-26 11:17:57"
+    },
+    {
+      "code": "OFFICE",
+      "name": "Chef in his Office",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-26 11:19:45"
+    },
+    {
+      "code": "JERRYCHASE",
+      "name": "Tom and Jerry Chase",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-26 11:21:24"
     }
   ]
 }

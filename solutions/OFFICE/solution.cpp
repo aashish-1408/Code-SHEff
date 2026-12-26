@@ -5,7 +5,7 @@ using namespace std;
  * Problem Analysis:
  * The employee works for X hours from Monday to Thursday (4 days).
  * The employee works for Y hours on Friday (1 day).
- * Total hours = (4 * X) + Y.
+ * Total working hours = (4 * X) + Y.
  * 
  * Constraints:
  * T <= 100
