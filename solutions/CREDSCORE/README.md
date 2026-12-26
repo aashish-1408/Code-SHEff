@@ -1,52 +1,51 @@
 # [Credit score (CREDSCORE)](https://www.codechef.com/problems/CREDSCORE)
+
 - **Difficulty Rating**: 459
 - **Solved in**: 1 attempt(s)
 
 ## Problem Summary
-The problem asks us to determine if a given credit score `X` is sufficient to access CRED programs. The condition for accessing these programs is that the credit score must be 750 or greater. We need to read an integer `X` from the input and print "YES" if `X >= 750`, and "NO" otherwise.
+The task is to determine if a person is eligible for a credit card based on their credit score $X$. According to the problem, a person is eligible if their credit score is greater than or equal to 750. We need to output "YES" if the condition is met, and "NO" otherwise.
 
 ## Intuition & Mathematical Observation
-The problem is a straightforward conditional check. We are given a single input, the credit score `X`. The requirement for accessing CRED programs is clearly stated: the score must be at least 750. This translates directly into a mathematical inequality: `X >= 750`.
+The problem defines a simple threshold condition. We are given an integer $X$ representing the credit score. 
+- If $X \ge 750$, the condition is satisfied.
+- If $X < 750$, the condition is not satisfied.
 
-Therefore, the core logic of the solution is to evaluate this inequality. If it holds true, the output should be "YES". If it does not hold true (meaning `X < 750`), the output should be "NO". There are no complex mathematical transformations or observations needed; it's a direct application of a comparison operator.
+This is a straightforward conditional check that can be implemented using an `if-else` statement.
 
 ## Complexity Analysis
-- **Time Complexity**: $O(1)$
-The solution involves reading a single integer and performing a single comparison. These operations take constant time, regardless of the magnitude of the input integer `X`.
-
-- **Space Complexity**: $O(1)$
-The solution uses a single integer variable `X` to store the input. The memory required for this variable is constant and does not depend on the input size.
+- **Time Complexity**: $O(1)$ per test case, as we only perform a single comparison operation.
+- **Space Complexity**: $O(1)$, as we only use a single variable to store the input.
 
 ## Solution Code
 
 ```cpp
-#include <bits/stdc++.h> // Include all standard libraries
+#include <bits/stdc++.h>
+using namespace std;
 
-using namespace std; // Use the standard namespace
+/**
+ * Problem: CREDSCORE
+ * Logic: Check if the given credit score X is greater than or equal to 750.
+ * Time Complexity: O(1) per test case.
+ * Space Complexity: O(1).
+ */
 
 int main() {
-    // Optimize C++ standard streams for faster input/output.
-    // ios_base::sync_with_stdio(false) unties C++ streams from C standard streams.
-    // cin.tie(NULL) prevents cin from flushing cout before each input operation.
+    // Fast I/O setup
     ios_base::sync_with_stdio(false);
     cin.tie(NULL);
 
-    int X; // Declare an integer variable X to store the credit score.
-    
-    // Read the credit score X from standard input.
-    cin >> X;
-
-    // Check if the credit score X is 750 or more.
-    // According to the problem statement, a score of 750 or more is required
-    // to access CRED programs.
-    if (X >= 750) {
-        // If the condition is met, print "YES" followed by a newline.
-        cout << "YES\n";
-    } else {
-        // Otherwise (if X is less than 750), print "NO" followed by a newline.
-        cout << "NO\n";
+    // Read the credit score X
+    long long X;
+    if (cin >> X) {
+        // Check if the score meets the threshold of 750
+        if (X >= 750) {
+            cout << "YES" << "\n";
+        } else {
+            cout << "NO" << "\n";
+        }
     }
 
-    return 0; // Indicate successful program execution.
+    return 0;
 }
 ```
