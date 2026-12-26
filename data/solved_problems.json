@@ -1,5 +1,5 @@
 {
-  "total_solved": 62,
+  "total_solved": 64,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -62,7 +62,9 @@
     "FLOW017",
     "CANDIVIDE",
     "OFFICE",
-    "JERRYCHASE"
+    "JERRYCHASE",
+    "WAITTIME",
+    "PUZHUNT"
   ],
   "failed_codes": [
     "SEARCHINARR"
@@ -501,6 +503,20 @@
       "status": "Accepted",
       "attempts": 1,
       "time": "2026-12-26 11:21:24"
+    },
+    {
+      "code": "WAITTIME",
+      "name": "Waiting Time",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-26 15:38:43"
+    },
+    {
+      "code": "PUZHUNT",
+      "name": "Puzzle Hunt",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-26 15:41:24"
     }
   ]
 }
