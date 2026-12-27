@@ -4,61 +4,61 @@
 - **Solved in**: 1 attempt(s)
 
 ## Problem Summary
-The problem asks us to determine the outcome of a stock trade given a buying price $X$ and a selling price $Y$. We need to output:
-- `"PROFIT"` if $Y > X$
-- `"LOSS"` if $Y < X$
-- `"NEUTRAL"` if $Y = X$
+The problem asks us to determine the financial outcome of a stock transaction. Given a buying price $X$ and a selling price $Y$, we need to classify the result as:
+- **PROFIT**: If the selling price is greater than the buying price ($Y > X$).
+- **LOSS**: If the selling price is less than the buying price ($Y < X$).
+- **NEUTRAL**: If the selling price is equal to the buying price ($Y = X$).
 
 ## Intuition & Mathematical Observation
-This is a straightforward conditional logic problem. By comparing the two integers $X$ and $Y$, we can categorize the financial outcome:
-1. If the selling price is strictly greater than the buying price, the difference is positive (Profit).
-2. If the selling price is strictly less than the buying price, the difference is negative (Loss).
-3. If the prices are identical, the net change is zero (Neutral).
+The problem is a straightforward conditional check. Since we are comparing two integers, we can use standard `if-else` control structures to evaluate the relationship between $X$ and $Y$:
+1. If $Y > X$, the transaction results in a gain.
+2. If $Y < X$, the transaction results in a deficit.
+3. If $Y = X$, the transaction results in no change.
 
-We can implement this using a simple `if-else if-else` control structure.
+Given the constraints (typically small for a 300-rated problem), standard integer types are sufficient, though `long long` is used here for robustness.
 
 ## Complexity Analysis
 - **Time Complexity**: $O(T)$, where $T$ is the number of test cases. For each test case, we perform a constant number of comparisons, resulting in $O(1)$ per test case.
-- **Space Complexity**: $O(1)$, as we only use a few integer variables to store the input values regardless of the input size.
+- **Space Complexity**: $O(1)$, as we only store a few variables regardless of the input size.
 
 ## Solution Code
 
 ```cpp
-#include <bits/stdc++.h> // Includes most standard libraries
-
-// Use the standard namespace to avoid prefixing std::
+#include <bits/stdc++.h>
 using namespace std;
 
+/**
+ * Problem: Bull or Bear
+ * Logic:
+ * If selling price (Y) > buying price (X), it is a PROFIT.
+ * If selling price (Y) < buying price (X), it is a LOSS.
+ * If selling price (Y) == buying price (X), it is NEUTRAL.
+ * 
+ * Time Complexity: O(T) where T is the number of test cases.
+ * Space Complexity: O(1) as we only use a few variables.
+ */
+
 int main() {
-    // Optimize C++ standard streams for competitive programming.
-    // ios_base::sync_with_stdio(false) unties C++ streams from C standard streams,
-    // potentially speeding up I/O operations.
-    // cin.tie(NULL) prevents cin from flushing cout before each input operation,
-    // which can further speed up I/O.
+    // Fast I/O setup
     ios_base::sync_with_stdio(false);
     cin.tie(NULL);
 
-    int T; // Declare an integer variable T to store the number of test cases.
-    cin >> T; // Read the number of test cases from standard input.
-
-    // Loop T times, once for each test case.
-    while (T--) {
-        int X, Y; // Declare two integer variables X and Y for buying and selling prices.
-        cin >> X >> Y; // Read X and Y for the current test case.
-
-        // Compare X and Y to determine profit, loss, or neutral deal.
-        if (Y > X) {
-            // If selling price (Y) is greater than buying price (X), it's a profit.
-            cout << "PROFIT\n";
-        } else if (Y < X) {
-            // If selling price (Y) is less than buying price (X), it's a loss.
-            cout << "LOSS\n";
+    int t;
+    if (!(cin >> t)) return 0;
+    
+    while (t--) {
+        long long x, y;
+        cin >> x >> y;
+        
+        if (y > x) {
+            cout << "PROFIT" << "\n";
+        } else if (y < x) {
+            cout << "LOSS" << "\n";
         } else {
-            // If selling price (Y) is equal to buying price (X), it's a neutral deal.
-            cout << "NEUTRAL\n";
+            cout << "NEUTRAL" << "\n";
         }
     }
-
-    return 0; // Indicate successful execution of the program.
+    
+    return 0;
 }
 ```

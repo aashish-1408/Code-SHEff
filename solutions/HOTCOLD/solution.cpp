@@ -1,33 +1,38 @@
-#include <bits/stdc++.h> // Includes all standard libraries
+#include <bits/stdc++.h>
+using namespace std;
 
-using namespace std; // Allows using standard library elements without std:: prefix
+/**
+ * Problem Analysis:
+ * The problem asks to classify a temperature C as "HOT" if C > 20,
+ * and "COLD" otherwise (C <= 20).
+ * 
+ * Constraints:
+ * 1 <= T <= 50
+ * 0 <= C <= 40
+ * 
+ * Time Complexity: O(T) where T is the number of test cases.
+ * Space Complexity: O(1) as we only use a single integer variable per test case.
+ */
 
 int main() {
-    // Optimize C++ standard streams for faster input/output.
-    // ios_base::sync_with_stdio(false) unties C++ streams from C standard streams.
-    // cin.tie(NULL) prevents cin from flushing cout before each input operation,
-    // which can speed up programs that mix cin and cout.
+    // Fast I/O setup
     ios_base::sync_with_stdio(false);
     cin.tie(NULL);
 
-    int T; // Declare an integer variable T for the number of test cases.
-    cin >> T; // Read the number of test cases from standard input.
+    int t;
+    if (!(cin >> t)) return 0;
 
-    // Loop T times, once for each test case.
-    // The T-- decrements T after each iteration, stopping when T becomes 0.
-    while (T--) {
-        int C; // Declare an integer variable C for the temperature.
-        cin >> C; // Read the temperature for the current test case.
+    while (t--) {
+        int c;
+        cin >> c;
 
-        // According to the problem statement, Chef considers the climate HOT
-        // if the temperature is *above* 20. This means strictly greater than 20.
-        if (C > 20) {
-            cout << "HOT\n"; // If C is greater than 20, print "HOT" followed by a newline.
+        // Check the condition: above 20 is HOT, otherwise COLD
+        if (c > 20) {
+            cout << "HOT" << "\n";
         } else {
-            // Otherwise (if C is 20 or less), Chef considers it COLD.
-            cout << "COLD\n"; // Print "COLD" followed by a newline.
+            cout << "COLD" << "\n";
         }
     }
 
-    return 0; // Indicate successful program execution.
+    return 0;
 }
