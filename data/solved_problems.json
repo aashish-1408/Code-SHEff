@@ -1,5 +1,5 @@
 {
-  "total_solved": 75,
+  "total_solved": 77,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -75,7 +75,9 @@
     "CREDSCORE",
     "DECINC",
     "CCHOCOLATES",
-    "TAXES"
+    "TAXES",
+    "BATTERYLOW",
+    "EXAMCHEF"
   ],
   "failed_codes": [
     "SEARCHINARR"
@@ -605,6 +607,20 @@
       "status": "Accepted",
       "attempts": 2,
       "time": "2026-12-27 11:33:08"
+    },
+    {
+      "code": "BATTERYLOW",
+      "name": "Battery Low",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-27 16:00:01"
+    },
+    {
+      "code": "EXAMCHEF",
+      "name": "Exams",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-27 16:02:02"
     }
   ]
 }

@@ -1,53 +1,55 @@
-# Battery Low (BATTERYLOW)
+# [Battery Low (BATTERYLOW)](https://www.codechef.com/problems/BATTERYLOW)
+
 - **Difficulty Rating**: 479
 - **Solved in**: 1 attempt(s)
 
 ## Problem Summary
-The problem asks us to determine if a phone's battery is "low" given its current charge level. A battery is considered low if its charge level is 15% or less. We are given the current battery charge as an integer `x` (representing percentage) and need to output "Yes" if `x <= 15` and "No" otherwise. This check needs to be performed for multiple test cases.
+The problem asks us to determine if a phone's battery is considered "low." A phone is defined as having a low battery if its current charge level $X$ is 15% or less. Given the battery percentage, we need to output "Yes" if the battery is low, and "No" otherwise.
 
 ## Intuition & Mathematical Observation
-The problem statement directly provides the condition for a "low" battery: the charge level must be less than or equal to 15%. There's no complex logic or mathematical derivation required. The core of the problem is a simple conditional check.
+The condition provided is straightforward:
+- If $X \le 15$, the battery is low.
+- If $X > 15$, the battery is not low.
 
-Given an input `x` representing the battery percentage, we just need to evaluate the boolean expression `x <= 15`.
-
-- If `x <= 15` is true, the battery is low, and we should output "Yes".
-- If `x <= 15` is false (meaning `x > 15`), the battery is not low, and we should output "No".
-
-The problem also specifies that there will be multiple test cases, so we need to read the number of test cases `t` and then loop `t` times, performing the check for each test case.
+This is a simple conditional check. For each test case, we read the integer $X$ and apply an `if-else` statement to compare it against the threshold value of 15.
 
 ## Complexity Analysis
-- **Time Complexity**: $O(1)$ per test case.
-    The solution involves reading an integer and performing a single comparison. These operations take constant time. Since there are `t` test cases, the total time complexity is $O(t)$. However, when analyzing the complexity *per test case*, it's $O(1)$.
-
-- **Space Complexity**: $O(1)$.
-    The solution uses a few integer variables (`t`, `x`) to store input and loop counters. The amount of memory used does not grow with the input size, making it constant space.
+- **Time Complexity**: $O(T)$, where $T$ is the number of test cases. Since we perform a constant time operation ($O(1)$) for each test case, the total time complexity is linear with respect to the number of inputs.
+- **Space Complexity**: $O(1)$, as we only use a single integer variable to store the battery level for each test case, requiring no additional data structures.
 
 ## Solution Code
+
 ```cpp
 #include <bits/stdc++.h>
 using namespace std;
 
+/**
+ * Problem: BATTERYLOW
+ * Logic: If battery level X <= 15, print "Yes", else print "No".
+ * Time Complexity: O(T) where T is the number of test cases.
+ * Space Complexity: O(1) as we only use a single integer variable.
+ */
+
 int main() {
-    // Optimize C++ standard streams for competitive programming
+    // Fast I/O setup for performance
     ios_base::sync_with_stdio(false);
     cin.tie(NULL);
 
-    int t; // Variable to store the number of test cases
-    cin >> t; // Read the number of test cases
-
-    // Loop through each test case
+    int t;
+    if (!(cin >> t)) return 0;
+    
     while (t--) {
-        int x; // Variable to store the battery charge percentage
-        cin >> x; // Read the battery charge percentage
-
-        // Check if the battery charge is 15% or less
+        int x;
+        cin >> x;
+        
+        // Check if battery level is 15% or less
         if (x <= 15) {
-            cout << "Yes\n"; // If low, print "Yes"
+            cout << "Yes" << "\n";
         } else {
-            cout << "No\n"; // If not low, print "No"
+            cout << "No" << "\n";
         }
     }
-
-    return 0; // Indicate successful execution
+    
+    return 0;
 }
 ```
