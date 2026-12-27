@@ -1,5 +1,5 @@
 {
-  "total_solved": 72,
+  "total_solved": 75,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -72,7 +72,10 @@
     "COURSEREG",
     "EZSPEAK",
     "FEVER",
-    "CREDSCORE"
+    "CREDSCORE",
+    "DECINC",
+    "CCHOCOLATES",
+    "TAXES"
   ],
   "failed_codes": [
     "SEARCHINARR"
@@ -581,6 +584,27 @@
       "status": "Accepted",
       "attempts": 1,
       "time": "2026-12-26 21:11:36"
+    },
+    {
+      "code": "DECINC",
+      "name": "Decrement OR Increment",
+      "status": "Accepted",
+      "attempts": 2,
+      "time": "2026-12-27 11:29:12"
+    },
+    {
+      "code": "CCHOCOLATES",
+      "name": "Chef and Chocolates",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-27 11:30:56"
+    },
+    {
+      "code": "TAXES",
+      "name": "Tax in Chefland",
+      "status": "Accepted",
+      "attempts": 2,
+      "time": "2026-12-27 11:33:08"
     }
   ]
 }

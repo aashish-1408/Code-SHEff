@@ -1,34 +1,36 @@
-#include <bits/stdc++.h>
+#include <iostream>
 
 using namespace std;
 
-void solve() {
-    int X; // Declare X to store the total income
-    cin >> X; // Read the total income X for the current test case
-
-    // Check if the total income is strictly greater than 100.
-    // If it is, a tax of 10 rupees is deducted.
-    if (X > 100) {
-        cout << X - 10 << "\n"; // Output the income after deducting 10 rupees tax
-    } else {
-        // If the total income is 100 or less, no tax is deducted.
-        cout << X << "\n"; // Output the original income as no tax is applied
-    }
-}
+/**
+ * Problem Analysis:
+ * The tax is applied only if X > 100.
+ * If X <= 100, the output is X.
+ * If X > 100, the output is X - 10.
+ * 
+ * Complexity:
+ * Time Complexity: O(T), where T is the number of test cases.
+ * Space Complexity: O(1).
+ */
 
 int main() {
-    // Optimize C++ standard streams for faster input/output operations.
-    // This is a common practice in competitive programming.
+    // Optimize I/O operations
     ios_base::sync_with_stdio(false);
     cin.tie(NULL);
 
-    int t; // Declare t to store the number of test cases
-    cin >> t; // Read the number of test cases
-
-    // Loop through each test case
+    int t;
+    if (!(cin >> t)) return 0;
+    
     while (t--) {
-        solve(); // Call the solve function to handle the current test case
+        int x;
+        if (!(cin >> x)) break;
+        
+        if (x > 100) {
+            cout << (x - 10) << "\n";
+        } else {
+            cout << x << "\n";
+        }
     }
-
-    return 0; // Indicate successful program execution
+    
+    return 0;
 }
