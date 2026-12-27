@@ -1,37 +1,42 @@
-#include <bits/stdc++.h> // Includes most standard libraries
-
-// Use the standard namespace to avoid writing std:: repeatedly
+#include <bits/stdc++.h>
 using namespace std;
 
+/**
+ * Problem Analysis:
+ * Chef has N pages to read.
+ * Chef can read at most X pages per day.
+ * Chef has Y days.
+ * Total capacity = X * Y pages.
+ * If total capacity >= N, Chef can complete the book.
+ * 
+ * Constraints:
+ * N <= 100, X <= 10, Y <= 10.
+ * The product X * Y will be at most 100, which fits in a standard integer.
+ * Time complexity per test case: O(1).
+ * Space complexity: O(1).
+ */
+
 int main() {
-    // Optimize C++ standard streams for faster input/output.
-    // ios_base::sync_with_stdio(false) unties C++ streams from C standard streams.
-    // cin.tie(NULL) prevents cout from flushing before cin reads input.
+    // Fast I/O setup
     ios_base::sync_with_stdio(false);
     cin.tie(NULL);
 
-    int T; // Declare an integer variable T for the number of test cases
-    cin >> T; // Read the number of test cases from input
+    int t;
+    if (!(cin >> t)) return 0;
+    while (t--) {
+        long long n, x, y;
+        cin >> n >> x >> y;
 
-    // Loop T times, once for each test case
-    while (T--) {
-        int N, X, Y; // Declare integer variables for N, X, and Y
-        cin >> N >> X >> Y; // Read N, X, and Y for the current test case
+        // Calculate total pages Chef can read
+        long long total_capacity = x * y;
 
-        // Calculate the maximum total pages Chef can read in Y days.
-        // Chef reads at most X pages per day, so over Y days, the maximum is X * Y.
-        int max_pages_chef_can_read = X * Y;
-
-        // Check if the total pages N are less than or equal to
-        // the maximum pages Chef can read.
-        if (N <= max_pages_chef_can_read) {
-            // If N is less than or equal, Chef can complete the book.
-            cout << "YES\n"; 
+        // Check if total capacity is sufficient to cover N pages
+        if (total_capacity >= n) {
+            cout << "YES" << "\n";
         } else {
-            // Otherwise, Chef cannot complete the book.
-            cout << "NO\n";
+            cout << "NO" << "\n";
         }
     }
 
-    return 0; // Indicate successful program execution
+    return 0;
 }

@@ -1,31 +1,36 @@
-#include <bits/stdc++.h>
+#include <iostream>
+
 using namespace std;
 
+/**
+ * Problem Analysis:
+ * Chef has N hours. Each game takes 20 minutes.
+ * Since 1 hour = 60 minutes, the number of games per hour is 60 / 20 = 3.
+ * Total games = N * 3.
+ * 
+ * Complexity:
+ * Time Complexity: O(T), where T is the number of test cases.
+ * Space Complexity: O(1).
+ */
+
 int main() {
-    // Optimize C++ standard streams for competitive programming.
-    // ios_base::sync_with_stdio(false) unties C++ streams from C standard streams.
-    // cin.tie(NULL) prevents cin from flushing cout before each input operation.
+    // Optimize standard I/O operations for speed
     ios_base::sync_with_stdio(false);
     cin.tie(NULL);
 
-    int T; // Declare an integer variable T to store the number of test cases.
-    cin >> T; // Read the number of test cases from standard input.
-
-    // Loop T times, once for each test case.
-    while (T--) {
-        int N; // Declare an integer variable N to store the hours of free time.
-        cin >> N; // Read the number of hours for the current test case.
-
-        // Calculate the maximum number of complete chess games.
-        // One hour has 60 minutes. So, N hours have N * 60 minutes.
-        // Each game takes at least 20 minutes. To maximize games, assume each takes exactly 20 minutes.
-        // Total minutes / minutes per game = (N * 60) / 20.
-        // This simplifies to N * (60 / 20) = N * 3.
-        int max_games = N * 3;
-
-        // Output the result for the current test case, followed by a newline character.
-        cout << max_games << "\n";
+    int t;
+    if (!(cin >> t)) return 0;
+    
+    while (t--) {
+        int n;
+        if (!(cin >> n)) break;
+        
+        // Calculate total games: 
+        // N hours * 60 minutes/hour / 20 minutes/game = N * 3
+        int total_games = n * 3;
+        
+        cout << total_games << "\n";
     }
-
-    return 0; // Indicate successful program execution.
+    
+    return 0;
 }

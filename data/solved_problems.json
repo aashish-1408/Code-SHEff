@@ -1,5 +1,5 @@
 {
-  "total_solved": 82,
+  "total_solved": 85,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -82,7 +82,10 @@
     "LTIME",
     "HOTCOLD",
     "ATM2",
-    "FLOW018"
+    "FLOW018",
+    "SCALENE",
+    "READPAGES",
+    "CHESSTIME"
   ],
   "failed_codes": [
     "SEARCHINARR"
@@ -661,6 +664,27 @@
       "status": "Accepted",
       "attempts": 1,
       "time": "2026-12-27 18:42:29"
+    },
+    {
+      "code": "SCALENE",
+      "name": "Scalene Triangle",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-27 21:36:55"
+    },
+    {
+      "code": "READPAGES",
+      "name": "Read Pages",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-27 21:38:44"
+    },
+    {
+      "code": "CHESSTIME",
+      "name": "Chess Time",
+      "status": "Accepted",
+      "attempts": 2,
+      "time": "2026-12-27 21:40:33"
     }
   ]
 }
