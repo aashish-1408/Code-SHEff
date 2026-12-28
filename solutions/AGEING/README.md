@@ -1,67 +1,61 @@
 # [Ageing (AGEING)](https://www.codechef.com/problems/AGEING)
+
 - **Difficulty Rating**: 299
 - **Solved in**: 1 attempt(s)
 
 ## Problem Summary
-The problem states that Chef is currently 20 years old and Chefina is currently 10 years old. We are given Chef's future age, $X$, and we need to find Chefina's age at that same future time.
+Chef is currently 20 years old, and Chefina is 10 years old. Given that Chef is $X$ years old, we need to determine Chefina's age, assuming they age at the same rate.
 
 ## Intuition & Mathematical Observation
-The core of this problem lies in understanding the relationship between Chef's and Chefina's ages.
+The problem states that Chef is 20 and Chefina is 10. This implies a constant age difference:
+$$\text{Difference} = 20 - 10 = 10 \text{ years}$$
 
-Currently:
-- Chef's age = 20
-- Chefina's age = 10
+Since both individuals age at the same rate, this difference of 10 years will remain constant throughout their lives. Therefore, if Chef is $X$ years old, Chefina's age will always be:
+$$\text{Chefina's Age} = X - 10$$
 
-The difference in their ages is $20 - 10 = 10$ years. This age difference will *always* remain constant, regardless of how many years pass.
-
-If Chef's future age is $X$, and Chef is always 10 years older than Chefina, then Chefina's age at that future time will be Chef's age minus the age difference.
-
-Chefina's future age = Chef's future age - Age difference
-Chefina's future age = $X - 10$
-
-Therefore, for any given future age $X$ of Chef, Chefina's age will be $X - 10$.
+Given the constraint $25 \le X \le 50$, the result will always be a positive integer.
 
 ## Complexity Analysis
-- **Time Complexity**: $O(1)$
-    The solution involves a fixed number of operations for each test case: reading an integer, performing a subtraction, and printing an integer. These operations take constant time, regardless of the input value $X$. Since there are $T$ test cases, the total time complexity is $O(T \times 1) = O(T)$. However, in competitive programming, when the operations per test case are constant, we often refer to the complexity per test case as $O(1)$.
-
-- **Space Complexity**: $O(1)$
-    The solution uses a few integer variables to store the number of test cases, Chef's age, and Chefina's age. The amount of memory used does not depend on the input size $X$ or the number of test cases $T$. Thus, the space complexity is constant, $O(1)$.
+- **Time Complexity**: $O(T)$, where $T$ is the number of test cases. For each test case, we perform a single subtraction operation, which is $O(1)$.
+- **Space Complexity**: $O(1)$, as we only use a few variables to store the input and the result.
 
 ## Solution Code
-```cpp
-#include <bits/stdc++.h> // Includes all standard libraries for convenience
 
-using namespace std; // Allows using standard library elements without the std:: prefix
+```cpp
+#include <bits/stdc++.h>
+using namespace std;
+
+/**
+ * Problem Analysis:
+ * Chef's current age = 20
+ * Chefina's current age = 10
+ * The age difference between Chef and Chefina is 20 - 10 = 10 years.
+ * Since they age at the same rate, the difference remains constant.
+ * When Chef is X years old, Chefina's age will be X - 10.
+ * 
+ * Constraints:
+ * 25 <= X <= 50
+ * The result will always be positive and fit within a standard integer.
+ */
 
 int main() {
-    // Optimize C++ standard streams for competitive programming.
-    // ios_base::sync_with_stdio(false) unties C++ streams from C standard streams,
-    // which can speed up I/O operations.
-    // cin.tie(NULL) prevents cin from flushing cout before each input operation,
-    // further speeding up I/O.
+    // Fast I/O setup
     ios_base::sync_with_stdio(false);
     cin.tie(NULL);
 
-    int T; // Declare an integer variable T to store the number of test cases.
-    cin >> T; // Read the number of test cases from standard input.
-
-    // Loop T times, processing one test case in each iteration.
-    while (T--) {
-        int X; // Declare an integer variable X to store Chef's age.
-        cin >> X; // Read Chef's age for the current test case.
-
-        // Chef's current age is 20, and Chefina's current age is 10.
-        // This means Chef is 20 - 10 = 10 years older than Chefina.
-        // Since their age difference remains constant, when Chef is X years old,
-        // Chefina will be X - 10 years old.
-        int chefina_age = X - 10;
-
-        // Output Chefina's calculated age, followed by a newline character.
-        // The newline character ensures each output is on a separate line as required.
+    int t;
+    if (!(cin >> t)) return 0;
+    
+    while (t--) {
+        long long x;
+        cin >> x;
+        
+        // Chefina is always 10 years younger than Chef
+        long long chefina_age = x - 10;
+        
         cout << chefina_age << "\n";
     }
 
-    return 0; // Indicate successful program execution.
+    return 0;
 }
 ```

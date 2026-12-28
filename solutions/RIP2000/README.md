@@ -1,53 +1,61 @@
 # [2000 (RIP2000)](https://www.codechef.com/problems/RIP2000)
+
 - **Difficulty Rating**: 284
-- **Solved in**: 3 attempt(s)
+- **Solved in**: 1 attempt(s)
 
 ## Problem Summary
-
-The problem asks us to calculate the total number of legs for a given number of animals. Each animal is stated to have exactly 4 legs. We are given an integer $N$, representing the number of animals, and we need to output the total number of legs.
+Chef has $N$ notes of Rs. 2000. We need to determine how many notes of Rs. 500 are required to make the exact same total amount of money.
 
 ## Intuition & Mathematical Observation
+To solve this, we first calculate the total amount of money Chef has:
+$$\text{Total Amount} = N \times 2000$$
 
-The core of the problem is a simple multiplication. If each animal has 4 legs, and we have $N$ animals, then the total number of legs will be the number of animals multiplied by the number of legs per animal.
+We want to find the number of Rs. 500 notes ($X$) that equal this total:
+$$X \times 500 = N \times 2000$$
 
-Mathematically, this can be expressed as:
+By isolating $X$:
+$$X = \frac{N \times 2000}{500}$$
+$$X = N \times 4$$
 
-Total Legs = Number of Animals $\times$ Legs per Animal
-
-Given that the number of animals is $N$ and each animal has 4 legs, the formula becomes:
-
-Total Legs = $N \times 4$
-
-This is a straightforward linear relationship.
+Thus, for every Rs. 2000 note, Chef can exchange it for exactly 4 notes of Rs. 500. We simply multiply the input $N$ by 4 to get the answer.
 
 ## Complexity Analysis
-
-- **Time Complexity**: $O(1)$
-The solution involves a single multiplication operation and a single input/output operation. These operations take constant time, regardless of the input value of $N$.
-
-- **Space Complexity**: $O(1)$
-The solution uses a fixed amount of memory to store the input variable $N$ and the result variable. This memory usage does not grow with the input size.
+- **Time Complexity**: $O(1)$ because the solution involves a single constant-time arithmetic multiplication.
+- **Space Complexity**: $O(1)$ as we only use a single variable to store the input and the result.
 
 ## Solution Code
 
 ```cpp
-#include <iostream>
+#include <bits/stdc++.h>
+using namespace std;
+
+/**
+ * Problem Analysis:
+ * Chef has N notes of Rs. 2000.
+ * Total amount = N * 2000.
+ * We need to find how many Rs. 500 notes are equivalent to this total amount.
+ * Let X be the number of Rs. 500 notes.
+ * X * 500 = N * 2000
+ * X = (N * 2000) / 500
+ * X = N * 4
+ * 
+ * Constraints: 1 <= N <= 100.
+ * The result will be at most 400, which fits in a standard integer.
+ */
 
 int main() {
-    // Declare an integer variable 'n' to store the number of animals.
-    int n;
-    
-    // Read the input value for 'n' from standard input.
-    std::cin >> n;
-    
-    // Calculate the total number of legs by multiplying 'n' by 4.
-    // Each animal has 4 legs.
-    int result = n * 4;
-    
-    // Print the calculated 'result' to standard output, followed by a newline.
-    std::cout << result << std::endl;
-    
-    // Return 0 to indicate successful execution of the program.
+    // Fast I/O setup
+    ios_base::sync_with_stdio(false);
+    cin.tie(NULL);
+
+    int N;
+    // Read the number of Rs. 2000 notes
+    if (cin >> N) {
+        // Calculate equivalent Rs. 500 notes
+        long long result = (long long)N * 4;
+        cout << result << "\n";
+    }
+
     return 0;
 }
 ```

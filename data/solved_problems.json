@@ -1,5 +1,5 @@
 {
-  "total_solved": 85,
+  "total_solved": 90,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -85,7 +85,12 @@
     "FLOW018",
     "SCALENE",
     "READPAGES",
-    "CHESSTIME"
+    "CHESSTIME",
+    "INCRIQ",
+    "AUCTION",
+    "RIP2000",
+    "AGEING",
+    "MINPIZZA"
   ],
   "failed_codes": [
     "SEARCHINARR"
@@ -685,6 +690,41 @@
       "status": "Accepted",
       "attempts": 2,
       "time": "2026-12-27 21:40:33"
+    },
+    {
+      "code": "INCRIQ",
+      "name": "Increase IQ",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-28 13:43:30"
+    },
+    {
+      "code": "AUCTION",
+      "name": "Bidding",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-28 13:44:31"
+    },
+    {
+      "code": "RIP2000",
+      "name": "2000",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-28 13:45:45"
+    },
+    {
+      "code": "AGEING",
+      "name": "Ageing",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-28 13:47:40"
+    },
+    {
+      "code": "MINPIZZA",
+      "name": "Minimum Pizzas",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-28 13:49:23"
     }
   ]
 }
