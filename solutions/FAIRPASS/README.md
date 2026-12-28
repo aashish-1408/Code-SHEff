@@ -1,66 +1,63 @@
-# Passes for Fair (FAIRPASS)
+# [Passes for Fair (FAIRPASS)](https://www.codechef.com/problems/FAIRPASS)
+
 - **Difficulty Rating**: 342
 - **Solved in**: 1 attempt(s)
 
 ## Problem Summary
-Chef wants to go to a fair with his $N$ friends. He has $K$ passes. Each person (including Chef) needs one pass to enter the fair. Determine if Chef can enter the fair with all his friends given the number of passes he has.
+Chef wants to take his $N$ friends to a fair. Each person (including Chef himself) requires exactly one pass to enter. Given that Chef has $K$ passes, determine if he has enough passes for himself and all his friends to enter the fair.
 
 ## Intuition & Mathematical Observation
-The core of the problem is to determine if the total number of passes Chef possesses is sufficient for everyone who wants to enter the fair.
-
-Chef himself needs one pass.
-He also wants to bring $N$ friends, and each friend needs one pass.
-Therefore, the total number of people who need passes is Chef (1) + his friends ($N$).
-This sums up to $1 + N$ people.
-
-Chef has $K$ passes.
-If the number of passes Chef has ($K$) is greater than or equal to the total number of people who need passes ($1 + N$), then everyone can enter. Otherwise, they cannot.
-
-Mathematically, the condition for everyone to enter is:
-$K \ge N + 1$
+- The total number of people who need to enter the fair is the Chef plus his $N$ friends, which equals $N + 1$ people.
+- Each person requires 1 pass, so the total number of passes required is $N + 1$.
+- Chef has $K$ passes available.
+- Therefore, the condition for entry is simply checking if the available passes $K$ are greater than or equal to the required passes $N + 1$.
+- If $K \ge N + 1$, output `YES`; otherwise, output `NO`.
 
 ## Complexity Analysis
-- **Time Complexity**: $O(1)$
-The solution involves a fixed number of arithmetic operations and comparisons for each test case. The loop runs $T$ times, where $T$ is the number of test cases. For each test case, the operations are constant time. Thus, the total time complexity is $O(T)$, but for a single test case, it's $O(1)$.
-
-- **Space Complexity**: $O(1)$
-The solution uses a few integer variables to store the input values ($T, N, K$) and intermediate calculations. The amount of memory used does not grow with the input size, making the space complexity constant.
+- **Time Complexity**: $O(T)$, where $T$ is the number of test cases. For each test case, we perform a constant time comparison, resulting in $O(1)$ per test case.
+- **Space Complexity**: $O(1)$, as we only use a few integer variables regardless of the input size.
 
 ## Solution Code
 
 ```cpp
-#include <bits/stdc++.h> // Includes most standard libraries like iostream
+#include <bits/stdc++.h>
+using namespace std;
 
-using namespace std; // Allows using standard library elements without std:: prefix
+/**
+ * Problem Analysis:
+ * Chef wants to enter the fair with his N friends.
+ * Total people = Chef + N friends = N + 1 people.
+ * Each person needs 1 pass.
+ * Total passes required = N + 1.
+ * Chef has K passes.
+ * Condition for entry: K >= N + 1.
+ * 
+ * Constraints:
+ * 1 <= T <= 100
+ * 1 <= N, K <= 100
+ * Since N and K are small, standard integer types are sufficient.
+ */
 
 int main() {
-    // Optimize C++ standard streams for faster input/output.
-    // ios_base::sync_with_stdio(false) unties C++ streams from C standard streams.
-    // cin.tie(NULL) prevents cin from flushing cout before each input operation.
+    // Fast I/O setup
     ios_base::sync_with_stdio(false);
     cin.tie(NULL);
 
-    int T; // Declare an integer variable T for the number of test cases
-    cin >> T; // Read the number of test cases from input
-
-    while (T--) { // Loop T times, decrementing T in each iteration
-        int N, K; // Declare integer variables N and K for friends and passes
-        cin >> N >> K; // Read N and K for the current test case
-
-        // Calculate the total number of people who need passes.
-        // This includes Chef himself (1 person) and his N friends.
-        int people_needed = N + 1;
-
-        // Check if Chef has enough passes (K) for all the people (people_needed).
-        if (K >= people_needed) {
-            // If K is greater than or equal to people_needed, Chef can enter with everyone.
-            cout << "YES\n"; // Print YES followed by a newline
+    int t;
+    if (!(cin >> t)) return 0;
+    while (t--) {
+        int n, k;
+        cin >> n >> k;
+        
+        // Chef + N friends = N + 1 people
+        // Check if the number of passes K is enough for N + 1 people
+        if (k >= n + 1) {
+            cout << "YES" << "\n";
         } else {
-            // Otherwise, Chef does not have enough passes for everyone.
-            cout << "NO\n"; // Print NO followed by a newline
+            cout << "NO" << "\n";
         }
     }
-
-    return 0; // Indicate successful program execution
+    
+    return 0;
 }
 ```

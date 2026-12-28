@@ -1,5 +1,5 @@
 {
-  "total_solved": 94,
+  "total_solved": 96,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -94,7 +94,9 @@
     "ONEMORE",
     "FLOW013",
     "CREDCOINS",
-    "PASSORFAIL"
+    "PASSORFAIL",
+    "FAIRPASS",
+    "SIXFRIENDS"
   ],
   "failed_codes": [
     "SEARCHINARR"
@@ -757,6 +759,20 @@
       "status": "Accepted",
       "attempts": 1,
       "time": "2026-12-28 20:04:30"
+    },
+    {
+      "code": "FAIRPASS",
+      "name": "Passes for Fair",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-28 23:32:36"
+    },
+    {
+      "code": "SIXFRIENDS",
+      "name": "Six Friends",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-28 23:34:09"
     }
   ]
 }

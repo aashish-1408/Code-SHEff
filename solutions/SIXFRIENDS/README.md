@@ -1,83 +1,69 @@
 # [Six Friends (SIXFRIENDS)](https://www.codechef.com/problems/SIXFRIENDS)
+
 - **Difficulty Rating**: 382
 - **Solved in**: 1 attempt(s)
 
 ## Problem Summary
+Six friends are planning a trip and need to book accommodation. They have two options:
+1. Book 3 double rooms, where each room costs $X$ rupees.
+2. Book 2 triple rooms, where each room costs $Y$ rupees.
 
-The problem asks us to find the minimum cost to accommodate six friends. We are given two options for booking rooms:
-1.  **Double Room**: Accommodates exactly two people and costs `X` rupees.
-2.  **Triple Room**: Accommodates exactly three people and costs `Y` rupees.
-
-The problem statement explicitly states that we can *either* book three double rooms *or* two triple rooms to accommodate all six friends. We need to determine the minimum total cost between these two scenarios.
+The goal is to determine the minimum total cost to accommodate all six friends.
 
 ## Intuition & Mathematical Observation
+To solve this problem, we simply need to calculate the total cost for each option and compare them:
+- **Option 1 (Double Rooms):** Since there are 6 friends and each room holds 2, they need $6 / 2 = 3$ rooms. The total cost is $3 \times X$.
+- **Option 2 (Triple Rooms):** Since there are 6 friends and each room holds 3, they need $6 / 3 = 2$ rooms. The total cost is $2 \times Y$.
 
-The problem simplifies to comparing the total cost of two distinct accommodation strategies:
-
-1.  **Strategy 1: Using only Double Rooms**
-    *   Each double room accommodates 2 people.
-    *   To accommodate 6 people, we need $6 \div 2 = 3$ double rooms.
-    *   If each double room costs `X` rupees, the total cost for this strategy will be $3 \times X$.
-
-2.  **Strategy 2: Using only Triple Rooms**
-    *   Each triple room accommodates 3 people.
-    *   To accommodate 6 people, we need $6 \div 3 = 2$ triple rooms.
-    *   If each triple room costs `Y` rupees, the total cost for this strategy will be $2 \times Y$.
-
-Since we are asked for the *minimum* amount of money Chef needs to spend, we simply need to calculate the total cost for each strategy and then choose the smaller of the two values.
-
-**Mathematical Formula:**
-Minimum Cost = $\min(3 \times X, 2 \times Y)$
-
-This approach directly addresses the problem constraints and options provided.
+By calculating both values, we can use the `min()` function (or a simple conditional statement) to output the smaller of the two costs.
 
 ## Complexity Analysis
-
-*   **Time Complexity**: $O(T)$
-    *   For each test case, the solution performs a constant number of operations: reading two integers, two multiplications, one comparison (`std::min`), and printing one integer.
-    *   Let $C$ be this constant number of operations per test case. If there are $T$ test cases, the total time complexity will be $T \times C$, which simplifies to $O(T)$.
-
-*   **Space Complexity**: $O(1)$
-    *   The solution uses a fixed number of variables (`t`, `x`, `y`, `cost_double_rooms`, `cost_triple_rooms`, `min_cost`) regardless of the input values or the number of test cases.
-    *   Therefore, the space required is constant, leading to an $O(1)$ space complexity.
+- **Time Complexity**: $O(T)$, where $T$ is the number of test cases. For each test case, we perform a constant number of arithmetic operations, resulting in $O(1)$ per test case.
+- **Space Complexity**: $O(1)$, as we only use a few variables to store the input and the calculated costs.
 
 ## Solution Code
 
 ```cpp
-#include <iostream> // Required for input/output operations (std::cin, std::cout)
-#include <algorithm> // Required for std::min function
+#include <bits/stdc++.h>
+using namespace std;
+
+/**
+ * Problem Analysis:
+ * Six friends need accommodation.
+ * Option 1: 3 double rooms. Cost = 3 * X.
+ * Option 2: 2 triple rooms. Cost = 2 * Y.
+ * We need to find the minimum of (3 * X) and (2 * Y).
+ * 
+ * Constraints:
+ * 1 <= T <= 100
+ * 1 <= X < Y <= 100
+ * Since X and Y are small, standard int is sufficient, but long long is used for safety.
+ */
 
 int main() {
-    // Optimize C++ standard streams for faster input/output.
-    // std::ios_base::sync_with_stdio(false) unties C++ streams from C standard streams.
-    // std::cin.tie(NULL) prevents std::cout from being flushed before each std::cin operation.
-    std::ios_base::sync_with_stdio(false);
-    std::cin.tie(NULL);
+    // Fast I/O setup
+    ios_base::sync_with_stdio(false);
+    cin.tie(NULL);
 
-    int t; // Declare an integer variable 't' to store the number of test cases.
-    std::cin >> t; // Read the number of test cases from standard input.
-
-    while (t--) { // Loop 't' times, decrementing 't' in each iteration.
-        long long x, y; // Declare two long long variables 'x' and 'y' for room costs.
-                        // Using long long to handle potentially large costs, though int might suffice for this problem's constraints.
-        std::cin >> x >> y; // Read the costs of a double room (x) and a triple room (y).
-
-        // Calculate the total cost if three double rooms are booked.
-        // Each double room accommodates 2 people, so 3 rooms accommodate 6 people.
-        long long cost_double_rooms = 3 * x;
-
-        // Calculate the total cost if two triple rooms are booked.
-        // Each triple room accommodates 3 people, so 2 rooms accommodate 6 people.
-        long long cost_triple_rooms = 2 * y;
-
-        // Determine the minimum cost between the two options.
-        long long min_cost = std::min(cost_double_rooms, cost_triple_rooms);
-
-        // Print the minimum cost followed by a newline character.
-        std::cout << min_cost << "\n";
+    int t;
+    if (!(cin >> t)) return 0;
+    
+    while (t--) {
+        long long x, y;
+        cin >> x >> y;
+        
+        // Calculate costs for both options
+        long long cost_double = 3 * x;
+        long long cost_triple = 2 * y;
+        
+        // Output the minimum of the two
+        if (cost_double < cost_triple) {
+            cout << cost_double << "\n";
+        } else {
+            cout << cost_triple << "\n";
+        }
     }
-
-    return 0; // Indicate successful program execution.
+    
+    return 0;
 }
-
 ```
