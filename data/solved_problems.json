@@ -1,5 +1,5 @@
 {
-  "total_solved": 90,
+  "total_solved": 94,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -90,7 +90,11 @@
     "AUCTION",
     "RIP2000",
     "AGEING",
-    "MINPIZZA"
+    "MINPIZZA",
+    "ONEMORE",
+    "FLOW013",
+    "CREDCOINS",
+    "PASSORFAIL"
   ],
   "failed_codes": [
     "SEARCHINARR"
@@ -725,6 +729,34 @@
       "status": "Accepted",
       "attempts": 1,
       "time": "2026-12-28 13:49:23"
+    },
+    {
+      "code": "ONEMORE",
+      "name": "Just One More Episode",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-28 19:57:05"
+    },
+    {
+      "code": "FLOW013",
+      "name": "Valid Triangles",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-28 19:58:30"
+    },
+    {
+      "code": "CREDCOINS",
+      "name": "CRED Coins",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-28 20:03:19"
+    },
+    {
+      "code": "PASSORFAIL",
+      "name": "Pass or Fail",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-28 20:04:30"
     }
   ]
 }

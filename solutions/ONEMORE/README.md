@@ -1,49 +1,60 @@
-# Just One More Episode (ONEMORE)
+# [Just One More Episode (ONEMORE)](https://www.codechef.com/problems/ONEMORE)
+
 - **Difficulty Rating**: 320
 - **Solved in**: 1 attempt(s)
 
 ## Problem Summary
-Chef wants to watch one more episode of a TV series before an exam. Each episode is 24 minutes long. Chef will finish watching strictly before the exam starts if the total available time `X` is strictly greater than the duration of one episode. We need to determine if Chef can watch one more episode and finish strictly before the exam.
+Chef has $X$ minutes remaining before an exam starts. Each episode of a series lasts exactly 24 minutes. We need to determine if Chef can finish watching an entire episode **strictly before** the exam begins. If the time remaining is strictly greater than 24 minutes, Chef can watch the episode; otherwise, he cannot.
 
 ## Intuition & Mathematical Observation
-The problem states that an episode is exactly 24 minutes long. Chef needs to finish watching *strictly before* the exam. This means that the total time available for watching the episode, `X`, must be greater than the duration of the episode.
+The problem asks for a condition where the time taken to watch an episode (24 minutes) is strictly less than the available time ($X$). 
 
-If `X` is exactly 24 minutes, Chef will finish watching the episode precisely when the exam starts, not strictly before.
-If `X` is less than 24 minutes, Chef cannot even complete watching one episode.
+- If $X > 24$, the condition is satisfied, and the output should be `YES`.
+- If $X \le 24$, the condition is not satisfied (either he finishes exactly when the exam starts or doesn't finish at all), so the output should be `NO`.
 
-Therefore, the condition for Chef to be able to watch one more episode and finish strictly before the exam is simply:
-`X > 24`
-
-If this condition is met, the answer is "Yes". Otherwise, the answer is "No".
+This is a simple comparison problem that can be solved using a basic `if-else` statement.
 
 ## Complexity Analysis
-- **Time Complexity**: $O(1)$
-  The solution involves a single comparison for each test case. The number of operations does not depend on the input value `x` (beyond the comparison itself).
-- **Space Complexity**: $O(1)$
-  The solution uses a constant amount of extra space to store variables like `t` and `x`.
+- **Time Complexity**: $O(T)$, where $T$ is the number of test cases. For each test case, we perform a constant time comparison $O(1)$.
+- **Space Complexity**: $O(1)$, as we only use a few variables to store the input and do not use any extra data structures.
 
 ## Solution Code
+
 ```cpp
 #include <bits/stdc++.h>
 using namespace std;
 
+/**
+ * Problem Analysis:
+ * Chef has X minutes until the exam.
+ * An episode is 24 minutes long.
+ * We need to check if the episode finishes STRICTLY before the exam starts.
+ * This means the time taken (24 minutes) must be strictly less than X.
+ * Condition: X > 24
+ */
+
 int main() {
+    // Optimize I/O operations
     ios_base::sync_with_stdio(false);
     cin.tie(NULL);
+
     int t;
-    cin >> t;
+    if (!(cin >> t)) return 0;
+    
     while (t--) {
-        int x;
+        long long x;
         cin >> x;
-        // An episode is 24 minutes long.
-        // Chef finishes strictly before the exam starts if the available time X
-        // is strictly greater than the episode duration (24 minutes).
+        
+        // The episode is 24 minutes long.
+        // To finish strictly before the exam starts, 
+        // the available time X must be greater than 24.
         if (x > 24) {
-            cout << "Yes\n";
+            cout << "YES" << "\n";
         } else {
-            cout << "No\n";
+            cout << "NO" << "\n";
         }
     }
+    
     return 0;
 }
 ```
