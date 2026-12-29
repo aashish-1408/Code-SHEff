@@ -1,52 +1,55 @@
 # [The Three Topics (THREETOPICS)](https://www.codechef.com/problems/THREETOPICS)
+
 - **Difficulty Rating**: 573
 - **Solved in**: 1 attempt(s)
 
 ## Problem Summary
-
-The problem asks us to determine if a specific topic, represented by an integer `X`, is among a list of three available topics, represented by integers `A`, `B`, and `C`. We need to output "Yes" if `X` matches any of `A`, `B`, or `C`, and "No" otherwise.
+You are given four integers: $A, B, C,$ and $X$. The first three integers represent the topics Chef has prepared for an exam. The fourth integer, $X$, represents the topic that actually appears in the exam. You need to determine if Chef is prepared for the exam topic. Output "Yes" if $X$ is equal to $A, B,$ or $C$; otherwise, output "No".
 
 ## Intuition & Mathematical Observation
+The problem is a straightforward conditional check. Since we are given three specific values ($A, B, C$) and one target value ($X$), we simply need to verify if $X$ exists within the set $\{A, B, C\}$. 
 
-This is a very basic comparison problem. The core idea is to check if the value of `X` is equal to `A`, or equal to `B`, or equal to `C`. If any of these conditions hold true, it means `X` is one of the three topics, and we should output "Yes". If `X` does not match `A`, and also does not match `B`, and also does not match `C`, then it's not among the three topics, and we should output "No".
+Using the logical OR (`||`) operator in C++, we can combine these three conditions into a single `if` statement:
+`if (X == A || X == B || X == C)`
 
-This can be directly translated into a logical OR operation: `(X == A) || (X == B) || (X == C)`.
+If any of these conditions evaluate to true, the result is "Yes". If none of them are true, the result is "No".
 
 ## Complexity Analysis
-
-- **Time Complexity**: $O(1)$
-    The program performs a fixed number of operations regardless of the input values. It reads four integers, performs at most three comparisons and two logical OR operations, and then prints a string. All these operations take constant time.
-
-- **Space Complexity**: $O(1)$
-    The program uses a fixed amount of memory to store four integer variables (`A`, `B`, `C`, `X`). The memory usage does not scale with any input parameter, hence it is constant.
+- **Time Complexity**: $O(1)$ — The solution performs a constant number of comparisons regardless of the input values.
+- **Space Complexity**: $O(1)$ — We only use a fixed amount of memory to store the four integer variables.
 
 ## Solution Code
 
 ```cpp
-#include <iostream> // Required for input/output operations (std::cin, std::cout)
+#include <bits/stdc++.h>
+using namespace std;
+
+/**
+ * Problem: The Three Topics
+ * The problem asks us to check if a given integer X is equal to any of the three 
+ * integers A, B, or C.
+ * 
+ * Time Complexity: O(1) per test case.
+ * Space Complexity: O(1).
+ */
 
 int main() {
-    // Optimize C++ standard streams for faster input/output.
-    // std::ios_base::sync_with_stdio(false) unties C++ streams from C standard streams.
-    // std::cin.tie(NULL) prevents std::cout from flushing before std::cin reads input.
-    std::ios_base::sync_with_stdio(false);
-    std::cin.tie(NULL);
+    // Fast I/O setup
+    ios_base::sync_with_stdio(false);
+    cin.tie(NULL);
 
-    int A, B, C, X; // Declare four integer variables to store the topic IDs.
-
-    // Read the four integer values from standard input.
-    std::cin >> A >> B >> C >> X;
-
-    // Check if X is equal to A, or B, or C using logical OR (||).
-    if (X == A || X == B || X == C) {
-        // If X matches any of the three topics, print "Yes".
-        std::cout << "Yes\n";
-    } else {
-        // Otherwise (if X does not match any of them), print "No".
-        std::cout << "No\n";
+    int A, B, C, X;
+    
+    // Read the four integers from standard input
+    if (cin >> A >> B >> C >> X) {
+        // Check if X matches any of the prepared topics
+        if (X == A || X == B || X == C) {
+            cout << "Yes" << "\n";
+        } else {
+            cout << "No" << "\n";
+        }
     }
 
-    return 0; // Indicate successful program execution.
+    return 0;
 }
-
 ```
