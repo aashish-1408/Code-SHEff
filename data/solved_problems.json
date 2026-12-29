@@ -1,5 +1,5 @@
 {
-  "total_solved": 98,
+  "total_solved": 101,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -98,7 +98,10 @@
     "FAIRPASS",
     "SIXFRIENDS",
     "NOTEBOOK",
-    "THREETOPICS"
+    "THREETOPICS",
+    "ERROR404",
+    "WATERREQ",
+    "DISCNT"
   ],
   "failed_codes": [
     "SEARCHINARR"
@@ -789,6 +792,27 @@
       "status": "Accepted",
       "attempts": 1,
       "time": "2026-12-29 01:19:29"
+    },
+    {
+      "code": "ERROR404",
+      "name": "404 Not Found",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-29 13:07:45"
+    },
+    {
+      "code": "WATERREQ",
+      "name": "Water Requirement",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-29 13:08:36"
+    },
+    {
+      "code": "DISCNT",
+      "name": "Discount",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-29 13:09:43"
     }
   ]
 }

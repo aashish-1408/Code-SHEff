@@ -1,70 +1,54 @@
 # [404 Not Found (ERROR404)](https://www.codechef.com/problems/ERROR404)
+
 - **Difficulty Rating**: 267
 - **Solved in**: 1 attempt(s)
 
 ## Problem Summary
-
-The problem asks us to read a single integer `X`, which represents an HTTP response code. Based on the value of `X`, we need to print one of two predefined strings:
-- If `X` is equal to `404`, we should print "NOT FOUND".
-- For any other value of `X` (i.e., `X` is not `404`), we should print "FOUND".
-
-Each output string must be followed by a newline character.
+The task is to determine the status of a web page based on an integer input $X$. If the input integer is exactly $404$, the output should be `"NOT FOUND"`. For any other integer value, the output should be `"FOUND"`.
 
 ## Intuition & Mathematical Observation
+The problem is a straightforward conditional check. Since we are only comparing a single integer against a constant value ($404$), we can use a simple `if-else` statement. 
 
-This problem is a very basic introduction to conditional statements. There are no complex algorithms, data structures, or mathematical observations required. The core idea is to perform a direct comparison:
+1. Read the integer $X$ from standard input.
+2. Check if $X$ is equal to $404$.
+3. If true, print `"NOT FOUND"`.
+4. If false, print `"FOUND"`.
 
-1. Read the given integer `X`.
-2. Check if `X` is exactly equal to `404`.
-3. If the condition `X == 404` is true, execute the code block for "NOT FOUND".
-4. Otherwise (if `X` is anything other than `404`), execute the code block for "FOUND".
-
-This directly translates to an `if-else` construct in most programming languages.
+This logic covers all possible integer inputs provided by the problem constraints.
 
 ## Complexity Analysis
-
--   **Time Complexity**: $O(1)$
-    The program performs a fixed number of operations regardless of the input value:
-    1. Reading an integer.
-    2. Performing a single comparison (`X == 404`).
-    3. Printing a constant string.
-    All these operations take constant time. Therefore, the overall time complexity is $O(1)$.
-
--   **Space Complexity**: $O(1)$
-    The program uses a constant amount of memory to store the input integer `X`. No additional data structures whose size depends on the input are used. Therefore, the space complexity is $O(1)$.
+- **Time Complexity**: $O(1)$ — The solution performs a single comparison and a single print operation, which takes constant time regardless of the input value.
+- **Space Complexity**: $O(1)$ — We only use a single variable to store the input, requiring constant auxiliary space.
 
 ## Solution Code
 
 ```cpp
-#include <bits/stdc++.h> // Includes common standard library headers
+#include <bits/stdc++.h>
+using namespace std;
 
-using namespace std; // Uses the standard namespace to avoid prefixing std::
+/**
+ * Problem: 404 Not Found
+ * Logic: Read the integer X. If X == 404, output "NOT FOUND". Otherwise, output "FOUND".
+ * Time Complexity: O(1)
+ * Space Complexity: O(1)
+ */
 
 int main() {
-    // Optimize C++ standard streams for competitive programming.
-    // ios_base::sync_with_stdio(false) unties C++ streams from C standard streams,
-    // which can speed up I/O operations.
+    // Fast I/O setup
     ios_base::sync_with_stdio(false);
-    // cin.tie(NULL) prevents cin from flushing cout before each input operation.
-    // This further optimizes I/O, especially when mixing cin and cout.
     cin.tie(NULL);
 
-    // Declare an integer variable X to store the response code.
-    int X;
-
-    // Read the response code from standard input.
-    cin >> X;
-
-    // Check if the response code is 404.
-    if (X == 404) {
-        // If X is 404, print "NOT FOUND" followed by a newline.
-        cout << "NOT FOUND\n";
-    } else {
-        // For any other response code, print "FOUND" followed by a newline.
-        cout << "FOUND\n";
+    long long x;
+    // Read the input integer X
+    if (cin >> x) {
+        // Check if the input is 404
+        if (x == 404) {
+            cout << "NOT FOUND" << "\n";
+        } else {
+            cout << "FOUND" << "\n";
+        }
     }
 
-    // Return 0 to indicate successful execution of the program.
     return 0;
 }
 ```
