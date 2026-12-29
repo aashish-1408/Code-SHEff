@@ -4,16 +4,16 @@
 - **Solved in**: 1 attempt(s)
 
 ## Problem Summary
-Chef needs to build a rectangular frame with dimensions $N$ cm and $M$ cm. The cost of the wire used for the frame is $X$ per cm. We need to calculate the total cost required to purchase the wire for the entire perimeter of the rectangle.
+Chef needs to buy a wire frame to surround a rectangular board of dimensions $N \times M$ cm. The cost of the wire is $X$ per cm. We need to calculate the total cost required to cover the entire perimeter of the rectangle.
 
 ## Intuition & Mathematical Observation
-The perimeter of a rectangle with length $N$ and width $M$ is given by the formula:
-$$\text{Perimeter} = 2 \times (N + M)$$
+A rectangle with length $N$ and width $M$ has four sides: two sides of length $N$ and two sides of length $M$. 
+1. The formula for the perimeter ($P$) of a rectangle is:
+   $$P = 2 \times (N + M)$$
+2. Since the cost per cm is $X$, the total cost ($C$) is simply the perimeter multiplied by the cost per unit length:
+   $$C = P \times X = 2 \times (N + M) \times X$$
 
-Since the cost of the wire is $X$ per unit length, the total cost is simply the product of the perimeter and the cost per unit:
-$$\text{Total Cost} = \text{Perimeter} \times X = 2 \times (N + M) \times X$$
-
-Given the constraints $N, M, X \le 1000$, the maximum possible cost is $2 \times (1000 + 1000) \times 1000 = 4,000,000$. This value fits comfortably within a standard 32-bit integer, though `long long` is used in the implementation to ensure robustness against potential overflow in similar problems.
+Given the constraints $N, M, X \le 1000$, the maximum possible cost is $2 \times (1000 + 1000) \times 1000 = 4,000,000$. This value fits comfortably within a standard 32-bit integer, though `long long` is used to ensure safety against potential overflow in similar, larger-scale problems.
 
 ## Complexity Analysis
 - **Time Complexity**: $O(1)$ per test case, as the calculation involves only basic arithmetic operations. For $T$ test cases, the total time complexity is $O(T)$.
@@ -27,14 +27,15 @@ using namespace std;
 
 /**
  * Problem Analysis:
- * The perimeter of a rectangle with length N and width M is 2 * (N + M).
+ * The perimeter of a rectangle with length N and width M is given by 2 * (N + M).
  * The cost per cm is X.
- * Total cost = Perimeter * X = 2 * (N + M) * X.
+ * Therefore, the total cost = 2 * (N + M) * X.
  * 
  * Constraints:
  * N, M, X <= 1000.
- * Max perimeter = 2 * (1000 + 1000) = 4000.
- * Max cost = 4000 * 1000 = 4,000,000.
+ * Max cost = 2 * (1000 + 1000) * 1000 = 4,000,000.
+ * This fits within a standard 32-bit integer, but using 'long long' is 
+ * good practice in competitive programming to prevent overflow in similar problems.
  */
 
 int main() {
@@ -44,18 +45,19 @@ int main() {
 
     int t;
     if (!(cin >> t)) return 0;
+    
     while (t--) {
         long long n, m, x;
         cin >> n >> m >> x;
         
         // Calculate perimeter: 2 * (N + M)
-        // Calculate total cost: Perimeter * X
+        // Calculate total cost: perimeter * X
         long long perimeter = 2 * (n + m);
         long long total_cost = perimeter * x;
         
         cout << total_cost << "\n";
     }
-
+    
     return 0;
 }
 ```

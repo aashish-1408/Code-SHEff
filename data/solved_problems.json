@@ -1,5 +1,5 @@
 {
-  "total_solved": 101,
+  "total_solved": 103,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -101,7 +101,9 @@
     "THREETOPICS",
     "ERROR404",
     "WATERREQ",
-    "DISCNT"
+    "DISCNT",
+    "CWIREFRAME",
+    "SALESEASON"
   ],
   "failed_codes": [
     "SEARCHINARR"
@@ -813,6 +815,20 @@
       "status": "Accepted",
       "attempts": 1,
       "time": "2026-12-29 13:09:43"
+    },
+    {
+      "code": "CWIREFRAME",
+      "name": "Chef and Wire Frames",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-29 17:06:28"
+    },
+    {
+      "code": "SALESEASON",
+      "name": "Sale Season",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-29 17:07:28"
     }
   ]
 }
