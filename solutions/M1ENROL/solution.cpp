@@ -3,7 +3,7 @@ using namespace std;
 
 /**
  * Problem Analysis:
- * We are given X seats and Y interested students.
+ * We are given X seats and Y students.
  * If Y > X, we need to add (Y - X) seats to accommodate all students.
  * If Y <= X, we already have enough seats, so we need to add 0 seats.
  * This can be represented as max(0, Y - X).

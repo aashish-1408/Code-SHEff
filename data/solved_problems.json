@@ -1,5 +1,5 @@
 {
-  "total_solved": 105,
+  "total_solved": 108,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -105,7 +105,10 @@
     "CWIREFRAME",
     "SALESEASON",
     "CHEFGAMES",
-    "SUMM"
+    "SUMM",
+    "F1RULE",
+    "INSTAGRAM",
+    "M1ENROL"
   ],
   "failed_codes": [
     "SEARCHINARR"
@@ -845,6 +848,27 @@
       "status": "Accepted",
       "attempts": 1,
       "time": "2026-12-29 21:00:22"
+    },
+    {
+      "code": "F1RULE",
+      "name": "Miami GP",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-29 22:53:17"
+    },
+    {
+      "code": "INSTAGRAM",
+      "name": "Instagram",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-29 22:54:09"
+    },
+    {
+      "code": "M1ENROL",
+      "name": "MATH1 Enrolment",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-29 22:55:27"
     }
   ]
 }

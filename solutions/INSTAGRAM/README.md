@@ -1,53 +1,58 @@
-# Instagram (INSTAGRAM)
+# [Instagram (INSTAGRAM)](https://www.codechef.com/problems/INSTAGRAM)
+
 - **Difficulty Rating**: 408
 - **Solved in**: 1 attempt(s)
 
 ## Problem Summary
-The problem asks us to determine if a user can achieve a certain goal on Instagram based on two given values, `x` and `y`. The condition for achieving the goal is that `x` must be strictly greater than 10 times `y`.
+The problem asks us to determine if an Instagram account is considered "spam." An account is classified as spam if the number of accounts it follows ($X$) is strictly greater than 10 times the number of followers it has ($Y$). Given $T$ test cases, we need to output "YES" if the condition $X > 10 \times Y$ is met, and "NO" otherwise.
 
 ## Intuition & Mathematical Observation
-The problem statement directly provides the condition for success: "if `x` is strictly greater than 10 times `y`". This translates directly into a mathematical inequality.
+The logic is a direct implementation of the provided condition. Since the constraints for $X$ and $Y$ are small ($1 \le X, Y \le 100$), we do not need to worry about integer overflow, as $10 \times 100 = 1000$, which fits comfortably within a standard integer type. 
 
-Let:
-- `x` be the first given integer.
-- `y` be the second given integer.
-
-The condition for printing "YES" is:
-$x > 10 \times y$
-
-If this condition is not met, meaning $x \le 10 \times y$, then we should print "NO".
-
-The problem involves a simple comparison, and there are no complex algorithms or data structures required. The core of the solution is to implement this direct comparison.
+For each test case:
+1. Read the two integers $X$ and $Y$.
+2. Evaluate the boolean expression `X > 10 * Y`.
+3. Print "YES" if true, "NO" if false.
 
 ## Complexity Analysis
-- **Time Complexity**: $O(1)$
-The solution involves reading two integers and performing a single comparison. This operation takes constant time, regardless of the input values. Since the loop runs `t` times, and each iteration is $O(1)$, the total time complexity for `t` test cases is $O(t)$. However, for a single test case, it's $O(1)$.
-
-- **Space Complexity**: $O(1)$
-The solution uses a few integer variables (`t`, `x`, `y`) to store input and loop counters. The amount of memory used is constant and does not depend on the input size.
+- **Time Complexity**: $O(T)$, where $T$ is the number of test cases. We perform a constant number of operations for each test case.
+- **Space Complexity**: $O(1)$, as we only use a few variables to store the input and do not allocate any extra data structures.
 
 ## Solution Code
+
 ```cpp
-#include <iostream>
+#include <bits/stdc++.h>
+using namespace std;
+
+/**
+ * Problem Analysis:
+ * An account is spam if X > 10 * Y.
+ * Constraints: 1 <= T <= 100, 1 <= X, Y <= 100.
+ * Since X and Y are small, standard integer types are sufficient.
+ * Time Complexity: O(T)
+ * Space Complexity: O(1)
+ */
 
 int main() {
-    // Optimize C++ standard streams for competitive programming
-    std::ios_base::sync_with_stdio(false);
-    std::cin.tie(NULL);
+    // Fast I/O setup
+    ios_base::sync_with_stdio(false);
+    cin.tie(NULL);
 
-    int t; // Number of test cases
-    std::cin >> t;
+    int t;
+    if (!(cin >> t)) return 0;
+    
     while (t--) {
-        int x, y; // The two given integers
-        std::cin >> x >> y;
-
-        // Check if x is strictly greater than 10 times y
+        long long x, y;
+        cin >> x >> y;
+        
+        // Check if following count (x) is strictly greater than 10 times follower count (y)
         if (x > 10 * y) {
-            std::cout << "YES\n";
+            cout << "YES" << "\n";
         } else {
-            std::cout << "NO\n";
+            cout << "NO" << "\n";
         }
     }
+    
     return 0;
 }
 ```
