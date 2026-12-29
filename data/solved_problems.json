@@ -1,5 +1,5 @@
 {
-  "total_solved": 103,
+  "total_solved": 105,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -103,7 +103,9 @@
     "WATERREQ",
     "DISCNT",
     "CWIREFRAME",
-    "SALESEASON"
+    "SALESEASON",
+    "CHEFGAMES",
+    "SUMM"
   ],
   "failed_codes": [
     "SEARCHINARR"
@@ -829,6 +831,20 @@
       "status": "Accepted",
       "attempts": 1,
       "time": "2026-12-29 17:07:28"
+    },
+    {
+      "code": "CHEFGAMES",
+      "name": "Chefland Games",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-29 20:58:41"
+    },
+    {
+      "code": "SUMM",
+      "name": "Sum it",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-29 21:00:22"
     }
   ]
 }
