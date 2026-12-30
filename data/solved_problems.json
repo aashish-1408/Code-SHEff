@@ -1,5 +1,5 @@
 {
-  "total_solved": 115,
+  "total_solved": 117,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -115,7 +115,9 @@
     "HELIUM3",
     "SLEEP",
     "FBC",
-    "SEMCOURSES"
+    "SEMCOURSES",
+    "RAINFALL1",
+    "CHEFCAND"
   ],
   "failed_codes": [
     "SEARCHINARR"
@@ -925,6 +927,20 @@
       "status": "Accepted",
       "attempts": 1,
       "time": "2026-12-30 17:00:05"
+    },
+    {
+      "code": "RAINFALL1",
+      "name": "Rain in Chefland",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-30 20:27:59"
+    },
+    {
+      "code": "CHEFCAND",
+      "name": "Chef and Candies",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-30 20:29:44"
     }
   ]
 }
