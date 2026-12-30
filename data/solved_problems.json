@@ -1,5 +1,5 @@
 {
-  "total_solved": 108,
+  "total_solved": 112,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -108,7 +108,11 @@
     "SUMM",
     "F1RULE",
     "INSTAGRAM",
-    "M1ENROL"
+    "M1ENROL",
+    "POPULATION",
+    "RIGHTTHERE",
+    "SUGARCANE",
+    "HELIUM3"
   ],
   "failed_codes": [
     "SEARCHINARR"
@@ -869,6 +873,34 @@
       "status": "Accepted",
       "attempts": 1,
       "time": "2026-12-29 22:55:27"
+    },
+    {
+      "code": "POPULATION",
+      "name": "Final Population",
+      "status": "Accepted",
+      "attempts": 3,
+      "time": "2026-12-30 12:21:37"
+    },
+    {
+      "code": "RIGHTTHERE",
+      "name": "Right There",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-30 12:23:34"
+    },
+    {
+      "code": "SUGARCANE",
+      "name": "Sugarcane Juice Business",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-30 12:24:52"
+    },
+    {
+      "code": "HELIUM3",
+      "name": "Chef and NextGen",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-30 12:26:40"
     }
   ]
 }

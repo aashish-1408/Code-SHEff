@@ -1,67 +1,62 @@
 # [Right There (RIGHTTHERE)](https://www.codechef.com/problems/RIGHTTHERE)
+
 - **Difficulty Rating**: 299
 - **Solved in**: 1 attempt(s)
 
 ## Problem Summary
-
-The problem asks us to determine if Chef can host a party. We are given two integers for each test case:
-1. `N`: The total number of people Chef wants to invite to the party.
-2. `X`: The maximum capacity of the hall where Chef plans to host the party.
-
-Chef can host the party only if the number of people he wants to invite (`N`) is less than or equal to the hall's capacity (`X`). We need to output "YES" if Chef can host the party, and "NO" otherwise.
+Chef wants to host a party in a hall that has a maximum capacity of $X$ people. Given that $N$ people are planning to attend the party, determine if the hall can accommodate all of them. You need to output "YES" if the hall can hold all $N$ people (i.e., $N \le X$) and "NO" otherwise.
 
 ## Intuition & Mathematical Observation
+The problem is a straightforward comparison task. We are given two integers, $N$ (number of people) and $X$ (capacity). 
+- If $N \le X$, the condition is satisfied, and the party can be held.
+- If $N > X$, the hall is too small, and the party cannot be held.
 
-This problem is a very basic conditional check. The core requirement for Chef to host the party is explicitly stated: the number of guests must not exceed the hall's capacity.
-
-Therefore, the intuition is straightforward:
-- If `N <= X` (number of guests is less than or equal to capacity), Chef can host the party.
-- If `N > X` (number of guests exceeds capacity), Chef cannot host the party.
-
-There are no complex algorithms, data structures, or mathematical observations required beyond this simple comparison.
+Since the constraints are very small ($1 \le N, X \le 10$), a simple `if-else` conditional statement is sufficient to solve the problem.
 
 ## Complexity Analysis
-
--   **Time Complexity**: $O(T)$
-    -   The program reads the number of test cases `T` once.
-    -   Inside the `while (T--)` loop, for each test case, it performs a constant number of operations: reading two integers (`N` and `X`), performing a single comparison (`N <= X`), and printing a string ("YES" or "NO").
-    -   Since these operations take constant time per test case, the total time complexity is directly proportional to the number of test cases, `T`.
-
--   **Space Complexity**: $O(1)$
-    -   The program uses a few integer variables (`T`, `N`, `X`) to store input values.
-    -   The memory used by these variables is constant and does not depend on the input size (e.g., the values of `N` or `X`).
-    -   Therefore, the space complexity is constant.
+- **Time Complexity**: $O(T)$, where $T$ is the number of test cases. For each test case, we perform a constant time comparison.
+- **Space Complexity**: $O(1)$, as we only use a few integer variables regardless of the input size.
 
 ## Solution Code
 
 ```cpp
-#include <bits/stdc++.h> // Includes most standard libraries
-
-// Using the standard namespace to avoid writing std:: repeatedly
+#include <bits/stdc++.h>
 using namespace std;
 
+/**
+ * Problem Analysis:
+ * Chef wants to host N people in a hall with capacity X.
+ * The condition to host the party is that the number of people N 
+ * must be less than or equal to the capacity X (N <= X).
+ * 
+ * Constraints:
+ * 1 <= T <= 100
+ * 1 <= N, X <= 10
+ * Since N and X are small, standard integer types are sufficient.
+ * Time Complexity: O(T)
+ * Space Complexity: O(1)
+ */
+
 int main() {
-    // Optimize C++ standard streams for competitive programming.
-    // This unties cin/cout from C's stdio and prevents flushing cout before cin.
+    // Optimize I/O operations
     ios_base::sync_with_stdio(false);
     cin.tie(NULL);
 
-    int T; // Declare variable for the number of test cases
-    cin >> T; // Read the number of test cases
-
-    // Loop through each test case
-    while (T--) {
-        int N, X; // Declare variables for the total number of people (N) and hall capacity (X)
-        cin >> N >> X; // Read N and X for the current test case
-
-        // Chef can host the party if the number of people N is less than or equal to the hall's capacity X.
-        if (N <= X) {
-            cout << "YES\n"; // If N is less than or equal to X, output YES
+    int t;
+    if (!(cin >> t)) return 0;
+    
+    while (t--) {
+        int n, x;
+        cin >> n >> x;
+        
+        // Check if the number of people is within the hall's capacity
+        if (n <= x) {
+            cout << "YES" << "\n";
         } else {
-            cout << "NO\n"; // Otherwise (if N is greater than X), output NO
+            cout << "NO" << "\n";
         }
     }
-
-    return 0; // Indicate successful execution
+    
+    return 0;
 }
 ```
