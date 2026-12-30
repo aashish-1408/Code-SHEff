@@ -1,64 +1,55 @@
 # [Sleep deprivation (SLEEP)](https://www.codechef.com/problems/SLEEP)
+
 - **Difficulty Rating**: 348
 - **Solved in**: 1 attempt(s)
 
 ## Problem Summary
-The problem asks us to determine if Chef is sleep deprived. According to the problem statement, a person is considered sleep deprived if they sleep strictly less than 7 hours. We are given the number of hours Chef slept, `X`, for several test cases. For each test case, we need to output "YES" if Chef is sleep deprived, and "NO" otherwise.
+The problem asks us to determine if a person is sleep-deprived based on the number of hours ($X$) they sleep. According to the problem statement, a person is considered sleep-deprived if they sleep for strictly less than 7 hours. We need to output "YES" if they are sleep-deprived and "NO" otherwise.
 
 ## Intuition & Mathematical Observation
-This is a very basic conditional problem. The core logic revolves around a single comparison:
-- If the number of hours Chef slept (`X`) is strictly less than 7, then Chef is sleep deprived.
-- Otherwise (if `X` is 7 or more), Chef is not sleep deprived.
+The condition provided is straightforward:
+- If $X < 7$, the person is sleep-deprived.
+- If $X \ge 7$, the person is not sleep-deprived.
 
-There are no complex mathematical observations or algorithms required. We simply need to read the input `X` and apply this direct comparison.
+Since the input constraints are simple, we can use a basic `if-else` conditional statement to check the value of $X$ for each test case and print the corresponding result.
 
 ## Complexity Analysis
-- **Time Complexity**: $O(T)$
-    - The program reads `T` (number of test cases) once.
-    - It then enters a loop that iterates `T` times.
-    - Inside the loop, it performs a constant number of operations: reading an integer `X`, performing a comparison (`X < 7`), and printing a string ("YES" or "NO"). Each of these operations takes constant time, $O(1)$.
-    - Therefore, the total time complexity is proportional to the number of test cases, $T$.
-
-- **Space Complexity**: $O(1)$
-    - The program uses a few integer variables (`T`, `X`) to store input and loop counters. These variables occupy a constant amount of memory, regardless of the input values or the number of test cases.
-    - No data structures (like arrays, vectors, maps, etc.) are used that would grow with the input size.
-    - Hence, the space complexity is constant.
+- **Time Complexity**: $O(T)$, where $T$ is the number of test cases. We perform a constant time operation for each test case.
+- **Space Complexity**: $O(1)$, as we only use a single variable to store the input for each test case.
 
 ## Solution Code
-```cpp
-#include <bits/stdc++.h> // Include all standard libraries
 
-using namespace std; // Use standard namespace
+```cpp
+#include <bits/stdc++.h>
+using namespace std;
+
+/**
+ * Problem: Sleep deprivation
+ * Logic: A person is sleep deprived if X < 7.
+ * Time Complexity: O(T), where T is the number of test cases.
+ * Space Complexity: O(1).
+ */
 
 int main() {
-    // Optimize C++ standard streams for faster input/output.
-    // ios_base::sync_with_stdio(false) unties C++ streams from C standard streams.
-    // cin.tie(NULL) prevents cin from flushing cout before each input operation.
+    // Optimize standard I/O operations for speed
     ios_base::sync_with_stdio(false);
     cin.tie(NULL);
 
-    int T; // Declare an integer variable T to store the number of test cases.
-    cin >> T; // Read the number of test cases from standard input.
-
-    // Loop T times, once for each test case.
-    // T-- decrements T after each iteration, and the loop continues as long as T is non-zero.
-    while (T--) {
-        int X; // Declare an integer variable X to store the hours Chef slept.
-        cin >> X; // Read the number of hours Chef slept for the current test case.
-
-        // A person is sleep deprived if they slept strictly less than 7 hours.
-        // Check if X is less than 7.
-        if (X < 7) {
-            // If X is strictly less than 7, Chef is sleep deprived.
-            // Output "YES" followed by a newline character.
-            cout << "YES\n";
+    int t;
+    if (!(cin >> t)) return 0;
+    
+    while (t--) {
+        long long x;
+        cin >> x;
+        
+        // Check the condition: strictly less than 7 hours
+        if (x < 7) {
+            cout << "YES" << "\n";
         } else {
-            // If X is 7 or more, Chef is not sleep deprived.
-            // Output "NO" followed by a newline character.
-            cout << "NO\n";
+            cout << "NO" << "\n";
         }
     }
-
-    return 0; // Indicate successful program execution.
+    
+    return 0;
 }
 ```

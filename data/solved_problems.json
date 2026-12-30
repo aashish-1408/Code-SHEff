@@ -1,5 +1,5 @@
 {
-  "total_solved": 112,
+  "total_solved": 115,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -112,7 +112,10 @@
     "POPULATION",
     "RIGHTTHERE",
     "SUGARCANE",
-    "HELIUM3"
+    "HELIUM3",
+    "SLEEP",
+    "FBC",
+    "SEMCOURSES"
   ],
   "failed_codes": [
     "SEARCHINARR"
@@ -901,6 +904,27 @@
       "status": "Accepted",
       "attempts": 1,
       "time": "2026-12-30 12:26:40"
+    },
+    {
+      "code": "SLEEP",
+      "name": "Sleep deprivation",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-30 16:56:10"
+    },
+    {
+      "code": "FBC",
+      "name": "Fill the Bucket",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-30 16:57:48"
+    },
+    {
+      "code": "SEMCOURSES",
+      "name": "Chef and Chapters",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-30 17:00:05"
     }
   ]
 }
