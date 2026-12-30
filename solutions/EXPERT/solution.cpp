@@ -3,16 +3,18 @@ using namespace std;
 
 /**
  * Problem Analysis:
- * An expert is defined as someone who has at least 50% of their problems approved.
- * Given X total problems and Y approved problems:
- * The condition is (Y / X) >= 0.5
- * To avoid floating point precision issues, we can multiply both sides by 2X:
+ * A setter is an expert if (Y / X) >= 0.5.
+ * To avoid floating point precision issues, we can rewrite the inequality:
+ * Y / X >= 1 / 2
+ * Multiplying both sides by 2X (since X > 0):
  * 2 * Y >= X
  * 
  * Constraints:
  * 1 <= T <= 1000
  * 1 <= Y <= X <= 10^6
- * Since X and Y fit within standard integer types, long long is safe but int is sufficient.
+ * 
+ * Time Complexity: O(T)
+ * Space Complexity: O(1)
  */
 
 int main() {

@@ -1,5 +1,5 @@
 {
-  "total_solved": 117,
+  "total_solved": 119,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -117,7 +117,9 @@
     "FBC",
     "SEMCOURSES",
     "RAINFALL1",
-    "CHEFCAND"
+    "CHEFCAND",
+    "TRUESCORE",
+    "EXPERT"
   ],
   "failed_codes": [
     "SEARCHINARR"
@@ -941,6 +943,20 @@
       "status": "Accepted",
       "attempts": 1,
       "time": "2026-12-30 20:29:44"
+    },
+    {
+      "code": "TRUESCORE",
+      "name": "Is the Score Consistent",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-30 22:59:25"
+    },
+    {
+      "code": "EXPERT",
+      "name": "Expert Setter",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-30 23:00:19"
     }
   ]
 }
