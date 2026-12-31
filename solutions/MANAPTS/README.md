@@ -4,20 +4,19 @@
 - **Solved in**: 1 attempt(s)
 
 ## Problem Summary
-Chefario has $Y$ mana points available, and each special attack requires $X$ mana points. The goal is to determine the maximum number of special attacks Chefario can perform given his current mana pool.
+Chefario has $Y$ mana points available, and each attack he performs consumes exactly $X$ mana points. The goal is to determine the maximum number of attacks he can perform given his current mana pool.
 
 ## Intuition & Mathematical Observation
-To find the maximum number of attacks, we need to find the largest integer $k$ that satisfies the inequality:
-$$k \times X \le Y$$
+The problem asks for the maximum number of times we can subtract $X$ from $Y$ until the remaining mana is less than $X$. Mathematically, this is equivalent to finding the quotient of the division of $Y$ by $X$. 
 
-By rearranging this inequality, we get:
-$$k \le \frac{Y}{X}$$
+Since we are dealing with integer values and cannot perform a partial attack, we use **integer division** (`Y / X`). In C++, integer division automatically truncates the decimal part, which perfectly represents the floor function required to find the maximum number of full attacks possible.
 
-Since $k$ must be an integer, the maximum value for $k$ is simply the result of integer division of $Y$ by $X$ (i.e., $\lfloor Y/X \rfloor$). In C++, the `/` operator performs integer division by default, which truncates the decimal part, perfectly matching our requirement. If $Y < X$, the result is $0$, which is also handled correctly by this logic.
+- If $Y < X$, the result is $0$.
+- If $Y \ge X$, the result is the total count of full $X$ units contained within $Y$.
 
 ## Complexity Analysis
-- **Time Complexity**: $O(T)$, where $T$ is the number of test cases. For each test case, we perform a single constant-time division operation.
-- **Space Complexity**: $O(1)$, as we only use a few integer variables regardless of the input size.
+- **Time Complexity**: $O(T)$, where $T$ is the number of test cases. For each test case, we perform a single constant-time arithmetic operation.
+- **Space Complexity**: $O(1)$, as we only use a fixed amount of memory to store the input variables $X$ and $Y$.
 
 ## Solution Code
 
@@ -27,22 +26,17 @@ using namespace std;
 
 /**
  * Problem Analysis:
- * Chefario has Y mana points and each special attack costs X mana points.
- * To find the maximum number of attacks, we need to find the largest integer k
- * such that k * X <= Y.
- * This is equivalent to the integer division of Y by X: floor(Y / X).
+ * Chefario has Y mana points and each attack costs X mana points.
+ * The number of attacks he can perform is the floor of (Y / X).
+ * Since X and Y are small (X <= 100, Y <= 1000), integer division 
+ * Y / X will correctly compute the maximum number of attacks.
  * 
- * Constraints:
- * T <= 10^5
- * X <= 100
- * Y <= 1000
- * Since Y/X will not exceed 1000, standard 'int' is sufficient.
- * Time Complexity: O(T)
- * Space Complexity: O(1)
+ * Time Complexity: O(T) where T is the number of test cases.
+ * Space Complexity: O(1) as we only use a few variables.
  */
 
 int main() {
-    // Fast I/O setup for performance
+    // Fast I/O for competitive programming
     ios_base::sync_with_stdio(false);
     cin.tie(NULL);
 
@@ -50,12 +44,12 @@ int main() {
     if (!(cin >> t)) return 0;
     
     while (t--) {
-        int x, y;
+        long long x, y;
         cin >> x >> y;
         
-        // The maximum number of attacks is simply the quotient of Y divided by X.
-        // If Y < X, the result is 0, which is correctly handled by integer division.
-        int max_attacks = y / x;
+        // The maximum number of attacks is Y divided by X (integer division)
+        // If Y < X, the result is 0, which is handled correctly by integer division.
+        long long max_attacks = y / x;
         
         cout << max_attacks << "\n";
     }

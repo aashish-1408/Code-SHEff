@@ -1,5 +1,5 @@
 {
-  "total_solved": 119,
+  "total_solved": 122,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -119,7 +119,10 @@
     "RAINFALL1",
     "CHEFCAND",
     "TRUESCORE",
-    "EXPERT"
+    "EXPERT",
+    "DNATION",
+    "MANAPTS",
+    "MUFFINS3"
   ],
   "failed_codes": [
     "SEARCHINARR"
@@ -957,6 +960,27 @@
       "status": "Accepted",
       "attempts": 1,
       "time": "2026-12-30 23:00:19"
+    },
+    {
+      "code": "DNATION",
+      "name": "Chef and Donation",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-31 12:44:49"
+    },
+    {
+      "code": "MANAPTS",
+      "name": "Mana Points",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-31 12:46:25"
+    },
+    {
+      "code": "MUFFINS3",
+      "name": "Packaging Cupcakes",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-31 12:48:10"
     }
   ]
 }
