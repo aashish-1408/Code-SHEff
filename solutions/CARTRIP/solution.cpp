@@ -1,19 +1,39 @@
-#include <iostream>
-#include <algorithm>
+#include <bits/stdc++.h>
+using namespace std;
+
+/**
+ * Problem Analysis:
+ * The cost is 10 per km, with a minimum charge for 300 kms.
+ * If X < 300, the cost is 300 * 10 = 3000.
+ * If X >= 300, the cost is X * 10.
+ * This can be simplified as max(X, 300) * 10.
+ * 
+ * Constraints:
+ * T <= 100
+ * X <= 1000
+ * The maximum possible cost is 1000 * 10 = 10000, which fits in a standard int.
+ */
 
 int main() {
-    std::ios_base::sync_with_stdio(false);
-    std::cin.tie(NULL);
+    // Fast I/O setup
+    ios_base::sync_with_stdio(false);
+    cin.tie(NULL);
+
     int t;
-    std::cin >> t;
+    if (!(cin >> t)) return 0;
+    
     while (t--) {
         int x;
-        std::cin >> x;
-        // The cost is 10 per km, but at least 300 km must be paid for.
-        // So, the number of kilometers to charge for is the maximum of x and 300.
-        long long kilometers_to_charge = std::max(x, 300);
-        long long cost = kilometers_to_charge * 10LL;
-        std::cout << cost << "\n";
+        cin >> x;
+        
+        // Calculate the effective distance to be charged
+        int effective_distance = max(x, 300);
+        
+        // Calculate total cost
+        long long cost = (long long)effective_distance * 10;
+        
+        cout << cost << "\n";
     }
+    
     return 0;
 }

@@ -1,5 +1,5 @@
 {
-  "total_solved": 122,
+  "total_solved": 124,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -122,7 +122,9 @@
     "EXPERT",
     "DNATION",
     "MANAPTS",
-    "MUFFINS3"
+    "MUFFINS3",
+    "CARTRIP",
+    "MISSP"
   ],
   "failed_codes": [
     "SEARCHINARR"
@@ -981,6 +983,20 @@
       "status": "Accepted",
       "attempts": 1,
       "time": "2026-12-31 12:48:10"
+    },
+    {
+      "code": "CARTRIP",
+      "name": "Car Trip",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-31 17:06:00"
+    },
+    {
+      "code": "MISSP",
+      "name": "Chef and Dolls",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-31 17:07:05"
     }
   ]
 }
