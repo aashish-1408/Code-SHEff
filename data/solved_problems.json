@@ -1,5 +1,5 @@
 {
-  "total_solved": 129,
+  "total_solved": 133,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -129,7 +129,11 @@
     "FOURTICKETS",
     "PALL01",
     "CMASKS",
-    "PRB01"
+    "PRB01",
+    "MAXIMUMSUBS",
+    "FLOW010",
+    "LARGESECOND",
+    "TVDISC"
   ],
   "failed_codes": [
     "SEARCHINARR"
@@ -1037,6 +1041,34 @@
       "status": "Accepted",
       "attempts": 1,
       "time": "2026-12-31 20:49:47"
+    },
+    {
+      "code": "MAXIMUMSUBS",
+      "name": "Maximum Submissions",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-31 22:52:25"
+    },
+    {
+      "code": "FLOW010",
+      "name": "Id and Ship",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-31 22:53:30"
+    },
+    {
+      "code": "LARGESECOND",
+      "name": "Largest and Second Largest",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-31 22:54:19"
+    },
+    {
+      "code": "TVDISC",
+      "name": "TV Discount",
+      "status": "Accepted",
+      "attempts": 2,
+      "time": "2026-12-31 22:56:52"
     }
   ]
 }

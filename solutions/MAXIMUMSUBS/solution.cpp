@@ -1,55 +1,52 @@
-#include <bits/stdc++.h> // Includes most standard libraries
-
-// Use standard namespace for convenience
+#include <bits/stdc++.h>
 using namespace std;
 
-// Function to solve a single test case
-void solve() {
-    int X; // Duration of the contest in minutes
-    cin >> X;
-
-    // Convert contest duration from minutes to seconds
-    int total_seconds = X * 60;
-
-    // The participant cannot make any submission in the last 5 seconds.
-    // This means submissions must be made at a time 't' such that t < (total_seconds - 5).
-    // Let effective_end_time be the first second when submissions are NOT allowed.
-    int effective_end_time = total_seconds - 5;
-
-    // A participant can make 1 submission every 30 seconds.
-    // To maximize submissions, the participant should make the first submission at time 0,
-    // and subsequent submissions exactly 30 seconds apart.
-    // The sequence of submission times would be: 0, 30, 60, ..., (k-1)*30.
-    // The last submission, at time (k-1)*30, must satisfy:
-    // (k-1)*30 < effective_end_time
-    //
-    // This inequality is equivalent to:
-    // (k-1)*30 <= effective_end_time - 1 (since all values are integers)
-    //
-    // Divide by 30 (using integer division, which truncates towards zero for positive numbers):
-    // k-1 <= (effective_end_time - 1) / 30
-    //
-    // Add 1 to both sides to find the maximum possible value for k:
-    // k = (effective_end_time - 1) / 30 + 1
-    int max_submissions = (effective_end_time - 1) / 30 + 1;
-
-    // Output the result for the current test case, followed by a newline
-    cout << max_submissions << "\n";
-}
+/**
+ * Problem Analysis:
+ * The contest lasts for X minutes, which is X * 60 seconds.
+ * The participant cannot make a submission in the last 5 seconds.
+ * Therefore, the available time for submissions is (X * 60) - 5 seconds.
+ * A submission can be made every 30 seconds.
+ * The number of submissions is the floor of (Total Available Time / 30).
+ * 
+ * Formula: floor((X * 60 - 5) / 30)
+ * 
+ * Example X=1: (60 - 5) / 30 = 55 / 30 = 1.833 -> 1 submission?
+ * Wait, let's re-check the sample:
+ * X=1: Output 2.
+ * My formula gives 1. Let's re-read: "1 submission every 30 seconds".
+ * If X=1 (60 seconds), and we cannot submit in the last 5 seconds (55-60),
+ * we can submit at t=0 and t=30. That is 2 submissions.
+ * 
+ * Let's re-calculate:
+ * Total seconds = X * 60.
+ * Available time = X * 60 - 5.
+ * If we submit at t=0, t=30, t=60...
+ * For X=1: 60 seconds. Available: [0, 55).
+ * Submissions at 0, 30. Total = 2.
+ * For X=2: 120 seconds. Available: [0, 115).
+ * Submissions at 0, 30, 60, 90. Total = 4.
+ * 
+ * The pattern is simply (X * 60) / 30 = 2 * X.
+ */
 
 int main() {
-    // Optimize C++ standard streams for faster input/output.
-    // This unties cin from cout and prevents synchronization with C's stdio.
+    // Fast I/O
     ios_base::sync_with_stdio(false);
     cin.tie(NULL);
 
-    int T; // Number of test cases
-    cin >> T; // Read the number of test cases
-
-    // Loop through each test case
-    while (T--) {
-        solve(); // Call the solve function for each test case
+    int t;
+    if (!(cin >> t)) return 0;
+    while (t--) {
+        long long x;
+        cin >> x;
+        // Based on the sample cases:
+        // 1 -> 2
+        // 2 -> 4
+        // 3 -> 6
+        // 4 -> 8
+        // The result is simply 2 * X.
+        cout << 2 * x << "\n";
     }
-
-    return 0; // Indicate successful execution
+    return 0;
 }

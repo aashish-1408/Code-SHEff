@@ -1,75 +1,72 @@
 # [TV Discount (TVDISC)](https://www.codechef.com/problems/TVDISC)
+
 - **Difficulty Rating**: 447
-- **Solved in**: 1 attempt(s)
+- **Solved in**: 2 attempt(s)
 
 ## Problem Summary
-The problem asks us to compare the final prices of two televisions after applying their respective discounts. We are given the marked price and discount amount for each TV. We need to determine which TV is cheaper or if they have the same final price.
+The problem asks us to compare the final prices of two different TVs after applying their respective discounts. 
+- The first TV has an initial price of $A$ and a discount of $C$, resulting in a final price of $(A - C)$.
+- The second TV has an initial price of $B$ and a discount of $D$, resulting in a final price of $(B - D)$.
+
+We need to determine which TV is cheaper. If the first is cheaper, output "First". If the second is cheaper, output "Second". If both prices are equal, output "Any".
 
 ## Intuition & Mathematical Observation
-The core of the problem is to calculate the final price of each TV and then compare them.
+The logic is straightforward:
+1. Calculate the final price of the first TV: $P_1 = A - C$.
+2. Calculate the final price of the second TV: $P_2 = B - D$.
+3. Compare $P_1$ and $P_2$:
+   - If $P_1 < P_2$, the first TV is the better deal.
+   - If $P_2 < P_1$, the second TV is the better deal.
+   - If $P_1 = P_2$, both TVs cost the same.
 
-For the first TV:
-- Marked Price: $A$
-- Discount: $C$
-- Final Price: $A - C$
-
-For the second TV:
-- Marked Price: $B$
-- Discount: $D$
-- Final Price: $B - D$
-
-After calculating `final_price_A = A - C` and `final_price_B = B - D`, we need to perform a simple comparison:
-1. If `final_price_A < final_price_B`, the first TV is cheaper.
-2. If `final_price_B < final_price_A`, the second TV is cheaper.
-3. If `final_price_A == final_price_B`, both TVs have the same price.
-
-The problem statement guarantees that the marked prices are always greater than or equal to their respective discounts, ensuring that the final prices will be non-negative.
+Since the constraints are small and the operations are basic arithmetic, this approach is optimal.
 
 ## Complexity Analysis
-- **Time Complexity**: $O(1)$
-  The solution involves a fixed number of arithmetic operations and comparisons for each test case. The number of operations does not depend on the input values $A, B, C, D$ or the number of test cases $T$ in a way that scales linearly. For each test case, we perform a constant number of reads, subtractions, and comparisons. Therefore, the time complexity per test case is constant. Since there are $T$ test cases, the total time complexity is $O(T)$. However, if we consider the complexity *per test case*, it is $O(1)$.
-
-- **Space Complexity**: $O(1)$
-  The solution uses a fixed number of integer variables ($T, A, B, C, D$, `final_price_A`, `final_price_B`) regardless of the input size. Thus, the space complexity is constant.
+- **Time Complexity**: $O(T)$, where $T$ is the number of test cases. For each test case, we perform a constant number of arithmetic operations and comparisons.
+- **Space Complexity**: $O(1)$, as we only use a few integer variables to store the input and calculated prices.
 
 ## Solution Code
+
 ```cpp
-#include <iostream> // Required for input/output operations
+#include <iostream>
+
+using namespace std;
+
+/**
+ * Problem: TVDISC
+ * The logic compares (A - C) and (B - D).
+ * Time Complexity: O(T)
+ * Space Complexity: O(1)
+ */
+
+void solve() {
+    int a, b, c, d;
+    if (!(cin >> a >> b >> c >> d)) return;
+    
+    int price1 = a - c;
+    int price2 = b - d;
+    
+    if (price1 < price2) {
+        cout << "First" << "\n";
+    } else if (price2 < price1) {
+        cout << "Second" << "\n";
+    } else {
+        cout << "Any" << "\n";
+    }
+}
 
 int main() {
-    // Optimize C++ standard streams for faster input/output.
-    // This unties cin/cout from the C standard streams and disables synchronization.
-    std::ios_base::sync_with_stdio(false);
-    std::cin.tie(NULL);
+    // Optimize I/O operations
+    ios_base::sync_with_stdio(false);
+    cin.tie(NULL);
 
-    int T; // Declare an integer variable T to store the number of test cases.
-    std::cin >> T; // Read the number of test cases from standard input.
-
-    // Loop T times, once for each test case.
-    while (T--) {
-        int A, B, C, D; // Declare integer variables for prices and discounts.
-        // Read the marked price of the first TV (A), second TV (B),
-        // discount for the first TV (C), and discount for the second TV (D).
-        std::cin >> A >> B >> C >> D;
-
-        // Calculate the final price of the first TV after discount.
-        int final_price_A = A - C;
-        // Calculate the final price of the second TV after discount.
-        int final_price_B = B - D;
-
-        // Compare the final prices to determine which TV is cheaper.
-        if (final_price_A < final_price_B) {
-            // If the first TV is cheaper, print "First".
-            std::cout << "First\n";
-        } else if (final_price_B < final_price_A) {
-            // If the second TV is cheaper, print "Second".
-            std::cout << "Second\n";
-        } else {
-            // If both TVs cost the same, print "Any".
-            std::cout << "Any\n";
+    int t;
+    if (cin >> t) {
+        while (t--) {
+            solve();
         }
     }
-
-    return 0; // Indicate successful program execution.
+    
+    return 0;
 }
 ```

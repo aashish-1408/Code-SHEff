@@ -2,7 +2,8 @@
 using namespace std;
 
 /**
- * Problem: Id and Ship (FLOW010)
+ * Problem: Id and Ship
+ * Logic: Read a character and map it to the corresponding ship class.
  * Time Complexity: O(T) where T is the number of test cases.
  * Space Complexity: O(1) as we only store a single character.
  */
@@ -19,8 +20,6 @@ int main() {
         char id;
         cin >> id;
 
-        // Check the ID and print the corresponding Ship Class
-        // Using if-else to handle both uppercase and lowercase inputs
         if (id == 'B' || id == 'b') {
             cout << "BattleShip" << "\n";
         } else if (id == 'C' || id == 'c') {
