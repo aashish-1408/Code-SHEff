@@ -1,23 +1,21 @@
 # [The Block Game (PALL01)](https://www.codechef.com/problems/PALL01)
 
-- **Difficulty Rating**: 830
+- **Difficulty Rating**: 720
 - **Solved in**: 1 attempt(s)
 
 ## Problem Summary
-The objective is to determine whether a given integer $N$ is a palindrome. A palindrome is a number that reads the same forwards and backwards (e.g., 121, 55, 12321). For each test case, if the number is a palindrome, output "wins"; otherwise, output "loses".
+The objective is to determine if a given integer $N$ is a **palindrome**. A palindrome is a number that reads the same forwards and backwards (e.g., 121, 55, 12321). For each test case, if the number is a palindrome, output "wins"; otherwise, output "loses".
 
 ## Intuition & Mathematical Observation
-A number is a palindrome if its sequence of digits remains unchanged when reversed. 
+A palindrome check can be performed in two primary ways:
+1. **Mathematical Approach**: Extract digits using the modulo operator (`% 10`) and reconstruct the reversed number by multiplying by 10 and adding the extracted digit.
+2. **String Approach**: Treat the number as a string. This is often more intuitive and less prone to overflow errors. By reversing the string and comparing it to the original, we can determine if it is a palindrome in $O(L)$ time, where $L$ is the number of digits.
 
-There are two primary ways to solve this:
-1. **Mathematical Approach**: Extract digits using the modulo operator (`% 10`) and build the reversed number by multiplying the current result by 10 and adding the extracted digit.
-2. **String Manipulation Approach**: Since the input is treated as a sequence of characters, we can read the number as a `string`. By using the built-in `reverse()` function in C++, we can easily compare the original string with its reversed version.
-
-The string approach is highly efficient for this problem because the constraints on $N$ are small, and it reduces the risk of overflow errors associated with reversing large integers mathematically.
+Given the constraints of this problem, the string approach is highly efficient and clean to implement using the C++ Standard Template Library (STL) `reverse` function.
 
 ## Complexity Analysis
-- **Time Complexity**: $O(D)$, where $D$ is the number of digits in $N$. Since $N$ is typically small (e.g., up to 5 or 6 digits), this is effectively $O(1)$ per test case.
-- **Space Complexity**: $O(D)$ to store the string representation of the number.
+- **Time Complexity**: $O(L)$ per test case, where $L$ is the number of digits in $N$. Since $N$ is typically small (fitting in standard integer types), this is effectively $O(1)$ relative to the number of operations.
+- **Space Complexity**: $O(L)$ to store the string representation of the number.
 
 ## Solution Code
 
@@ -27,21 +25,19 @@ using namespace std;
 
 /**
  * Problem: The Block Game (PALL01)
- * Approach: 
- * To check if a number is a palindrome, we convert the integer to a string 
- * and compare it with its reverse. This is clean and avoids potential 
- * integer overflow issues during reversal.
+ * Approach: Read the number as a string to easily reverse and compare.
+ * This method is efficient and handles the palindrome check cleanly.
  */
 
 void solve() {
     string n;
     cin >> n;
     
-    // Create a copy and reverse it
+    // Create a copy of the string and reverse it
     string reversed_n = n;
     reverse(reversed_n.begin(), reversed_n.end());
     
-    // Compare original with reversed
+    // Compare the original string with the reversed version
     if (n == reversed_n) {
         cout << "wins" << "\n";
     } else {
@@ -50,7 +46,7 @@ void solve() {
 }
 
 int main() {
-    // Fast I/O for performance
+    // Fast I/O setup for performance
     ios_base::sync_with_stdio(false);
     cin.tie(NULL);
     

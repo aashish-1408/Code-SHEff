@@ -1,5 +1,5 @@
 {
-  "total_solved": 124,
+  "total_solved": 129,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -124,7 +124,12 @@
     "MANAPTS",
     "MUFFINS3",
     "CARTRIP",
-    "MISSP"
+    "MISSP",
+    "WATERFILLING",
+    "FOURTICKETS",
+    "PALL01",
+    "CMASKS",
+    "PRB01"
   ],
   "failed_codes": [
     "SEARCHINARR"
@@ -997,6 +1002,41 @@
       "status": "Accepted",
       "attempts": 1,
       "time": "2026-12-31 17:07:05"
+    },
+    {
+      "code": "WATERFILLING",
+      "name": "Water Filling",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-31 20:42:45"
+    },
+    {
+      "code": "FOURTICKETS",
+      "name": "Four Tickets",
+      "status": "Accepted",
+      "attempts": 2,
+      "time": "2026-12-31 20:45:13"
+    },
+    {
+      "code": "PALL01",
+      "name": "The Block Game",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-31 20:46:47"
+    },
+    {
+      "code": "CMASKS",
+      "name": "Chef and Masks",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-31 20:48:38"
+    },
+    {
+      "code": "PRB01",
+      "name": "Primality Test",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-31 20:49:47"
     }
   ]
 }
