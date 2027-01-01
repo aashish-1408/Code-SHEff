@@ -1,25 +1,20 @@
-# Height of Rationals (HEIGHTRATION)
+# [Height of Rationals (HEIGHTRATION)](https://www.codechef.com/problems/HEIGHTRATION)
+
 - **Difficulty Rating**: 405
 - **Solved in**: 1 attempt(s)
 
 ## Problem Summary
-The problem defines the "height" of a rational number (fraction) $a/b$ as the maximum of its numerator $a$ and its denominator $b$. We are given two integers, $a$ and $b$, and need to output their height. The constraints are $1 \le a, b \le 100$.
+Given two integers $a$ and $b$ representing a fraction $\frac{a}{b}$, the task is to determine the "height" of the rational number. The height is defined as the maximum value between the numerator ($a$) and the denominator ($b$).
 
 ## Intuition & Mathematical Observation
-The definition of the height of a rational number $a/b$ is explicitly given as $\max(a, b)$. This is a direct mathematical definition. There are no complex mathematical transformations or properties of fractions that need to be considered beyond this definition. The problem is essentially asking us to find the larger of two given numbers.
-
-For example, if the fraction is $3/5$, its height is $\max(3, 5) = 5$. If the fraction is $7/2$, its height is $\max(7, 2) = 7$.
-
-The constraints $1 \le a, b \le 100$ are very small, meaning that standard integer types will easily accommodate these values, and no overflow issues will arise.
+The problem provides a straightforward definition: $\text{height} = \max(a, b)$. Since the constraints are small ($1 \le a, b \le 100$), we simply need to read the two integers and output the larger of the two using a standard comparison or the built-in `max()` function.
 
 ## Complexity Analysis
-- **Time Complexity**: $O(1)$
-The solution involves reading two integers and then performing a single comparison using the `max` function. These operations take constant time, regardless of the input values (within the given constraints).
-
-- **Space Complexity**: $O(1)$
-The solution only uses a few variables to store the input numbers $a$ and $b$, and potentially a temporary variable within the `max` function. This requires a constant amount of memory.
+- **Time Complexity**: $O(1)$ — The solution performs a single comparison and output operation, which takes constant time regardless of the input values.
+- **Space Complexity**: $O(1)$ — We only use a fixed amount of memory to store the two input variables.
 
 ## Solution Code
+
 ```cpp
 #include <bits/stdc++.h>
 using namespace std;
@@ -28,19 +23,19 @@ using namespace std;
  * Problem: Height of Rationals
  * The height of a fraction a/b is defined as max(a, b).
  * Given constraints: 1 <= a, b <= 100.
- * Time Complexity: O(1) per test case.
- * Space Complexity: O(1).
+ * Time Complexity: O(1)
+ * Space Complexity: O(1)
  */
 
 int main() {
-    // Optimize I/O operations
+    // Fast I/O setup
     ios_base::sync_with_stdio(false);
     cin.tie(NULL);
 
     long long a, b;
-    // The problem description implies a single line of input for a and b.
-    // If there were multiple test cases, we would wrap this in a while(t--) loop.
+    // Read the numerator and denominator
     if (cin >> a >> b) {
+        // The height is defined as the maximum of the numerator and denominator.
         cout << max(a, b) << "\n";
     }
 

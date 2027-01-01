@@ -5,38 +5,41 @@ using namespace std;
  * Problem Analysis:
  * Alice likes A if: (A % 2 == 0) AND (A % 7 == 0)
  * Bob likes A if: (A % 2 != 0) AND (A % 9 == 0)
- * Otherwise, Charlie takes it.
+ * Otherwise: Charlie takes it.
  * 
- * Constraints: 1 <= A <= 1000, T <= 100.
+ * Constraints: 1 <= A <= 1000, 1 <= T <= 100.
  * Time Complexity: O(T)
  * Space Complexity: O(1)
  */
 
+void solve() {
+    long long A;
+    cin >> A;
+
+    // Alice's condition: even and multiple of 7
+    bool aliceLikes = (A % 2 == 0) && (A % 7 == 0);
+    
+    // Bob's condition: odd and multiple of 9
+    bool bobLikes = (A % 2 != 0) && (A % 9 == 0);
+
+    if (aliceLikes) {
+        cout << "Alice" << "\n";
+    } else if (bobLikes) {
+        cout << "Bob" << "\n";
+    } else {
+        cout << "Charlie" << "\n";
+    }
+}
+
 int main() {
-    // Optimize standard I/O operations
+    // Fast I/O
     ios_base::sync_with_stdio(false);
     cin.tie(NULL);
 
     int t;
     if (!(cin >> t)) return 0;
-    
     while (t--) {
-        long long a;
-        cin >> a;
-        
-        // Check Alice's condition: Even and multiple of 7
-        if (a % 2 == 0 && a % 7 == 0) {
-            cout << "Alice" << "\n";
-        }
-        // Check Bob's condition: Odd and multiple of 9
-        else if (a % 2 != 0 && a % 9 == 0) {
-            cout << "Bob" << "\n";
-        }
-        // Otherwise, Charlie
-        else {
-            cout << "Charlie" << "\n";
-        }
+        solve();
     }
-    
     return 0;
 }
