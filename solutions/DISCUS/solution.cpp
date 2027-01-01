@@ -9,7 +9,7 @@ using namespace std;
  */
 
 int main() {
-    // Optimize standard I/O operations for speed
+    // Optimize standard I/O operations for competitive programming
     ios_base::sync_with_stdio(false);
     cin.tie(NULL);
 
@@ -18,14 +18,13 @@ int main() {
     
     while (t--) {
         long long a, b, c;
-        cin >> a >> b >> c;
-        
-        // Use max() function to find the largest of the three distances.
-        // Since we need the max of three, we can nest max() or use an initializer list.
-        long long result = max({a, b, c});
-        
-        cout << result << "\n";
+        if (cin >> a >> b >> c) {
+            // Use std::max to find the largest of the three values.
+            // Since we need the max of three, we can nest max() or use an initializer list.
+            long long result = max({a, b, c});
+            cout << result << "\n";
+        }
     }
-    
+
     return 0;
 }

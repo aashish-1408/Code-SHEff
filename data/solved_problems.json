@@ -1,5 +1,5 @@
 {
-  "total_solved": 133,
+  "total_solved": 135,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -133,7 +133,9 @@
     "MAXIMUMSUBS",
     "FLOW010",
     "LARGESECOND",
-    "TVDISC"
+    "TVDISC",
+    "SPECIALITY",
+    "DISCUS"
   ],
   "failed_codes": [
     "SEARCHINARR"
@@ -1069,6 +1071,20 @@
       "status": "Accepted",
       "attempts": 2,
       "time": "2026-12-31 22:56:52"
+    },
+    {
+      "code": "SPECIALITY",
+      "name": "Speciality",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2027-01-01 13:14:52"
+    },
+    {
+      "code": "DISCUS",
+      "name": "Discus Throw",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2027-01-01 13:16:43"
     }
   ]
 }
