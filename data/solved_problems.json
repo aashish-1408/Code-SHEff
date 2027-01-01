@@ -1,5 +1,5 @@
 {
-  "total_solved": 138,
+  "total_solved": 139,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -138,10 +138,12 @@
     "DISCUS",
     "HEIGHTRATION",
     "MVR",
-    "FAVOURITENUM"
+    "FAVOURITENUM",
+    "PARTY2"
   ],
   "failed_codes": [
-    "SEARCHINARR"
+    "SEARCHINARR",
+    "KITCHENCOST"
   ],
   "history": [
     {
@@ -1109,6 +1111,13 @@
       "status": "Accepted",
       "attempts": 1,
       "time": "2027-01-01 17:18:58"
+    },
+    {
+      "code": "PARTY2",
+      "name": "Chef gives Party",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2027-01-01 21:02:39"
     }
   ]
 }

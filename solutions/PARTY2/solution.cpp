@@ -3,23 +3,21 @@ using namespace std;
 
 /**
  * Problem Analysis:
- * Chef has N friends and each burger costs X.
- * Total cost required = N * X.
+ * Chef has N friends, each burger costs X.
+ * Total cost = N * X.
  * Chef has K rupees.
- * Chef can afford the party if (N * X) <= K.
+ * Chef can afford the party if total cost <= K.
  * 
  * Constraints:
  * N, X <= 100
  * K <= 10000
  * N * X max value is 100 * 100 = 10000.
- * Since 10000 fits in a standard 32-bit integer, 'int' is sufficient.
- * Time complexity per test case: O(1)
- * Total time complexity: O(T)
- * Space complexity: O(1)
+ * Since 10000 fits within a standard 32-bit integer, 
+ * 'int' is sufficient, but 'long long' is used for safety.
  */
 
 int main() {
-    // Fast I/O setup
+    // Optimize I/O operations
     ios_base::sync_with_stdio(false);
     cin.tie(NULL);
 
