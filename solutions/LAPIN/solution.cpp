@@ -5,10 +5,11 @@ using namespace std;
  * Problem: Lapindromes
  * Approach:
  * 1. Calculate the length of the string.
- * 2. Identify the two halves. If the length is odd, skip the middle character.
- * 3. Use frequency arrays (size 26 for lowercase English letters) to count 
- *    the occurrences of each character in both halves.
- * 4. Compare the two frequency arrays. If they are identical, it's a lapindrome.
+ * 2. Split the string into two halves.
+ *    - If length is even, split at length/2.
+ *    - If length is odd, ignore the middle character (index length/2).
+ * 3. Count the frequency of each character ('a'-'z') in both halves.
+ * 4. Compare the frequency arrays. If they are identical, it's a lapindrome.
  * 
  * Time Complexity: O(T * |S|), where |S| is the length of the string.
  * Space Complexity: O(1) as the frequency array size is constant (26).
@@ -34,15 +35,7 @@ void solve() {
         freq2[s[i] - 'a']++;
     }
     
-    bool isLapindrome = true;
-    for (int i = 0; i < 26; ++i) {
-        if (freq1[i] != freq2[i]) {
-            isLapindrome = false;
-            break;
-        }
-    }
-    
-    if (isLapindrome) {
+    if (freq1 == freq2) {
         cout << "YES" << "\n";
     } else {
         cout << "NO" << "\n";

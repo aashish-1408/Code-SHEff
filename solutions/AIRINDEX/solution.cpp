@@ -1,33 +1,32 @@
-#include <bits/stdc++.h>
+#include <iostream>
 
 using namespace std;
 
+/**
+ * Problem: AIRINDEX
+ * The condition is that the AQI (X) must be strictly below 100.
+ * If X < 100, output YES.
+ * Otherwise, output NO.
+ * 
+ * Debugging Note: The problem description does not mention multiple test cases (T).
+ * Reading for T when it is not provided causes the program to wait for input 
+ * or fail to read X correctly.
+ */
+
 int main() {
-    // Optimize C++ standard streams for faster input/output.
-    // ios_base::sync_with_stdio(false) unties C++ streams from C standard streams,
-    // allowing them to operate independently and often faster.
-    // cin.tie(NULL) prevents cin from flushing cout before each input operation,
-    // which can further speed up I/O in interactive problems or those with mixed I/O.
+    // Fast I/O setup
     ios_base::sync_with_stdio(false);
     cin.tie(NULL);
 
-    // Declare an integer variable 'X' to store the measured AQI.
     int X;
-
-    // Read the AQI value from standard input.
-    cin >> X;
-
-    // The government's goal is to keep the average AQI strictly below 100.
-    // This means if X is less than 100, the limit is met.
-    // If X is 100 or greater, the limit is not met.
-    if (X < 100) {
-        // If X is strictly less than 100, print "YES".
-        cout << "YES\n";
-    } else {
-        // Otherwise (if X is 100 or greater), print "NO".
-        cout << "NO\n";
+    // Read the single input X directly
+    if (cin >> X) {
+        if (X < 100) {
+            cout << "YES" << endl;
+        } else {
+            cout << "NO" << endl;
+        }
     }
 
-    // Return 0 to indicate successful program execution.
     return 0;
 }

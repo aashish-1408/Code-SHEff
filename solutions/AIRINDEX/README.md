@@ -1,64 +1,55 @@
-# Air Quality Index (AIRINDEX)
+# [Air Quality Index (AIRINDEX)](https://www.codechef.com/problems/AIRINDEX)
 
 - **Difficulty Rating**: 347
-- **Solved in**: 1 attempt(s)
+- **Solved in**: 3 attempt(s)
 
 ## Problem Summary
-
-The problem asks us to determine if the measured Air Quality Index (AQI) is within the government's acceptable limit. The government's goal is to keep the average AQI strictly below 100. We are given a single integer `X` representing the measured AQI. We need to output "YES" if the AQI is strictly less than 100, and "NO" otherwise.
+The problem asks us to determine if the air quality is considered "good." Given an integer $X$ representing the Air Quality Index (AQI), we need to output `YES` if $X$ is strictly less than 100, and `NO` otherwise.
 
 ## Intuition & Mathematical Observation
+The logic is a straightforward conditional check:
+- If $X < 100$, the condition is satisfied.
+- If $X \ge 100$, the condition is not satisfied.
 
-The core of the problem lies in understanding the condition "strictly below 100". This means that any AQI value that is less than 100 satisfies the condition. If the AQI is exactly 100 or greater than 100, it does not satisfy the condition.
-
-Mathematically, this can be expressed as:
-- If $X < 100$, the condition is met.
-- If $X \ge 100$, the condition is not met.
-
-This directly translates into a simple conditional check.
+**Key Learning:** A common pitfall in competitive programming is assuming the presence of a test case variable ($T$) when the problem statement does not explicitly define one. In this specific problem, the input consists of a single integer $X$. Attempting to read a $T$ variable first would cause the program to hang or process the input incorrectly.
 
 ## Complexity Analysis
-
-- **Time Complexity**: $O(1)$
-The solution involves reading a single integer and performing a single comparison. These operations take constant time, regardless of the input value of `X`.
-
-- **Space Complexity**: $O(1)$
-The solution uses a fixed amount of memory to store the input variable `X` and a few other variables for program control. This amount of memory does not grow with the input size.
+- **Time Complexity**: $O(1)$, as the solution performs a single comparison operation regardless of the input size.
+- **Space Complexity**: $O(1)$, as we only store a single integer variable $X$.
 
 ## Solution Code
 
 ```cpp
-#include <bits/stdc++.h>
+#include <iostream>
 
 using namespace std;
 
+/**
+ * Problem: AIRINDEX
+ * The condition is that the AQI (X) must be strictly below 100.
+ * If X < 100, output YES.
+ * Otherwise, output NO.
+ * 
+ * Debugging Note: The problem description does not mention multiple test cases (T).
+ * Reading for T when it is not provided causes the program to wait for input 
+ * or fail to read X correctly.
+ */
+
 int main() {
-    // Optimize C++ standard streams for faster input/output.
-    // ios_base::sync_with_stdio(false) unties C++ streams from C standard streams,
-    // allowing them to operate independently and often faster.
-    // cin.tie(NULL) prevents cin from flushing cout before each input operation,
-    // which can further speed up I/O in interactive problems or those with mixed I/O.
+    // Fast I/O setup
     ios_base::sync_with_stdio(false);
     cin.tie(NULL);
 
-    // Declare an integer variable 'X' to store the measured AQI.
     int X;
-
-    // Read the AQI value from standard input.
-    cin >> X;
-
-    // The government's goal is to keep the average AQI strictly below 100.
-    // This means if X is less than 100, the limit is met.
-    // If X is 100 or greater, the limit is not met.
-    if (X < 100) {
-        // If X is strictly less than 100, print "YES".
-        cout << "YES\n";
-    } else {
-        // Otherwise (if X is 100 or greater), print "NO".
-        cout << "NO\n";
+    // Read the single input X directly
+    if (cin >> X) {
+        if (X < 100) {
+            cout << "YES" << endl;
+        } else {
+            cout << "NO" << endl;
+        }
     }
 
-    // Return 0 to indicate successful program execution.
     return 0;
 }
 ```

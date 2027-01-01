@@ -1,36 +1,46 @@
-#include <bits/stdc++.h> // Includes all standard libraries
+#include <bits/stdc++.h>
+using namespace std;
 
-using namespace std; // Use standard namespace
-
-// Function to solve a single test case
-void solve() {
-    int X;
-    cin >> X; // Read the seat number X
-
-    // Determine the nearest exit based on the seat number X.
-    // The midpoint between seat 1 and seat 100 is 50.5.
-    // Seats 1 through 50 are closer to seat 1 (LEFT exit).
-    // Seats 51 through 100 are closer to seat 100 (RIGHT exit).
-    if (X <= 50) {
-        cout << "LEFT\n"; // Passenger chooses the exit beside seat 1
-    } else {
-        cout << "RIGHT\n"; // Passenger chooses the exit beside seat 100
-    }
-}
+/**
+ * Problem Analysis:
+ * The bus has 100 seats.
+ * Exit 1 is at seat 1.
+ * Exit 2 is at seat 100.
+ * Distance to Exit 1: |X - 1| = X - 1
+ * Distance to Exit 2: |X - 100| = 100 - X
+ * 
+ * The passenger chooses the nearest exit.
+ * If (X - 1) < (100 - X), they choose LEFT.
+ * If (X - 1) > (100 - X), they choose RIGHT.
+ * If (X - 1) == (100 - X), the problem implies we compare distances.
+ * Based on the sample:
+ * 50: |50-1| = 49, |50-100| = 50. 49 < 50, so LEFT.
+ * 51: |51-1| = 50, |51-100| = 49. 50 > 49, so RIGHT.
+ * 
+ * General rule: If X < 51, LEFT. If X >= 51, RIGHT.
+ */
 
 int main() {
-    // Optimize C++ standard streams for faster input/output.
-    // This unties cin/cout from the C standard I/O library and
-    // prevents flushing cout before each cin.
+    // Fast I/O setup
     ios_base::sync_with_stdio(false);
     cin.tie(NULL);
 
-    int T;
-    cin >> T; // Read the number of test cases
-
-    while (T--) { // Loop T times for each test case
-        solve(); // Call the solve function for each test case
+    int t;
+    if (!(cin >> t)) return 0;
+    while (t--) {
+        int x;
+        cin >> x;
+        
+        // Distance to left exit is (x - 1)
+        // Distance to right exit is (100 - x)
+        // If distance to left is strictly less, go LEFT.
+        // Otherwise, go RIGHT.
+        if ((x - 1) < (100 - x)) {
+            cout << "LEFT" << "\n";
+        } else {
+            cout << "RIGHT" << "\n";
+        }
     }
 
-    return 0; // Indicate successful execution
+    return 0;
 }

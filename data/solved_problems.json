@@ -1,5 +1,5 @@
 {
-  "total_solved": 139,
+  "total_solved": 143,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -139,7 +139,11 @@
     "HEIGHTRATION",
     "MVR",
     "FAVOURITENUM",
-    "PARTY2"
+    "PARTY2",
+    "NEARESTEXIT",
+    "LAPIN",
+    "INTRDSGN",
+    "AIRINDEX"
   ],
   "failed_codes": [
     "SEARCHINARR",
@@ -1118,6 +1122,34 @@
       "status": "Accepted",
       "attempts": 1,
       "time": "2027-01-01 21:02:39"
+    },
+    {
+      "code": "NEARESTEXIT",
+      "name": "Nearest Exit",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2027-01-01 22:55:57"
+    },
+    {
+      "code": "LAPIN",
+      "name": "Lapindromes",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2027-01-01 22:56:50"
+    },
+    {
+      "code": "INTRDSGN",
+      "name": "Interior Design",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2027-01-01 22:58:46"
+    },
+    {
+      "code": "AIRINDEX",
+      "name": "Air Quality Index",
+      "status": "Accepted",
+      "attempts": 3,
+      "time": "2027-01-01 23:01:44"
     }
   ]
 }
