@@ -1,37 +1,37 @@
-#include <bits/stdc++.h> // Required include for competitive programming
-
-// Required namespace
+#include <bits/stdc++.h>
 using namespace std;
 
-// Function to solve a single test case
-void solve() {
-    int X, Y;
-    // Read the maximum rebatable amount X and the actual damage cost Y
-    cin >> X >> Y;
-
-    // According to the policy:
-    // - If the amount required for repairing the damage (Y) is <= X lakhs,
-    //   that amount (Y) is rebated in full.
-    // - If the amount required for repairing the damage (Y) is > X lakhs,
-    //   only the maximum rebatable amount (X) is rebated.
-    // This logic can be concisely expressed as the minimum of X and Y.
-    cout << min(X, Y) << "\n";
-}
+/**
+ * Problem Analysis:
+ * The insurance policy states:
+ * - Maximum rebate is X.
+ * - If damage Y <= X, rebate is Y.
+ * - If damage Y > X, rebate is X.
+ * 
+ * This is equivalent to finding the minimum of X and Y.
+ * Time Complexity: O(1) per test case.
+ * Space Complexity: O(1).
+ */
 
 int main() {
-    // Optimize C++ standard streams for competitive programming.
-    // This unties cin/cout from the C standard streams and prevents flushing
-    // cout before cin, leading to faster input/output operations.
+    // Fast I/O setup
     ios_base::sync_with_stdio(false);
     cin.tie(NULL);
 
     int t;
-    // Read the number of test cases
-    cin >> t;
-    // Loop through each test case
+    if (!(cin >> t)) return 0;
+    
     while (t--) {
-        solve();
+        long long x, y;
+        cin >> x >> y;
+        
+        // The rebate is the minimum of the repair cost and the maximum cap
+        if (y <= x) {
+            cout << y << "\n";
+        } else {
+            cout << x << "\n";
+        }
     }
-
+    
     return 0;
 }

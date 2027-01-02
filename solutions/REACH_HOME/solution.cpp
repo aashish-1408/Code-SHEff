@@ -1,33 +1,44 @@
-#include <iostream> // Required for cin and cout
+#include <bits/stdc++.h>
+using namespace std;
+
+/**
+ * Problem Analysis:
+ * Chef has X litres of fuel.
+ * The motorcycle travels 5 km per 1 litre of fuel.
+ * Total distance Chef can travel = X * 5 km.
+ * Chef can reach home if (X * 5) >= Y.
+ * 
+ * Constraints:
+ * 1 <= T <= 100
+ * 1 <= X, Y <= 1000
+ * 
+ * Complexity:
+ * Time Complexity: O(T) where T is the number of test cases.
+ * Space Complexity: O(1) as we only use a few variables.
+ */
 
 int main() {
-    // Optimize C++ standard streams for competitive programming.
-    // This unties cin/cout from the C standard I/O library and
-    // prevents flushing cout before each cin, speeding up I/O.
-    std::ios_base::sync_with_stdio(false);
-    std::cin.tie(NULL);
+    // Fast I/O setup
+    ios_base::sync_with_stdio(false);
+    cin.tie(NULL);
 
-    int T; // Declare an integer variable T for the number of test cases.
-    std::cin >> T; // Read the number of test cases from standard input.
-
-    // Loop T times, once for each test case.
-    while (T--) {
-        int X, Y; // Declare integer variables X (fuel) and Y (distance).
-        std::cin >> X >> Y; // Read X and Y for the current test case.
-
-        // Calculate the maximum distance Chef can travel with X litres of fuel.
-        // Chef can travel 5 kilometres per litre.
-        int max_distance_possible = X * 5;
-
-        // Check if the maximum distance Chef can travel is sufficient to reach home.
-        if (max_distance_possible >= Y) {
-            // If Chef can travel Y kilometres or more, output YES.
-            std::cout << "YES\n";
+    int t;
+    if (!(cin >> t)) return 0;
+    
+    while (t--) {
+        long long x, y;
+        cin >> x >> y;
+        
+        // Calculate maximum distance possible with X litres of fuel
+        long long max_distance = x * 5;
+        
+        // Check if the maximum distance is sufficient to cover Y kilometres
+        if (max_distance >= y) {
+            cout << "YES" << "\n";
         } else {
-            // Otherwise, Chef cannot reach home, output NO.
-            std::cout << "NO\n";
+            cout << "NO" << "\n";
         }
     }
-
-    return 0; // Indicate successful program execution.
+    
+    return 0;
 }

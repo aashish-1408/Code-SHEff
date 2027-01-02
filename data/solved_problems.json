@@ -1,5 +1,5 @@
 {
-  "total_solved": 143,
+  "total_solved": 145,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -143,7 +143,9 @@
     "NEARESTEXIT",
     "LAPIN",
     "INTRDSGN",
-    "AIRINDEX"
+    "AIRINDEX",
+    "REACH_HOME",
+    "INSURANCE"
   ],
   "failed_codes": [
     "SEARCHINARR",
@@ -1150,6 +1152,20 @@
       "status": "Accepted",
       "attempts": 3,
       "time": "2027-01-01 23:01:44"
+    },
+    {
+      "code": "REACH_HOME",
+      "name": "Reach Home",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2027-01-02 11:47:27"
+    },
+    {
+      "code": "INSURANCE",
+      "name": "Insurance",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2027-01-02 11:49:13"
     }
   ]
 }
