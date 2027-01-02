@@ -1,5 +1,5 @@
 {
-  "total_solved": 150,
+  "total_solved": 152,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -150,7 +150,9 @@
     "DIFFSUM",
     "KNGTOR",
     "NETFLIX",
-    "CANDYSTORE"
+    "CANDYSTORE",
+    "CHEAPFOOD",
+    "CANDYDIST"
   ],
   "failed_codes": [
     "SEARCHINARR",
@@ -1206,6 +1208,20 @@
       "status": "Accepted",
       "attempts": 1,
       "time": "2027-01-02 16:13:53"
+    },
+    {
+      "code": "CHEAPFOOD",
+      "name": "Best Coupon",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2027-01-02 19:09:19"
+    },
+    {
+      "code": "CANDYDIST",
+      "name": "Candy Distribution",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2027-01-02 19:10:37"
     }
   ]
 }

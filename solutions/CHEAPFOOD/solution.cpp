@@ -1,36 +1,41 @@
-#include <bits/stdc++.h> // Includes all standard libraries, as requested
+#include <bits/stdc++.h>
+using namespace std;
 
-using namespace std; // Uses the standard namespace, as requested
-
-void solve() {
-    int x; // Declare an integer variable x for the bill amount
-    cin >> x; // Read the bill amount x for the current test case
-
-    // Calculate the discount from the first coupon: 10 percent off on the bill amount.
-    // Since X is guaranteed to be a multiple of 100, X/10 will always be an integer.
-    int discount1 = x / 10;
-
-    // The discount from the second coupon is a flat Rs. 100.
-    int discount2 = 100;
-
-    // To find the maximum discount Chef can avail, we compare the two discounts
-    // and output the larger one.
-    cout << max(discount1, discount2) << "\n";
-}
+/**
+ * Problem Analysis:
+ * Chef has a bill amount X.
+ * Coupon 1: 10% discount = 0.10 * X
+ * Coupon 2: Flat discount = 100
+ * We need to find the maximum of these two values.
+ * 
+ * Constraints:
+ * 100 <= X <= 10000
+ * X is a multiple of 100.
+ * 
+ * Since X is at least 100, 10% of X is at least 10.
+ * The maximum value will fit in a standard integer, but using long long 
+ * is safe practice as requested.
+ */
 
 int main() {
-    // Optimize C++ standard streams for faster input/output.
-    // This is a common practice in competitive programming, as requested.
+    // Fast I/O
     ios_base::sync_with_stdio(false);
     cin.tie(NULL);
 
-    int t; // Declare an integer variable t for the number of test cases
-    cin >> t; // Read the number of test cases
-
-    // Loop through each test case
+    int t;
+    if (!(cin >> t)) return 0;
+    
     while (t--) {
-        solve(); // Call the solve function to handle the logic for each test case
+        long long x;
+        cin >> x;
+        
+        // Calculate the two discount options
+        long long discount1 = x / 10; // 10 percent of X
+        long long discount2 = 100;    // Flat 100
+        
+        // Output the maximum of the two
+        cout << max(discount1, discount2) << "\n";
     }
-
-    return 0; // Indicate successful execution
+    
+    return 0;
 }
