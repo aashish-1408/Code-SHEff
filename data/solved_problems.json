@@ -1,5 +1,5 @@
 {
-  "total_solved": 145,
+  "total_solved": 150,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -145,7 +145,12 @@
     "INTRDSGN",
     "AIRINDEX",
     "REACH_HOME",
-    "INSURANCE"
+    "INSURANCE",
+    "BNE_APT",
+    "DIFFSUM",
+    "KNGTOR",
+    "NETFLIX",
+    "CANDYSTORE"
   ],
   "failed_codes": [
     "SEARCHINARR",
@@ -1166,6 +1171,41 @@
       "status": "Accepted",
       "attempts": 1,
       "time": "2027-01-02 11:49:13"
+    },
+    {
+      "code": "BNE_APT",
+      "name": "Bone Appetit",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2027-01-02 16:08:01"
+    },
+    {
+      "code": "DIFFSUM",
+      "name": "Sum OR Difference",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2027-01-02 16:09:35"
+    },
+    {
+      "code": "KNGTOR",
+      "name": "Tour of King",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2027-01-02 16:10:54"
+    },
+    {
+      "code": "NETFLIX",
+      "name": "Netflix",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2027-01-02 16:12:00"
+    },
+    {
+      "code": "CANDYSTORE",
+      "name": "Candy Store",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2027-01-02 16:13:53"
     }
   ]
 }

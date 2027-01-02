@@ -1,84 +1,73 @@
 # [Candy Store (CANDYSTORE)](https://www.codechef.com/problems/CANDYSTORE)
+
 - **Difficulty Rating**: 429
 - **Solved in**: 1 attempt(s)
 
 ## Problem Summary
-
-The problem describes a scenario where Chef sells chocolates and earns money based on the number of chocolates sold (`Y`) relative to a daily goal (`X`).
-
-There are two earning rules:
-1.  If Chef sells `Y` chocolates, and `Y` is less than or equal to the daily goal `X` (`Y <= X`), he earns 1 rupee for each chocolate sold.
-2.  If Chef sells `Y` chocolates, and `Y` is greater than the daily goal `X` (`Y > X`), he earns 1 rupee for the first `X` chocolates (meeting the goal) and 2 rupees for each additional chocolate sold beyond `X`.
-
-The task is to calculate the total amount Chef earns for given `X` and `Y` for multiple test cases.
+Chef has a target of selling $X$ chocolates. 
+- For every chocolate sold up to the target $X$, Chef earns 1 rupee.
+- For every chocolate sold beyond the target $X$ (i.e., $Y > X$), Chef earns 2 rupees for each extra chocolate.
+Given $X$ and $Y$, calculate the total earnings.
 
 ## Intuition & Mathematical Observation
+The problem can be broken down into two simple conditional cases:
 
-The problem statement clearly defines two distinct cases for calculating Chef's earnings, based on the comparison between the number of chocolates sold (`Y`) and the daily goal (`X`). Our intuition should immediately lead to an `if-else` conditional structure to handle these two scenarios.
+1. **Case 1: $Y \le X$**
+   Chef has not exceeded the target. Every chocolate sold earns 1 rupee.
+   - Total Earnings = $Y \times 1 = Y$.
 
-Let's break down the logic for each case:
+2. **Case 2: $Y > X$**
+   Chef earns 1 rupee for the first $X$ chocolates. For the remaining $(Y - X)$ chocolates, Chef earns 2 rupees each.
+   - Total Earnings = $(X \times 1) + (Y - X) \times 2$.
+   - This simplifies to: $X + 2Y - 2X = 2Y - X$.
 
-1.  **Case 1: `Y <= X` (Chocolates sold are less than or equal to the goal)**
-    *   In this scenario, Chef hasn't exceeded his goal.
-    *   According to the rules, he earns 1 rupee for *each* chocolate sold.
-    *   Therefore, the total amount earned is simply `Y * 1`.
-
-2.  **Case 2: `Y > X` (Chocolates sold exceed the goal)**
-    *   Here, Chef has met his goal of `X` chocolates and sold `Y - X` additional chocolates.
-    *   For the first `X` chocolates (which meet the goal), he earns 1 rupee each. The amount for these is `X * 1`.
-    *   For the `Y - X` additional chocolates, he earns 2 rupees each. The amount for these is `(Y - X) * 2`.
-    *   The total amount earned is the sum of earnings from both parts: `(X * 1) + ((Y - X) * 2)`.
-
-By implementing these two cases with an `if-else` statement, we can correctly calculate the total earnings for any given `X` and `Y`.
+Since the constraints are very small ($1 \le X, Y \le 10$), standard integer arithmetic is perfectly efficient.
 
 ## Complexity Analysis
-
--   **Time Complexity**: $O(T)$
-    The program iterates `T` times, once for each test case. Inside the loop, it performs a constant number of operations: reading two integers, a comparison, and a few arithmetic operations (multiplication, subtraction, addition). Each test case is processed in $O(1)$ time. Therefore, the total time complexity is directly proportional to the number of test cases, $O(T)$.
-
--   **Space Complexity**: $O(1)$
-    The program uses a fixed number of integer variables (`T`, `X`, `Y`, `total_amount`) regardless of the input values or the number of test cases. The memory usage does not grow with the input size. Hence, the space complexity is constant, $O(1)$.
+- **Time Complexity**: $O(1)$ per test case, as the calculation involves basic arithmetic operations. For $T$ test cases, the total time complexity is $O(T)$.
+- **Space Complexity**: $O(1)$, as we only use a few variables to store the input and the result.
 
 ## Solution Code
 
 ```cpp
-#include <bits/stdc++.h> 
+#include <bits/stdc++.h>
 using namespace std;
 
+/**
+ * Problem Analysis:
+ * Chef has a goal X.
+ * If Y <= X, Chef earns 1 rupee per chocolate sold. Total = Y.
+ * If Y > X, Chef earns 1 rupee for the first X chocolates, 
+ * and 2 rupees for each of the (Y - X) extra chocolates.
+ * Total = X + (Y - X) * 2.
+ * 
+ * Constraints: 1 <= X, Y <= 10.
+ * The values are small, so standard integer types are sufficient.
+ */
+
 int main() {
-    // Optimize C++ standard streams for competitive programming.
-    // This unties cin/cout from the C standard I/O library and
-    // prevents flushing cout before cin, speeding up I/O operations.
+    // Fast I/O setup
     ios_base::sync_with_stdio(false);
     cin.tie(NULL);
 
-    int T;
-    cin >> T; // Read the number of test cases
+    int t;
+    if (!(cin >> t)) return 0;
+    while (t--) {
+        long long x, y;
+        cin >> x >> y;
 
-    while (T--) { // Loop T times, once for each test case
-        int X, Y;
-        cin >> X >> Y; // Read Chef's daily goal (X) and chocolates sold (Y)
-
-        int total_amount;
-
-        // Case 1: Chef sells Y chocolates, which is less than or equal to the goal X.
-        // In this scenario, Chef gets 1 rupee for each chocolate sold.
-        if (Y <= X) {
-            total_amount = Y * 1; // Total amount is simply Y rupees.
-        } 
-        // Case 2: Chef sells Y chocolates, which is more than the goal X.
-        // In this scenario, Chef gets 1 rupee for the first X chocolates (meeting the goal)
-        // and 2 rupees for each extra chocolate sold beyond X.
-        else {
-            // Amount for the first X chocolates (goal achieved): X * 1 rupees
-            // Amount for the extra (Y - X) chocolates: (Y - X) * 2 rupees
-            total_amount = X * 1 + (Y - X) * 2;
+        if (y <= x) {
+            // Chef did not exceed the goal
+            cout << y << "\n";
+        } else {
+            // Chef exceeded the goal
+            // First X chocolates earn 1 rupee each
+            // Remaining (Y - X) chocolates earn 2 rupees each
+            long long total = x + (y - x) * 2;
+            cout << total << "\n";
         }
-
-        // Output the calculated total amount for the current test case, followed by a newline.
-        cout << total_amount << "\n";
     }
 
-    return 0; // Indicate successful execution
+    return 0;
 }
 ```

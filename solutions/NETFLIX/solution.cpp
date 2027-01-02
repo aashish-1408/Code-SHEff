@@ -1,30 +1,39 @@
-#include <bits/stdc++.h> // Includes all standard libraries
+#include <bits/stdc++.h>
+using namespace std;
 
-using namespace std; // Allows using standard library elements without std:: prefix
+/**
+ * Problem Analysis:
+ * We are given three amounts A, B, and C, and a target cost X.
+ * We need to check if any pair of (A, B), (A, C), or (B, C) sums up to at least X.
+ * 
+ * Logic:
+ * Check if (A + B >= X) OR (A + C >= X) OR (B + C >= X).
+ * If any of these conditions are true, output "YES", otherwise "NO".
+ * 
+ * Constraints:
+ * A, B, C, X are between 1 and 100.
+ * The sum of any two will not exceed 200, which fits comfortably in a standard integer.
+ */
 
 int main() {
-    // Optimize C++ standard streams for competitive programming.
-    // Unties cin from cout and disables synchronization with C's stdio.
+    // Fast I/O setup
     ios_base::sync_with_stdio(false);
     cin.tie(NULL);
 
-    int T; // Variable to store the number of test cases
-    cin >> T; // Read the number of test cases
-
-    while (T--) { // Loop T times, decrementing T in each iteration
-        int A, B, C, X; // Variables to store Alice's, Bob's, Charlie's money and Netflix cost
-        cin >> A >> B >> C >> X; // Read the four integers for the current test case
-
-        // Check if any two of them can contribute enough money to buy the subscription.
-        // There are three possible pairs: (Alice, Bob), (Alice, Charlie), (Bob, Charlie).
-        // If the sum of money for any pair is greater than or equal to the subscription cost X,
-        // then they can afford it.
-        if ((A + B >= X) || (A + C >= X) || (B + C >= X)) {
-            cout << "YES\n"; // Output YES if at least one pair can afford it
+    int t;
+    if (!(cin >> t)) return 0;
+    
+    while (t--) {
+        int a, b, c, x;
+        cin >> a >> b >> c >> x;
+        
+        // Check all possible pairs
+        if ((a + b >= x) || (a + c >= x) || (b + c >= x)) {
+            cout << "YES" << "\n";
         } else {
-            cout << "NO\n"; // Output NO otherwise
+            cout << "NO" << "\n";
         }
     }
-
-    return 0; // Indicate successful execution
+    
+    return 0;
 }

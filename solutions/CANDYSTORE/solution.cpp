@@ -1,39 +1,40 @@
-#include <bits/stdc++.h> 
+#include <bits/stdc++.h>
 using namespace std;
 
+/**
+ * Problem Analysis:
+ * Chef has a goal X.
+ * If Y <= X, Chef earns 1 rupee per chocolate sold. Total = Y.
+ * If Y > X, Chef earns 1 rupee for the first X chocolates, 
+ * and 2 rupees for each of the (Y - X) extra chocolates.
+ * Total = X + (Y - X) * 2.
+ * 
+ * Constraints: 1 <= X, Y <= 10.
+ * The values are small, so standard integer types are sufficient.
+ */
+
 int main() {
-    // Optimize C++ standard streams for competitive programming.
-    // This unties cin/cout from the C standard I/O library and
-    // prevents flushing cout before cin, speeding up I/O operations.
+    // Fast I/O setup
     ios_base::sync_with_stdio(false);
     cin.tie(NULL);
 
-    int T;
-    cin >> T; // Read the number of test cases
+    int t;
+    if (!(cin >> t)) return 0;
+    while (t--) {
+        long long x, y;
+        cin >> x >> y;
 
-    while (T--) { // Loop T times, once for each test case
-        int X, Y;
-        cin >> X >> Y; // Read Chef's daily goal (X) and chocolates sold (Y)
-
-        int total_amount;
-
-        // Case 1: Chef sells Y chocolates, which is less than or equal to the goal X.
-        // In this scenario, Chef gets 1 rupee for each chocolate sold.
-        if (Y <= X) {
-            total_amount = Y * 1; // Total amount is simply Y rupees.
-        } 
-        // Case 2: Chef sells Y chocolates, which is more than the goal X.
-        // In this scenario, Chef gets 1 rupee for the first X chocolates (meeting the goal)
-        // and 2 rupees for each extra chocolate sold beyond X.
-        else {
-            // Amount for the first X chocolates (goal achieved): X * 1 rupees
-            // Amount for the extra (Y - X) chocolates: (Y - X) * 2 rupees
-            total_amount = X * 1 + (Y - X) * 2;
+        if (y <= x) {
+            // Chef did not exceed the goal
+            cout << y << "\n";
+        } else {
+            // Chef exceeded the goal
+            // First X chocolates earn 1 rupee each
+            // Remaining (Y - X) chocolates earn 2 rupees each
+            long long total = x + (y - x) * 2;
+            cout << total << "\n";
         }
-
-        // Output the calculated total amount for the current test case, followed by a newline.
-        cout << total_amount << "\n";
     }
 
-    return 0; // Indicate successful execution
+    return 0;
 }
